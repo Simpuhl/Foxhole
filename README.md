@@ -1,6 +1,6 @@
 # Foxhole Spotting Boards
 
-One-page picture boards for telling apart the tanks, vehicles, guns, planes and ships in [Foxhole](https://www.foxholegame.com/). They're sized for a 16:9 screen, so you can keep one open on a second monitor while you play.
+One-page picture boards for telling apart the tanks, vehicles, guns, planes and ships in [Foxhole](https://www.foxholegame.com/). They're sized for a 16:9 screen, so you can keep one open on a second monitor while you play. There are also [full stats guides](#full-stats-guides) for everything on them.
 
 **[Download all five boards in one PDF](boards/all-spotting-boards.pdf)** (37 MB)
 
@@ -45,16 +45,25 @@ Click a board to open its PDF.
 
 [![Ships spotting board](previews/ship-board.jpg)](boards/ship-spotting-board.pdf)
 
-## Tank guides
+## Full stats guides
 
-These are longer, printable PDFs for each faction's tanks.
+Printable PDFs with a picture, role, production cost, health, armour, crew, speed, fuel and weapon stats for everything on the boards. Each one ends with a table comparing everything in it.
 
-| Faction | Pictures | Pictures and full stats |
-|---|---|---|
-| Warden | [Visual roster](tank-guides/warden-tanks-visual-roster.pdf) | [Full stats](tank-guides/warden-tanks-full-stats.pdf) |
-| Colonial | [Visual roster](tank-guides/colonial-tanks-visual-roster.pdf) | [Full stats](tank-guides/colonial-tanks-full-stats.pdf) |
+**[Download every stats guide in one PDF](stats-guides/all-full-stats-guides.pdf)** (24 MB, with bookmarks)
 
-The stats were taken from the wiki on 26 December 2026 and may change with game updates.
+| Guide | Warden | Colonial | Neutral |
+|---|---|---|---|
+| Tanks | [Open](tank-guides/warden-tanks-full-stats.pdf) | [Open](tank-guides/colonial-tanks-full-stats.pdf) | – |
+| Vehicles | [Open](stats-guides/warden-vehicles-full-stats.pdf) | [Open](stats-guides/colonial-vehicles-full-stats.pdf) | [Open](stats-guides/neutral-vehicles-full-stats.pdf) |
+| Guns and artillery | [Open](stats-guides/warden-guns-full-stats.pdf) | [Open](stats-guides/colonial-guns-full-stats.pdf) | – |
+| Planes | [Open](stats-guides/warden-planes-full-stats.pdf) | [Open](stats-guides/colonial-planes-full-stats.pdf) | – |
+| Ships | [Open](stats-guides/warden-ships-full-stats.pdf) | [Open](stats-guides/colonial-ships-full-stats.pdf) | [Open](stats-guides/neutral-ships-full-stats.pdf) |
+
+[![Sample pages from the stats guides](previews/stats-guides.jpg)](stats-guides/all-full-stats-guides.pdf)
+
+For tanks, there are also picture-only versions: [Warden](tank-guides/warden-tanks-visual-roster.pdf) and [Colonial](tank-guides/colonial-tanks-visual-roster.pdf).
+
+The stats come from the wiki. Tanks were taken on 26 December 2026 and everything else on 31 December 2026, so they may change with game updates. A dash means the wiki has no value listed.
 
 ## Individual renders
 
