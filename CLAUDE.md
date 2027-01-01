@@ -21,13 +21,14 @@ New here? Read `docs/HANDOFF.md` once. Then read another doc only when the task 
 - No AI-drawn or hand-painted pictures. Every picture is a render of the game's model. The only exceptions are the two removed tanks in `data/photos/`.
 
 ## Facts come from two places
-- **The game:** which vehicles exist, their names, factions, types and models (`miner/`).
-- **The wiki** (foxhole.wiki.gg, CC BY-NC-SA 4.0): stats, costs, weapons, most nicknames (`tools/fetch_wiki.py`). Keep the credit in the README and PDFs. Most of these stats are in the game files too: `docs/stats-from-game.md` is the plan for switching.
+- **The game:** which vehicles exist, their names, factions, types, models and most stats (`miner/`). `data/game-stats.json` has the stats.
+- **The wiki** (foxhole.wiki.gg, CC BY-NC-SA 4.0): the stats that the game files do not give, most nicknames, and a cross-check for the rest (`tools/fetch_wiki.py`). Keep the credit in the README and PDFs.
+- `tools/merge_stats.py` picks one value per field and lists every difference. A game value is only used where `docs/stats-from-game.md` proves its source. Show the owner new differences before publishing them.
 - Never invent a stat, nickname or role. A role is one plain line based on the wiki page or the in-game description. A missing stat is shown as a dash.
 
 ## One file to edit
 `data/roster.json` has one entry per item, and its order is the order on the boards. Edit that, not the scripts. Fields: `docs/how-it-works.md#the-roster`.
-`data/stats.json`, `data/manifest.json` and `data/build.json` are written by the scripts. Do not edit them by hand.
+`data/stats.json`, `data/game-stats.json`, `data/stat-sources.json`, `data/manifest.json` and `data/build.json` are written by the scripts. Do not edit them by hand.
 Vehicles that are left out on purpose, and why: `data/ignored.json`.
 
 ## Working style

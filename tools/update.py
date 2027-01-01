@@ -1,4 +1,4 @@
-"""The whole update in one go: find what changed in the game, render it, refresh the wiki stats, rebuild the files, check them.
+"""The whole update in one go: find what changed in the game, render it, read its stats, refresh the wiki stats, rebuild the files, check them.
 On Windows use run.ps1, which installs what is missing and then calls this."""
 import argparse
 import subprocess
@@ -20,9 +20,9 @@ def run(*command, ok=(0,)):
     return code
 
 
-def write_report(mine, wiki, build):
+def write_report(mine, wiki, build, stats):
     """docs/updates/<date>-<pak>.md: what this update changed, in words that can go in a post."""
-    if not (mine["pictures"] or mine["gone"] or mine["renamed"] or wiki["changes"]):
+    if not (mine["pictures"] or mine["gone"] or mine["renamed"] or wiki["changes"] or stats["changes"]):
         return None
     out = ROOT / "docs" / "updates" / f"{date.today().isoformat()}-{mine['pak']}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -30,7 +30,7 @@ def write_report(mine, wiki, build):
     build_id = f"Steam build {mine['steam_build']}, " if mine.get("steam_build") else ""
     lines = [f"# Update {date.today().isoformat()}", "", f"{build_id}pak {mine['pak']} (before: {mine.get('previous') or 'first run'})", "",
              *part("New in the game", mine["new"]), *part("New or changed pictures", mine["pictures"]), *part("No longer in the game files", mine["gone"]),
-             *part("Renamed", mine["renamed"]), *part("Changed stats on the wiki", wiki["changes"]), *part("To look at", mine["problems"] + wiki["notes"] + build["warnings"])]
+             *part("Renamed", mine["renamed"]), *part("Changed stats in the game", stats["changes"]), *part("Changed stats on the wiki", wiki["changes"]), *part("To look at", mine["problems"] + wiki["notes"] + build["warnings"])]
     out.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8", newline="\n")
     return out
 
@@ -45,20 +45,24 @@ def main():
     a = ap.parse_args()
     for s in (sys.stdout, sys.stderr):
         s.reconfigure(encoding="utf-8")
-    for old in ("mine-report.json", "wiki-report.json", "build-report.json"):
+    for old in ("mine-report.json", "stats-report.json", "wiki-report.json", "build-report.json"):
         (CACHE / old).unlink(missing_ok=True)
     game = ["--game", a.game] if a.game else []
     run("miner/mine.py", "render", *game, *(["--only", *a.only] if a.only else []), *(["--all"] if a.all else []))
+    run("miner/stats.py", *game)
     if not a.skip_wiki and run("tools/fetch_wiki.py", ok=(0, 1)):
         print("The stats were not refreshed; the saved ones are used. Run this again later to refresh them.")
     run("tools/build.py")
     mine = load_json(CACHE / "mine-report.json")
     wiki = load_json(CACHE / "wiki-report.json", {"changes": [], "notes": []})
     build = load_json(CACHE / "build-report.json")
-    report = write_report(mine, wiki, build)
+    stats = load_json(CACHE / "stats-report.json")
+    sources = load_json(DATA / "stat-sources.json")
+    report = write_report(mine, wiki, build, stats)
     code = run("tools/check.py", ok=(0, 1, 2))
     print("\n" + "=" * 70)
-    print(f"{len(mine['new'])} new, {len(mine['pictures'])} new or changed pictures, {len(wiki['changes'])} changed stats, {len(build['changed'])} PDF sets rebuilt")
+    print(f"{len(mine['new'])} new, {len(mine['pictures'])} new or changed pictures, {len(stats['changes'])} changed stats in the game and {len(wiki['changes'])} on the wiki, {len(build['changed'])} PDF sets rebuilt")
+    print(f"The game's value replaces a different one from the wiki {len(sources['changed'])} times: see data/stat-sources.json")
     if report:
         print(f"Report: {report.relative_to(ROOT).as_posix()}")
     if code or build["warnings"]:

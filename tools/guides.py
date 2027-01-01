@@ -136,7 +136,7 @@ def duration(sec):
     return f"{sec // 3600} h" if sec >= 3600 and sec % 3600 == 0 else f"{sec // 60} min"
 
 
-NA = '<span class="na">Not listed on wiki</span>'
+NA = '<span class="na">Not listed</span>'
 
 
 def stats(t):
@@ -176,7 +176,7 @@ def cost(t):
 
 def arm_table(t):
     if not t["arms"]:
-        return f'<p class="armtext"><b>Armament</b> {esc(t.get("equipped", "")) or NA}. <span class="na">The wiki lists no detailed weapon stats.</span></p>'
+        return f'<p class="armtext"><b>Armament</b> {esc(t.get("equipped", "")) or NA}. <span class="na">No detailed weapon stats are listed.</span></p>'
     return guide_arms(t)
 
 
@@ -249,9 +249,9 @@ def page_html(fac, tanks, full, fetched):
     n = len({t["type"] for t in tanks})
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Foxhole {title}</title>
 <style>:root{{{THEMES[fac]}}}{CSS}</style></head><body>
-<header><h1>{title}</h1><p>Foxhole · {len(tanks)} tanks in {n} classes · wiki data from {fetched}</p></header>
+<header><h1>{title}</h1><p>Foxhole · {len(tanks)} tanks in {n} classes · {fetched}</p></header>
 {body}{glance(tanks) if full else ""}
-<p class="src">Stats: Official Foxhole Wiki, <a href="{WIKI}">foxhole.wiki.gg</a>, CC BY-NC-SA 4.0. Pictures are rendered from the game’s own models, except tanks no longer in the game, which use wiki photos. Foxhole is made by Siege Camp. Unofficial fan document.
+<p class="src">Stats: {"the installed game’s files, and the Official Foxhole Wiki for what they do not say" if full else "Official Foxhole Wiki"}, <a href="{WIKI}">foxhole.wiki.gg</a>, CC BY-NC-SA 4.0. Pictures are rendered from the game’s own models, except tanks no longer in the game, which use wiki photos. Foxhole is made by Siege Camp. Unofficial fan document.
 Tanks marked “Not in the current game” still have a wiki page but cannot be built; their stats are from the last version that had them.</p>
 </body></html>"""
 
@@ -369,23 +369,28 @@ def guide_html(fac, kind, items, fetched):
     title = f"{FACTIONS[fac][1]} {kind.capitalize()}: Full Stats"
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Foxhole {title}</title>
 <style>:root{{{THEMES[fac]}}}{CSS}{GUIDE_CSS}</style></head><body>
-<header><h1>{title}</h1><p>Foxhole · {len(items)} {kind}{" used by both factions" if fac == "Both" else ""} · wiki data from {fetched}</p></header>
+<header><h1>{title}</h1><p>Foxhole · {len(items)} {kind}{" used by both factions" if fac == "Both" else ""} · {fetched}</p></header>
 {body}{guide_glance(order, kind)}
-<p class="src">Stats: Official Foxhole Wiki, <a href="{WIKI}">foxhole.wiki.gg</a>, CC BY-NC-SA 4.0. Pictures are rendered from the game’s own models. A dash means the wiki lists no value. Foxhole is made by Siege Camp. Unofficial fan document.</p>
+<p class="src">Stats: the installed game’s files, and the Official Foxhole Wiki for what they do not say, <a href="{WIKI}">foxhole.wiki.gg</a>, CC BY-NC-SA 4.0. Pictures are rendered from the game’s own models. A dash means that no value is known. Foxhole is made by Siege Camp. Unofficial fan document.</p>
 </body></html>"""
 
 
 class Row(dict):
-    """Wiki values. Anything the wiki does not list reads as an empty string."""
+    """Stats. Anything that is not listed reads as an empty string."""
     def __missing__(self, key):
         return ""
 
 
 def join(item, stats):
-    """Roster entry plus wiki stats."""
+    """Roster entry plus stats."""
     d = stats["items"].get(item["name"], {"url": WIKI, "available": True, "arms": [], "prod": []})
     return Row({**d, "page": item["name"], "type": item["type"], "faction": item["faction"], "aka": item["aka"], "role": item["role"], "item": item,
                 "arms": [Row(a) for a in d["arms"]], "prod": [Row(p) for p in d["prod"]]})
+
+
+def source(stats, kind):
+    """The line under a guide's title."""
+    return f"stats from the game files ({stats['read']}) and the wiki ({stats['fetched'][kind]})" if stats.get("read") else f"wiki data from {stats['fetched'][kind]}"
 
 
 def guides(roster, stats):
@@ -398,7 +403,7 @@ def guides(roster, stats):
         mine = [t for t in tanks if t["faction"] == fac]
         mine.sort(key=lambda t: (CLASSES.index(t["type"]) if t["type"] in CLASSES else 99, not t["available"]))
         for full, name in ((False, "tanks-visual-roster"), (True, "tanks-full-stats")):
-            yield "tank-guides", f"{FACTIONS[fac][0]}-{name}", page_html(fac, mine, full, stats["fetched"]["tanks"])
+            yield "tank-guides", f"{FACTIONS[fac][0]}-{name}", page_html(fac, mine, full, source(stats if full else {"fetched": stats["fetched"]}, "tanks"))      # the visual roster has no stats
     for kind in GROUPS:
         items = [join(i, stats) for i in roster if i["kind"] == kind]
         for t in items:
@@ -406,4 +411,4 @@ def guides(roster, stats):
         for fac, (slug, _) in FACTIONS.items():
             mine = [t for t in items if t["faction"] == fac]
             if mine:
-                yield "stats-guides", f"{slug}-{kind}-full-stats", guide_html(fac, kind, mine, stats["fetched"][kind])
+                yield "stats-guides", f"{slug}-{kind}-full-stats", guide_html(fac, kind, mine, source(stats, kind))

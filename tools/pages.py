@@ -76,9 +76,11 @@ def write_pages(roster, stats):
     for k, d in stats["fetched"].items():
         days.setdefault(d, []).append(k)
     if len(days) == 1:
-        when = f"They were taken on {day(next(iter(days)))}"
+        when = f"The wiki was read on {day(next(iter(days)))}"
     else:
-        when = "They were taken on " + " and ".join(f"{day(d)} ({', '.join(k)})" for d, k in sorted(days.items()))
+        when = "The wiki was read on " + " and ".join(f"{day(d)} ({', '.join(k)})" for d, k in sorted(days.items()))
+    if stats.get("read"):
+        when = f"The game files were read on {day(stats['read'])}. " + when
     readme = ROOT / "README.md"
     text = readme.read_text(encoding="utf-8")
     text = block(text, "boards", "\n\n| Board | Items | PDF | Image | Individual renders |\n|---|---|---|---|---|\n" + rows + "\n\n")

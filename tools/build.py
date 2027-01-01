@@ -14,6 +14,7 @@ from PIL import Image
 from boards import BOARDS
 from common import CACHE, DATA, KINDS, ROOT, load_json, load_roster, save_json
 from guides import guides
+from merge_stats import load as load_stats, record
 from pages import write_pages
 from pictures import SOURCE
 
@@ -111,7 +112,7 @@ def main():
     a = ap.parse_args()
     for s in (sys.stdout, sys.stderr):
         s.reconfigure(encoding="utf-8")
-    roster, stats, p = load_roster(), load_json(DATA / "stats.json"), Printer(a)
+    roster, (stats, log), p = load_roster(), load_stats(), Printer(a)
     for folder in ("boards", "tank-guides", "stats-guides", "previews"):
         (ROOT / folder).mkdir(exist_ok=True)
     for name, make in BOARDS.items():
@@ -126,6 +127,7 @@ def main():
             book.append((f"{faction.capitalize()} {kind}", ROOT / folder / f"{name}.pdf", f"{folder}/{name}"))
     p.combine("stats-guides/all-full-stats-guides", "Foxhole: all full stats guides", book)
     save_json(DATA / "build.json", p.made)
+    record(log)
     write_pages(roster, stats)
     save_json(CACHE / "build-report.json", {"changed": p.changed, "warnings": p.warnings})
     print(f"{len(p.changed)} PDF set(s) rebuilt, {len(p.made) - len(p.changed)} unchanged")

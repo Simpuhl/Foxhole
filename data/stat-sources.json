@@ -1,0 +1,1222 @@
+{
+ "fields": {
+  "vehicle_hp": {
+   "game": 186,
+   "wiki": 0,
+   "compared": 186,
+   "equal": 186
+  },
+  "disable": {
+   "game": 142,
+   "wiki": 0,
+   "compared": 142,
+   "equal": 142
+  },
+  "repair": {
+   "game": 176,
+   "wiki": 0,
+   "compared": 176,
+   "equal": 176
+  },
+  "armour_hp": {
+   "game": 98,
+   "wiki": 0,
+   "compared": 98,
+   "equal": 98
+  },
+  "min_pen_chance": {
+   "game": 98,
+   "wiki": 0,
+   "compared": 98,
+   "equal": 98
+  },
+  "max_pen_chance": {
+   "game": 94,
+   "wiki": 0,
+   "compared": 94,
+   "equal": 94
+  },
+  "fuelcap": {
+   "game": 139,
+   "wiki": 16,
+   "compared": 139,
+   "equal": 139
+  },
+  "fuelrate": {
+   "game": 108,
+   "wiki": 15,
+   "compared": 108,
+   "equal": 108
+  },
+  "speed": {
+   "game": 108,
+   "wiki": 16,
+   "compared": 108,
+   "equal": 108
+  },
+  "offspeed": {
+   "game": 108,
+   "wiki": 13,
+   "compared": 108,
+   "equal": 108
+  },
+  "crew + passengers": {
+   "game": 0,
+   "wiki": 183,
+   "compared": 183,
+   "equal": 157
+  },
+  "ReloadTime": {
+   "game": 170,
+   "wiki": 8,
+   "compared": 165,
+   "equal": 154
+  },
+  "RangeMax": {
+   "game": 165,
+   "wiki": 6,
+   "compared": 162,
+   "equal": 142
+  },
+  "RangeEffective": {
+   "game": 63,
+   "wiki": 3,
+   "compared": 53,
+   "equal": 43
+  },
+  "FireRate": {
+   "game": 55,
+   "wiki": 117,
+   "compared": 54,
+   "equal": 48
+  },
+  "MagazineSize": {
+   "game": 117,
+   "wiki": 2,
+   "compared": 113,
+   "equal": 113
+  },
+  "cost": {
+   "game": 188,
+   "wiki": 2,
+   "compared": 190,
+   "equal": 188
+  },
+  "InputVehicle": {
+   "game": 54,
+   "wiki": 0,
+   "compared": 54,
+   "equal": 54
+  },
+  "InputPower": {
+   "game": 108,
+   "wiki": 0,
+   "compared": 108,
+   "equal": 108
+  },
+  "ProductionTime": {
+   "game": 108,
+   "wiki": 0,
+   "compared": 108,
+   "equal": 108
+  },
+  "boostspeed": {
+   "game": 10,
+   "wiki": 1,
+   "compared": 10,
+   "equal": 10
+  },
+  "fueltype": {
+   "game": 36,
+   "wiki": 2,
+   "compared": 36,
+   "equal": 36
+  },
+  "fuelrate_water": {
+   "game": 35,
+   "wiki": 0,
+   "compared": 35,
+   "equal": 35
+  },
+  "structure_hp": {
+   "game": 3,
+   "wiki": 0,
+   "compared": 3,
+   "equal": 3
+  },
+  "airspeed": {
+   "game": 16,
+   "wiki": 0,
+   "compared": 16,
+   "equal": 16
+  },
+  "aircraft parts": {
+   "game": 12,
+   "wiki": 0,
+   "compared": 12,
+   "equal": 12
+  }
+ },
+ "changed": [
+  {
+   "item": "Gallagher Brigand Mk. I",
+   "where": "7.92mm Machine Gun",
+   "field": "RangeMax",
+   "wiki": "40",
+   "game": "45",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Gallagher Outlaw Mk. II",
+   "where": "7.92mm Hull Machine Gun",
+   "field": "RangeMax",
+   "wiki": "40",
+   "game": "45",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Gallagher Thornfall Mk. VI",
+   "where": "7.92mm Machine Gun",
+   "field": "RangeMax",
+   "wiki": "40",
+   "game": "45",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Gallagher Thornfall Mk. VI",
+   "where": "Bonesaw Mortar Launchers",
+   "field": "RangeMax",
+   "wiki": "30",
+   "game": "35",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Lance-50 “Lampades”",
+   "where": "921 Ogre Rockets Battery",
+   "field": "ReloadTime",
+   "wiki": "5",
+   "game": "6",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Flood Veilcleave Mk. X",
+   "where": "921 Ogre Rockets Battery",
+   "field": "ReloadTime",
+   "wiki": "5",
+   "game": "6",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "O'Brien V.110",
+   "where": "7.92mm Twin-Barrel Machine Gun",
+   "field": "RangeMax",
+   "wiki": "40",
+   "game": "45",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "O'Brien V.121 Highlander",
+   "where": "7.92mm Twin-Barrel Machine Gun",
+   "field": "RangeMax",
+   "wiki": "40",
+   "game": "45",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "T3 “Xiphos”",
+   "where": "7.92mm Twin-Barrel Machine Gun",
+   "field": "RangeMax",
+   "wiki": "40",
+   "game": "45",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Armoured Fighting Tractor",
+   "where": "7.92mm Twin-Barrel Machine Gun",
+   "field": "RangeMax",
+   "wiki": "40",
+   "game": "45",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Armoured Fighting Tractor",
+   "where": "7.92mm Twin-Barrel Machine Gun",
+   "field": "RangeEffective",
+   "wiki": null,
+   "game": "40",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Luminary Mk. VI Emissary",
+   "where": "20mm Anti-Aircraft Machine Gun",
+   "field": "RangeMax",
+   "wiki": "75",
+   "game": "65",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Luminary Mk. IV Herald",
+    "A51 Venti “Daedalus”"
+   ]
+  },
+  {
+   "item": "Luminary Mk. VI Emissary",
+   "where": "20mm Anti-Aircraft Machine Gun",
+   "field": "RangeEffective",
+   "wiki": "50",
+   "game": "40",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Luminary Mk. IV Herald",
+    "A51 Venti “Daedalus”"
+   ]
+  },
+  {
+   "item": "Luminary Mk. VI Emissary",
+   "where": "Surface Water Mine",
+   "field": "ReloadTime",
+   "wiki": "10",
+   "game": "6",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "A51 Venti “Daedalus”"
+   ]
+  },
+  {
+   "item": "Luminary Mk. IV Herald",
+   "where": "Mini Torpedoes",
+   "field": "ReloadTime",
+   "wiki": "10",
+   "game": "4.5",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "A59 Venti “Perdix”"
+   ]
+  },
+  {
+   "item": "Luminary Mk. II Harbinger",
+   "where": "Repeating 14.5mm Cannon",
+   "field": "FireRate",
+   "wiki": "78",
+   "game": "75",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Tulka I1.9 White Raven",
+   "where": "20mm Triple Machine Gun",
+   "field": "RangeEffective",
+   "wiki": "50",
+   "game": "45",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "M925 Austringer Man-O-War",
+   "where": "Tenta Torpedoes",
+   "field": "ReloadTime",
+   "wiki": "10",
+   "game": "6",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Rinnspeir Mk. I Zealot",
+   "where": "12.7mm Defensive Machine Gun",
+   "field": "RangeMax",
+   "wiki": "50",
+   "game": "70",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Tulka S2 Wyvern",
+    "M925 Austringer Man-O-War",
+    "Daimon eO-1 “Siren”"
+   ]
+  },
+  {
+   "item": "Rinnspeir Mk. I Zealot",
+   "where": "12.7mm Defensive Machine Gun",
+   "field": "RangeEffective",
+   "wiki": "35",
+   "game": "50",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Tulka S2 Wyvern",
+    "M925 Austringer Man-O-War",
+    "Daimon eO-1 “Siren”"
+   ]
+  },
+  {
+   "item": "Tulka P4 Welkinrive",
+   "where": "12.7mm Defensive MG Turret",
+   "field": "RangeMax",
+   "wiki": "50",
+   "game": "70",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Tulka S2 Wyvern",
+    "M925 Austringer Man-O-War",
+    "Daimon eO-1 “Siren”"
+   ]
+  },
+  {
+   "item": "Tulka P4 Welkinrive",
+   "where": "12.7mm Defensive MG Turret",
+   "field": "RangeEffective",
+   "wiki": "35",
+   "game": "50",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Tulka S2 Wyvern",
+    "M925 Austringer Man-O-War",
+    "Daimon eO-1 “Siren”"
+   ]
+  },
+  {
+   "item": "Tulka P4 Welkinrive",
+   "where": "12.7mm Defensive Machine Gun",
+   "field": "RangeMax",
+   "wiki": "50",
+   "game": "70",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Tulka S2 Wyvern",
+    "M925 Austringer Man-O-War",
+    "Daimon eO-1 “Siren”"
+   ]
+  },
+  {
+   "item": "Tulka P4 Welkinrive",
+   "where": "12.7mm Defensive Machine Gun",
+   "field": "RangeEffective",
+   "wiki": "35",
+   "game": "50",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Tulka S2 Wyvern",
+    "M925 Austringer Man-O-War",
+    "Daimon eO-1 “Siren”"
+   ]
+  },
+  {
+   "item": "A59 Venti “Perdix”",
+   "where": "20mm Anti-Aircraft Machine Gun",
+   "field": "RangeMax",
+   "wiki": "75",
+   "game": "65",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Luminary Mk. IV Herald",
+    "A51 Venti “Daedalus”"
+   ]
+  },
+  {
+   "item": "A59 Venti “Perdix”",
+   "where": "20mm Anti-Aircraft Machine Gun",
+   "field": "RangeEffective",
+   "wiki": "50",
+   "game": "40",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Luminary Mk. IV Herald",
+    "A51 Venti “Daedalus”"
+   ]
+  },
+  {
+   "item": "Daimon aK-5 “Harpy”",
+   "where": "Quad 14.5mm Anti Tank Rifles",
+   "field": "ReloadTime",
+   "wiki": null,
+   "game": "5",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Daimon aK-5 “Harpy”",
+   "where": "Quad 14.5mm Anti Tank Rifles",
+   "field": "RangeMax",
+   "wiki": null,
+   "game": "75",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Daimon aK-5 “Harpy”",
+   "where": "Quad 14.5mm Anti Tank Rifles",
+   "field": "RangeEffective",
+   "wiki": null,
+   "game": "50",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Daimon aK-5 “Harpy”",
+   "where": "Quad 14.5mm Anti Tank Rifles",
+   "field": "FireRate",
+   "wiki": null,
+   "game": "133.3",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Daimon aK-5 “Harpy”",
+   "where": "Quad 14.5mm Anti Tank Rifles",
+   "field": "MagazineSize",
+   "wiki": null,
+   "game": "20",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Daimon aK-5 “Harpy”",
+   "where": "Twin 20mm Defensive Machine Guns",
+   "field": "ReloadTime",
+   "wiki": null,
+   "game": "7.5",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Daimon aK-5 “Harpy”",
+   "where": "Twin 20mm Defensive Machine Guns",
+   "field": "RangeMax",
+   "wiki": null,
+   "game": "70",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Daimon aK-5 “Harpy”",
+   "where": "Twin 20mm Defensive Machine Guns",
+   "field": "RangeEffective",
+   "wiki": null,
+   "game": "50",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Daimon aK-5 “Harpy”",
+   "where": "Twin 20mm Defensive Machine Guns",
+   "field": "MagazineSize",
+   "wiki": null,
+   "game": "75",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Mergo-4 “Myrmidon”",
+   "where": "Dual 12.7mm Defensive Machine Gun",
+   "field": "RangeMax",
+   "wiki": "50",
+   "game": "70",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Tulka S2 Wyvern",
+    "M925 Austringer Man-O-War",
+    "Daimon eO-1 “Siren”"
+   ]
+  },
+  {
+   "item": "Mergo-4 “Myrmidon”",
+   "where": "Dual 12.7mm Defensive Machine Gun",
+   "field": "RangeEffective",
+   "wiki": "35",
+   "game": "50",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Tulka S2 Wyvern",
+    "M925 Austringer Man-O-War",
+    "Daimon eO-1 “Siren”"
+   ]
+  },
+  {
+   "item": "Daimon eO-1 “Siren”",
+   "where": "Tenta Torpedoes",
+   "field": "ReloadTime",
+   "wiki": "10",
+   "game": "6",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "V-5b Pegasus",
+   "where": "12.7mm Defensive Machine Gun",
+   "field": "RangeMax",
+   "wiki": "50",
+   "game": "70",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Tulka S2 Wyvern",
+    "M925 Austringer Man-O-War",
+    "Daimon eO-1 “Siren”"
+   ]
+  },
+  {
+   "item": "V-5b Pegasus",
+   "where": "12.7mm Defensive Machine Gun",
+   "field": "RangeEffective",
+   "wiki": "35",
+   "game": "50",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Tulka S2 Wyvern",
+    "M925 Austringer Man-O-War",
+    "Daimon eO-1 “Siren”"
+   ]
+  },
+  {
+   "item": "V-1 Tzykalia",
+   "where": "12.7mm Defensive MG Turret",
+   "field": "RangeMax",
+   "wiki": "50",
+   "game": "70",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Tulka S2 Wyvern",
+    "M925 Austringer Man-O-War",
+    "Daimon eO-1 “Siren”"
+   ]
+  },
+  {
+   "item": "V-1 Tzykalia",
+   "where": "12.7mm Defensive MG Turret",
+   "field": "RangeEffective",
+   "wiki": "35",
+   "game": "50",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Tulka S2 Wyvern",
+    "M925 Austringer Man-O-War",
+    "Daimon eO-1 “Siren”"
+   ]
+  },
+  {
+   "item": "V-1 Tzykalia",
+   "where": "2 x 12.7mm Defensive Machine Gun",
+   "field": "RangeMax",
+   "wiki": "50",
+   "game": "70",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Tulka S2 Wyvern",
+    "M925 Austringer Man-O-War",
+    "Daimon eO-1 “Siren”"
+   ]
+  },
+  {
+   "item": "V-1 Tzykalia",
+   "where": "2 x 12.7mm Defensive Machine Gun",
+   "field": "RangeEffective",
+   "wiki": "35",
+   "game": "50",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Tulka S2 Wyvern",
+    "M925 Austringer Man-O-War",
+    "Daimon eO-1 “Siren”"
+   ]
+  },
+  {
+   "item": "68A-4 Ronan Fathomer",
+   "where": "20mm Quad Machine Gun",
+   "field": "RangeEffective",
+   "wiki": null,
+   "game": "40",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "74b-1 Ronan Gunship",
+   "where": "Mortar Cannon",
+   "field": "FireRate",
+   "wiki": "22.5",
+   "game": "16.4",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Hodari",
+   "where": "Mini Torpedo Tubes",
+   "field": "ReloadTime",
+   "wiki": null,
+   "game": "13",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Hodari",
+   "where": "Mini Torpedo Tubes",
+   "field": "RangeMax",
+   "wiki": null,
+   "game": "30-150",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "AF-e “Palaemon”"
+   ]
+  },
+  {
+   "item": "Hodari",
+   "where": "12.7mm Defensive Machine Gun",
+   "field": "ReloadTime",
+   "wiki": null,
+   "game": "3.5",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Conqueror",
+    "Bellweather by VAC"
+   ]
+  },
+  {
+   "item": "Hodari",
+   "where": "12.7mm Defensive Machine Gun",
+   "field": "RangeMax",
+   "wiki": "35",
+   "game": "45",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Conqueror"
+   ]
+  },
+  {
+   "item": "Hodari",
+   "where": "12.7mm Defensive Machine Gun",
+   "field": "RangeEffective",
+   "wiki": null,
+   "game": "40",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Conqueror"
+   ]
+  },
+  {
+   "item": "Hodari",
+   "where": "12.7mm Defensive Machine Gun",
+   "field": "MagazineSize",
+   "wiki": null,
+   "game": "75",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Conqueror",
+    "Bellweather by VAC"
+   ]
+  },
+  {
+   "item": "Nakki",
+   "where": "2 x Torpedo Tube",
+   "field": "FireRate",
+   "wiki": "4.5",
+   "game": "4.3",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Mercy",
+   "where": "2 x 20mm Machine Gun",
+   "field": "RangeEffective",
+   "wiki": null,
+   "game": "40",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Mercy",
+   "where": "2 x 12.7mm Machine Gun",
+   "field": "ReloadTime",
+   "wiki": "3.5",
+   "game": "4.5",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Blacksteele"
+   ]
+  },
+  {
+   "item": "Callahan",
+   "where": "2 x 12.7mm Machine Gun",
+   "field": "ReloadTime",
+   "wiki": "3.5",
+   "game": "4.5",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Blacksteele"
+   ]
+  },
+  {
+   "item": "K-81e “Sombre”",
+   "where": "20mm Quad Machine Gun",
+   "field": "RangeEffective",
+   "wiki": null,
+   "game": "40",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Type C - “Charon”",
+   "where": "Mortar Cannon",
+   "field": "FireRate",
+   "wiki": "22.5",
+   "game": "16.4",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "AF-e “Palaemon”",
+   "where": "Mini Torpedo Tubes",
+   "field": "ReloadTime",
+   "wiki": "2",
+   "game": "13",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "AF-e “Palaemon”",
+   "where": "12.7mm Defensive Machine Gun",
+   "field": "ReloadTime",
+   "wiki": null,
+   "game": "3.5",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Conqueror",
+    "Bellweather by VAC"
+   ]
+  },
+  {
+   "item": "AF-e “Palaemon”",
+   "where": "12.7mm Defensive Machine Gun",
+   "field": "RangeMax",
+   "wiki": "35",
+   "game": "45",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Conqueror"
+   ]
+  },
+  {
+   "item": "AF-e “Palaemon”",
+   "where": "12.7mm Defensive Machine Gun",
+   "field": "RangeEffective",
+   "wiki": null,
+   "game": "40",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Conqueror"
+   ]
+  },
+  {
+   "item": "AF-e “Palaemon”",
+   "where": "12.7mm Defensive Machine Gun",
+   "field": "MagazineSize",
+   "wiki": null,
+   "game": "75",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Conqueror",
+    "Bellweather by VAC"
+   ]
+  },
+  {
+   "item": "AC-b “Trident”",
+   "where": "2 x Torpedo Tube",
+   "field": "FireRate",
+   "wiki": "4.5",
+   "game": "4.3",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Poseidon",
+   "where": "4 x 20mm Machine Gun",
+   "field": "RangeEffective",
+   "wiki": null,
+   "game": "40",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  },
+  {
+   "item": "Bellweather by VAC",
+   "where": "12.7mm Machine Gun",
+   "field": "RangeMax",
+   "wiki": "40",
+   "game": "45",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Conqueror"
+   ]
+  },
+  {
+   "item": "Bellweather by VAC",
+   "where": "12.7mm Machine Gun",
+   "field": "RangeEffective",
+   "wiki": null,
+   "game": "40",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Conqueror"
+   ]
+  },
+  {
+   "item": "BMS - Bluefin",
+   "where": "2 x 12.7mm Machine Gun",
+   "field": "ReloadTime",
+   "wiki": "3.5",
+   "game": "3",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Titan"
+   ]
+  },
+  {
+   "item": "BMS - Longhook",
+   "where": "2 x 12.7mm Machine Gun",
+   "field": "ReloadTime",
+   "wiki": "3.5",
+   "game": "3",
+   "used": "game",
+   "note": "",
+   "confirmed_by": [
+    "Titan"
+   ]
+  },
+  {
+   "item": "Storm Tank",
+   "where": "40mm Cannon",
+   "field": "FireRate",
+   "wiki": "10.9",
+   "game": "12.6",
+   "used": "game",
+   "note": "",
+   "confirmed_by": []
+  }
+ ],
+ "kept": [
+  {
+   "item": "Niska Mk. III Scar Twin",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "4",
+   "game": "7",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "Mulloy LPC",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "8",
+   "game": "2",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "MacConmara Shorerunner",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "24",
+   "game": "2",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "68A-4 Ronan Fathomer",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "9",
+   "game": "3",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "74b-1 Ronan Gunship",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "11",
+   "game": "5",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "Hodari",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "4",
+   "game": "5",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "Nakki",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "8",
+   "game": "10",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "Blacksteele",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "12",
+   "game": "10",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "Mercy",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "12",
+   "game": "11",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "Callahan",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "16",
+   "game": "13",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "AB-8 “Acheron”",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "8",
+   "game": "2",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "AB-11 “Doru”",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "9",
+   "game": "3",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "Interceptor PA-12",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "24",
+   "game": "2",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "K-81e “Sombre”",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "4",
+   "game": "2",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "Type C - “Charon”",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "11",
+   "game": "5",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "AF-e “Palaemon”",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "4",
+   "game": "5",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "AC-b “Trident”",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "8",
+   "game": "10",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "Conqueror",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "12",
+   "game": "10",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "Poseidon",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "8",
+   "game": "7",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "Titan",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "12",
+   "game": "9",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "BMS - Aquatipper",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "7",
+   "game": "1",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "Das Krokodil by VAC",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "8",
+   "game": "2",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "BMS - Ironship",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "9",
+   "game": "3",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "Bellweather by VAC",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "8",
+   "game": "2",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "BMS - Bowhead",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "3",
+   "game": "2",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "BMS - Longhook",
+   "where": "",
+   "field": "crew + passengers",
+   "wiki": "4",
+   "game": "3",
+   "used": "wiki",
+   "note": "cross-check only"
+  },
+  {
+   "item": "Storm Tank",
+   "where": "Garage",
+   "field": "cost",
+   "wiki": "120 Relic Materials",
+   "game": "240 Relic Materials",
+   "used": "wiki",
+   "note": "official notes for hotfix 1.62.11.5 lowered it to the wiki's number, and the files still have the old one"
+  },
+  {
+   "item": "PL-1 “Phalanx”",
+   "where": "Garage",
+   "field": "cost",
+   "wiki": "600 Relic Materials",
+   "game": "2400 Relic Materials",
+   "used": "wiki",
+   "note": "official notes for hotfix 1.62.11.5 lowered it to the wiki's number, and the files still have the old one"
+  }
+ ]
+}

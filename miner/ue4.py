@@ -68,6 +68,11 @@ class Pkg:
                 s.nm(r);s.nm(r);sz2,_=r.u('ii');sn=s.nm(r);r.p+=17
                 return [s.st(r,sn,sz2//max(n,1)) for _ in range(n)]
             return [s.val(r,x,None if x!='ByteProperty' else 'None',0) for _ in range(n)]
+        if t=='MapProperty':                                # a list of (key, value); structs inside are tagged properties
+            kt,vt=x
+            one=lambda q:s.props(r) if q=='StructProperty' else s.val(r,q,'None',0)
+            for _ in range(r.i()):one(kt)                   # keys to remove from the parent's map
+            return [(one(kt),one(vt)) for _ in range(r.i())]
         if t=='TextProperty':
             r.u('I');h=r.u('b')
             return (r.fs(),r.fs(),r.fs())[2] if h==0 else ''

@@ -15,7 +15,7 @@ The owner wanted a picture of every Foxhole tank on his second monitor so he cou
 | Folder | What is in it |
 |---|---|
 | `boards/` `renders/` `stats-guides/` `tank-guides/` `previews/` | The published files. Public links point here, so the paths are fixed |
-| `data/` | The roster, wiki stats, manifest and ignore list |
+| `data/` | The roster, game and wiki stats, manifest and ignore list |
 | `miner/` | Reads the game's archive, works out the parts of each vehicle and renders them |
 | `tools/` | Wiki fetch, boards, guides, galleries, README numbers, checks and the one-step update |
 | `docs/` | This guide and the others |
@@ -28,8 +28,8 @@ It differs from the three wiki repos in two ways. The published folders are at t
 - **Checked against the live wiki on 1 January 2027:** every stat of every item that is still in the game. The queries were run from a browser tab on the wiki.
 - **Not yet run: `run.ps1` on Windows itself.** The Python is the same, but the first Windows run is the first time the renderer is compiled there (with the `ziglang` package) and the first time `fetch_wiki.py` talks to the wiki without a browser. Start with `.\run.ps1 -Status`, then `.\run.ps1 -Only nakki`. If something fails, give Claude the message.
 
-## Next job
-Take the stats from the game files instead of the wiki. It was probed and most of it works: [stats-from-game.md](stats-from-game.md).
+## Stats
+Most stats come from the game files since 1 January 2027. What is proven, what is not, and what is left to solve: [stats-from-game.md](stats-from-game.md).
 
 ## Ideas from readers, not started
 Ask the owner before doing these.

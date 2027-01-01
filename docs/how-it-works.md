@@ -1,7 +1,8 @@
 # How it works
 
 ```
-Foxhole's .pak --miner/--> renders/*.png --+
+Foxhole's .pak --miner/mine.py---> renders/*.png ----------+
+Foxhole's .pak --miner/stats.py--> data/game-stats.json ---+
 foxhole.wiki.gg --tools/fetch_wiki.py--> data/stats.json --+--tools/build.py--> boards, guides, galleries, README
 data/roster.json (names, order, nicknames, camera) --------+
 ```
@@ -18,7 +19,9 @@ Foxhole runs on Unreal Engine 4. Its content is in `War/Content/Paks/War-Windows
 | `miner/raytracer.c`, `raytracer.py` | The renderer, compiled on first use into `.cache/` |
 | `miner/render.py` | Scene, camera, light, waterline, and the grading that matches in-game photos |
 | `miner/mine.py` | Compares game and repository, and renders what is needed |
-| `miner/probe_stats.py` | Compares stats in the game files with the wiki. The start of [the next job](stats-from-game.md) |
+| `miner/stats.py` | Reads the stats into `data/game-stats.json`. [Where each one comes from](stats-from-game.md) |
+| `miner/probe_stats.py` | Prints the raw table rows of one vehicle with `--dump CODENAME` |
+| `tools/merge_stats.py` | Picks the game's or the wiki's value for each field and lists the differences |
 
 A real vehicle is a blueprint that sets its own `CodeName` and has a `DisplayName`. Base classes set no code name. Structures other than emplaced guns are not looked at.
 

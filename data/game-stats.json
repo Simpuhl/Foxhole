@@ -1,0 +1,8260 @@
+{
+ "pak": "2bcbeda74eb7",
+ "read": "2027-01-01",
+ "items": {
+  "T12 “Actaeon” Tankette": {
+   "vehicle_hp": "1150",
+   "disable": "30",
+   "repair": "70",
+   "armour_hp": "7200",
+   "min_pen_chance": "60",
+   "max_pen_chance": "90",
+   "fuelcap": "150",
+   "fuelrate": "6",
+   "fuelrate_water": "6",
+   "speed": "6.33",
+   "offspeed": "5.38",
+   "seats": 4,
+   "field_cost": [
+    [
+     "Refined Materials",
+     35
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "TanketteCGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "40",
+     "RangeEffective": "35"
+    }
+   ]
+  },
+  "T13 “Deioneus” Rocket Battery": {
+   "vehicle_hp": "1350",
+   "disable": "30",
+   "repair": "100",
+   "armour_hp": "7200",
+   "min_pen_chance": "55",
+   "max_pen_chance": "80",
+   "fuelcap": "150",
+   "fuelrate": "9",
+   "fuelrate_water": "9",
+   "speed": "6.33",
+   "offspeed": "4.43",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     60
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "600",
+     "InputVehicle": "T12 “Actaeon” Tankette",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       20
+      ],
+      [
+       "Assembly Materials I",
+       15
+      ],
+      [
+       "Assembly Materials III",
+       3
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "TanketteMultiCGunner",
+     "ammo": [
+      "4C-Fire Rocket"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "9",
+     "RangeMax": "400",
+     "RangeMin": "350"
+    }
+   ]
+  },
+  "T14 “Vesta” Tankette": {
+   "vehicle_hp": "1350",
+   "disable": "30",
+   "repair": "100",
+   "armour_hp": "7200",
+   "min_pen_chance": "55",
+   "max_pen_chance": "80",
+   "fuelcap": "150",
+   "fuelrate": "9",
+   "fuelrate_water": "9",
+   "speed": "6.33",
+   "offspeed": "4.43",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     60
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "600",
+     "InputVehicle": "T12 “Actaeon” Tankette",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       10
+      ],
+      [
+       "Assembly Materials I",
+       15
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "TanketteFlameCGunner",
+     "ammo": [
+      "Flame Ammo"
+     ],
+     "ReloadTime": "5.5",
+     "MagazineSize": "100",
+     "RangeMax": "15",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "T20 “Ixion” Tankette": {
+   "vehicle_hp": "1350",
+   "disable": "30",
+   "repair": "100",
+   "armour_hp": "7200",
+   "min_pen_chance": "55",
+   "max_pen_chance": "80",
+   "fuelcap": "150",
+   "fuelrate": "6",
+   "fuelrate_water": "6",
+   "speed": "6.33",
+   "offspeed": "4.43",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     60
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "T12 “Actaeon” Tankette",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       10
+      ],
+      [
+       "Assembly Materials I",
+       15
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "TanketteOffensiveCGunner",
+     "ammo": [
+      "30mm"
+     ],
+     "ReloadTime": "4.5",
+     "FireRate": "9.2",
+     "RangeMax": "35",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "King Spire Mk. I": {
+   "vehicle_hp": "1350",
+   "disable": "30",
+   "repair": "100",
+   "armour_hp": "8000",
+   "min_pen_chance": "50",
+   "max_pen_chance": "90",
+   "fuelcap": "350",
+   "fuelrate": "9",
+   "fuelrate_water": "9",
+   "speed": "7.21",
+   "offspeed": "5.05",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     70
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "ScoutTankWGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "125",
+     "RangeMax": "40",
+     "RangeEffective": "35"
+    }
+   ]
+  },
+  "King Gallant Mk. II": {
+   "vehicle_hp": "1350",
+   "disable": "30",
+   "repair": "100",
+   "armour_hp": "8500",
+   "min_pen_chance": "50",
+   "max_pen_chance": "90",
+   "fuelcap": "350",
+   "fuelrate": "15.75",
+   "fuelrate_water": "15.75",
+   "speed": "6.53",
+   "offspeed": "4.57",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     90
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "King Spire Mk. I",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       5
+      ],
+      [
+       "Assembly Materials III",
+       5
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "ScoutTankOffensiveWGunner",
+     "ammo": [
+      "30mm"
+     ],
+     "ReloadTime": "5",
+     "FireRate": "8.6",
+     "RangeMax": "35",
+     "RangeMin": "1.5"
+    }
+   ]
+  },
+  "King Jester Mk. I-1": {
+   "vehicle_hp": "1350",
+   "disable": "30",
+   "repair": "100",
+   "armour_hp": "6500",
+   "min_pen_chance": "50",
+   "max_pen_chance": "90",
+   "fuelcap": "350",
+   "fuelrate": "13.5",
+   "fuelrate_water": "13.5",
+   "speed": "6.67",
+   "offspeed": "4.67",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     90
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "600",
+     "InputVehicle": "King Spire Mk. I",
+     "parts": [],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       5
+      ],
+      [
+       "Assembly Materials I",
+       15
+      ],
+      [
+       "Assembly Materials III",
+       3
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "ScoutTankMultiWGunner",
+     "ammo": [
+      "Shatter Missile"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "4",
+     "RangeMax": "40",
+     "RangeMin": "20"
+    }
+   ]
+  },
+  "H-5 “Hatchet”": {
+   "vehicle_hp": "1950",
+   "disable": "30",
+   "repair": "135",
+   "armour_hp": "9100",
+   "min_pen_chance": "33",
+   "max_pen_chance": "67",
+   "fuelcap": "325",
+   "fuelrate": "9",
+   "fuelrate_water": "9",
+   "speed": "8.27",
+   "offspeed": "5.79",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     115
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "LightTankGunnerC",
+     "ammo": [
+      "40mm"
+     ],
+     "ReloadTime": "5.5",
+     "FireRate": "8",
+     "RangeMax": "40",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "H-8 “Kranesca”": {
+   "vehicle_hp": "2250",
+   "disable": "30",
+   "repair": "160",
+   "armour_hp": "9100",
+   "min_pen_chance": "33",
+   "max_pen_chance": "67",
+   "fuelcap": "300",
+   "fuelrate": "13.5",
+   "fuelrate_water": "13.5",
+   "speed": "7.72",
+   "offspeed": "5.41",
+   "boostspeed": "12.27",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     160
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "H-5 “Hatchet”",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       5
+      ],
+      [
+       "Assembly Materials I",
+       20
+      ],
+      [
+       "Assembly Materials IV",
+       5
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LightTankGunnerC",
+     "ammo": [
+      "40mm"
+     ],
+     "ReloadTime": "5.5",
+     "FireRate": "8",
+     "RangeMax": "40",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "H-10 “Pelekys”": {
+   "vehicle_hp": "1750",
+   "disable": "30",
+   "repair": "135",
+   "armour_hp": "7250",
+   "min_pen_chance": "35",
+   "max_pen_chance": "67",
+   "fuelcap": "325",
+   "fuelrate": "9",
+   "fuelrate_water": "9",
+   "speed": "8.15",
+   "offspeed": "5.71",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     145
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "H-5 “Hatchet”",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       8
+      ],
+      [
+       "Assembly Materials II",
+       20
+      ],
+      [
+       "Assembly Materials III",
+       5
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LightTankOffensiveGunnerC",
+     "ammo": [
+      "68mm"
+     ],
+     "ReloadTime": "4.5",
+     "FireRate": "9.2",
+     "RangeMax": "45",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "H-19 “Vulcan”": {
+   "vehicle_hp": "1950",
+   "disable": "30",
+   "repair": "145",
+   "armour_hp": "9100",
+   "min_pen_chance": "33",
+   "max_pen_chance": "67",
+   "fuelcap": "325",
+   "fuelrate": "13.5",
+   "fuelrate_water": "13.5",
+   "speed": "7.88",
+   "offspeed": "5.52",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     135
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "H-5 “Hatchet”",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       8
+      ],
+      [
+       "Assembly Materials II",
+       20
+      ],
+      [
+       "Assembly Materials III",
+       5
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LightTankFlameCGunner",
+     "ammo": [
+      "Flame Ammo"
+     ],
+     "ReloadTime": "5.5",
+     "MagazineSize": "100",
+     "RangeMax": "18",
+     "RangeMin": "3"
+    }
+   ]
+  },
+  "HA-1 “Sagaris”": {
+   "vehicle_hp": "1950",
+   "disable": "30",
+   "repair": "135",
+   "armour_hp": "9100",
+   "min_pen_chance": "33",
+   "max_pen_chance": "67",
+   "fuelcap": "325",
+   "fuelrate": "9",
+   "fuelrate_water": "9",
+   "speed": "8.27",
+   "offspeed": "5.79",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     125
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "LightTank3CGunner",
+     "ammo": [
+      "Absol Anti-Aircraft Rounds"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "6",
+     "RangeMax": "25",
+     "RangeMin": "20"
+    }
+   ]
+  },
+  "Devitt Mk. III": {
+   "vehicle_hp": "1950",
+   "disable": "30",
+   "repair": "135",
+   "armour_hp": "10000",
+   "min_pen_chance": "30",
+   "max_pen_chance": "67",
+   "fuelcap": "300",
+   "fuelrate": "11.25",
+   "fuelrate_water": "11.25",
+   "speed": "8.27",
+   "offspeed": "5.79",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     120
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "LightTankGunnerW",
+     "ammo": [
+      "40mm"
+     ],
+     "ReloadTime": "5",
+     "FireRate": "8.6",
+     "RangeMax": "40",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "Devitt Ironhide Mk. IV": {
+   "vehicle_hp": "1950",
+   "disable": "20",
+   "repair": "135",
+   "armour_hp": "14000",
+   "min_pen_chance": "30",
+   "max_pen_chance": "67",
+   "fuelcap": "300",
+   "fuelrate": "13.5",
+   "fuelrate_water": "13.5",
+   "speed": "7.72",
+   "offspeed": "5.41",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     150
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "Devitt Mk. III",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       8
+      ],
+      [
+       "Assembly Materials II",
+       20
+      ],
+      [
+       "Assembly Materials III",
+       5
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LightTankGunnerW",
+     "ammo": [
+      "40mm"
+     ],
+     "ReloadTime": "5",
+     "FireRate": "8.6",
+     "RangeMax": "40",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "Devitt-Caine Mk. IV MMR": {
+   "vehicle_hp": "1950",
+   "disable": "30",
+   "repair": "135",
+   "armour_hp": "10000",
+   "min_pen_chance": "30",
+   "max_pen_chance": "67",
+   "fuelcap": "300",
+   "fuelrate": "15.75",
+   "fuelrate_water": "15.75",
+   "speed": "8.27",
+   "offspeed": "5.79",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     150
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "Devitt Mk. III",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       3
+      ],
+      [
+       "Assembly Materials I",
+       20
+      ],
+      [
+       "Assembly Materials IV",
+       3
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LightTankArtilleryWGunner",
+     "ammo": [
+      "Mortar Shell",
+      "Shrapnel Mortar Shell",
+      "Flare Mortar Shell",
+      "Incendiary Mortar Shell"
+     ],
+     "ReloadTime": "3.5",
+     "RangeMax": "80",
+     "RangeMin": "45"
+    }
+   ]
+  },
+  "Sharkey-Devitt Birdeater Mk. I": {
+   "vehicle_hp": "1950",
+   "disable": "30",
+   "repair": "135",
+   "armour_hp": "9100",
+   "min_pen_chance": "33",
+   "max_pen_chance": "67",
+   "fuelcap": "325",
+   "fuelrate": "9",
+   "fuelrate_water": "9",
+   "speed": "8.27",
+   "offspeed": "5.79",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     125
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "LightTank3WGunner",
+     "ammo": [
+      "Absol Anti-Aircraft Rounds"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "6",
+     "RangeMax": "25",
+     "RangeMin": "20"
+    }
+   ]
+  },
+  "HC-2 “Scorpion”": {
+   "vehicle_hp": "3300",
+   "disable": "30",
+   "repair": "160",
+   "armour_hp": "9800",
+   "min_pen_chance": "30",
+   "max_pen_chance": "75",
+   "fuelcap": "300",
+   "fuelrate": "13.5",
+   "fuelrate_water": "13.5",
+   "speed": "5.52",
+   "offspeed": "3.87",
+   "seats": 5,
+   "field_cost": [
+    [
+     "Refined Materials",
+     100
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "LightTank2InfantryCGunnerL",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "200",
+     "RangeMax": "40",
+     "RangeEffective": "35"
+    },
+    {
+     "mount": "LightTank2InfantryCGunnerR",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "200",
+     "RangeMax": "40",
+     "RangeEffective": "35"
+    }
+   ]
+  },
+  "HC-7 “Ballista”": {
+   "vehicle_hp": "3300",
+   "disable": "30",
+   "repair": "160",
+   "armour_hp": "11500",
+   "min_pen_chance": "30",
+   "max_pen_chance": "75",
+   "fuelcap": "300",
+   "fuelrate": "13.5",
+   "fuelrate_water": "13.5",
+   "speed": "5.82",
+   "offspeed": "4.07",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     155
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "180",
+     "InputVehicle": "HC-2 “Scorpion”",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       15
+      ],
+      [
+       "Assembly Materials II",
+       15
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "MortarTankGunner",
+     "ammo": [
+      "250mm “Purity” Shell"
+     ],
+     "ReloadTime": "5.5",
+     "FireRate": "8",
+     "RangeMax": "25",
+     "RangeMin": "6"
+    }
+   ]
+  },
+  "85K-a “Spatha”": {
+   "vehicle_hp": "3650",
+   "disable": "30",
+   "repair": "165",
+   "armour_hp": "13550",
+   "min_pen_chance": "33",
+   "max_pen_chance": "67",
+   "fuelcap": "325",
+   "fuelrate": "13.5",
+   "fuelrate_water": "13.5",
+   "speed": "7.62",
+   "offspeed": "5.33",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     165
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "420",
+     "InputVehicle": "85K-b “Falchion”",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       12
+      ],
+      [
+       "Assembly Materials I",
+       10
+      ],
+      [
+       "Assembly Materials IV",
+       8
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "MediumTankOffensiveCGunner",
+     "ammo": [
+      "40mm"
+     ],
+     "ReloadTime": "3.5",
+     "FireRate": "12",
+     "RangeMax": "40",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "85K-b “Falchion”": {
+   "vehicle_hp": "3650",
+   "disable": "30",
+   "repair": "170",
+   "armour_hp": "12725",
+   "min_pen_chance": "33",
+   "max_pen_chance": "67",
+   "fuelcap": "325",
+   "fuelrate": "13.5",
+   "fuelrate_water": "13.5",
+   "speed": "7.62",
+   "offspeed": "5.33",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     135
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "MediumTankCGunner",
+     "ammo": [
+      "40mm"
+     ],
+     "ReloadTime": "5.5",
+     "FireRate": "8",
+     "RangeMax": "40",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "85V-g “Talos”": {
+   "vehicle_hp": "4000",
+   "disable": "30",
+   "repair": "170",
+   "armour_hp": "13550",
+   "min_pen_chance": "33",
+   "max_pen_chance": "67",
+   "fuelcap": "325",
+   "fuelrate": "22.5",
+   "fuelrate_water": "22.5",
+   "speed": "3.94",
+   "offspeed": "2.76",
+   "seats": 4,
+   "field_cost": [
+    [
+     "Refined Materials",
+     165
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "600",
+     "InputVehicle": "85K-b “Falchion”",
+     "parts": [],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       10
+      ],
+      [
+       "Assembly Materials I",
+       10
+      ],
+      [
+       "Assembly Materials IV",
+       15
+      ],
+      [
+       "Assembly Materials III",
+       15
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "MediumTankLargeCGunner",
+     "ammo": [
+      "75mm"
+     ],
+     "ReloadTime": "6",
+     "FireRate": "10",
+     "RangeMax": "37.5",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "86K-a “Bardiche”": {
+   "vehicle_hp": "4000",
+   "disable": "30",
+   "repair": "200",
+   "armour_hp": "15650",
+   "min_pen_chance": "23",
+   "max_pen_chance": "67",
+   "fuelcap": "375",
+   "fuelrate": "15.75",
+   "fuelrate_water": "15.75",
+   "speed": "6.53",
+   "offspeed": "4.57",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     165
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "MediumTank2CMGGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "5.5",
+     "MagazineSize": "75",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    },
+    {
+     "mount": "MediumTank2CMainGunner",
+     "ammo": [
+      "68mm"
+     ],
+     "ReloadTime": "4.5",
+     "MagazineSize": "2",
+     "RangeMax": "35",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "86K-c “Ranseur”": {
+   "vehicle_hp": "4000",
+   "disable": "30",
+   "repair": "170",
+   "armour_hp": "15650",
+   "min_pen_chance": "23",
+   "max_pen_chance": "67",
+   "fuelcap": "375",
+   "fuelrate": "15.75",
+   "fuelrate_water": "15.75",
+   "speed": "6.53",
+   "offspeed": "4.57",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     185
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "420",
+     "InputVehicle": "86K-a “Bardiche”",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       10
+      ],
+      [
+       "Assembly Materials II",
+       10
+      ],
+      [
+       "Assembly Materials III",
+       10
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "MediumTank2TwinCGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "4.5",
+     "MagazineSize": "200",
+     "RangeMax": "40",
+     "RangeEffective": "35"
+    },
+    {
+     "mount": "MediumTank2TwinCRPG",
+     "ammo": [
+      "RPG"
+     ],
+     "ReloadTime": "5.5",
+     "MagazineSize": "4",
+     "RangeMax": "40"
+    }
+   ]
+  },
+  "90T-v “Nemesis”": {
+   "vehicle_hp": "3650",
+   "disable": "30",
+   "repair": "160",
+   "armour_hp": "10500",
+   "min_pen_chance": "33",
+   "max_pen_chance": "67",
+   "fuelcap": "300",
+   "fuelrate": "11.25",
+   "fuelrate_water": "11.25",
+   "speed": "8.45",
+   "offspeed": "5.92",
+   "seats": 4,
+   "field_cost": [
+    [
+     "Refined Materials",
+     150
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "MediumTank3CFrontGunner",
+     "ammo": [
+      "Tremola Grenade GPb-1"
+     ],
+     "ReloadTime": "3",
+     "MagazineSize": "4"
+    },
+    {
+     "mount": "MediumTank3CGunner",
+     "ammo": [
+      "68mm"
+     ],
+     "ReloadTime": "5",
+     "FireRate": "8.6",
+     "RangeMax": "40",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "Silverhand - Mk. IV": {
+   "vehicle_hp": "3100",
+   "disable": "30",
+   "repair": "170",
+   "armour_hp": "17000",
+   "min_pen_chance": "25",
+   "max_pen_chance": "67",
+   "fuelcap": "325",
+   "fuelrate": "13.5",
+   "fuelrate_water": "13.5",
+   "speed": "7.75",
+   "offspeed": "5.42",
+   "seats": 4,
+   "field_cost": [
+    [
+     "Refined Materials",
+     160
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "MediumTankWFrontGunner",
+     "ammo": [
+      "68mm"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "2",
+     "RangeMax": "35",
+     "RangeMin": "2.5"
+    },
+    {
+     "mount": "MediumTankWGunner",
+     "ammo": [
+      "40mm"
+     ],
+     "ReloadTime": "5.5",
+     "FireRate": "8",
+     "RangeMax": "40",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "Silverhand Chieftain - Mk. VI": {
+   "vehicle_hp": "3100",
+   "disable": "30",
+   "repair": "170",
+   "armour_hp": "15000",
+   "min_pen_chance": "25",
+   "max_pen_chance": "67",
+   "fuelcap": "325",
+   "fuelrate": "13.5",
+   "fuelrate_water": "13.5",
+   "speed": "7.75",
+   "offspeed": "5.42",
+   "seats": 4,
+   "field_cost": [
+    [
+     "Refined Materials",
+     185
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "420",
+     "InputVehicle": "Silverhand - Mk. IV",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       5
+      ],
+      [
+       "Assembly Materials I",
+       10
+      ],
+      [
+       "Assembly Materials IV",
+       8
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "MediumTankSiegeWFrontGunner",
+     "ammo": [
+      "250mm “Purity” Shell"
+     ],
+     "ReloadTime": "5.5",
+     "FireRate": "8",
+     "RangeMax": "25",
+     "RangeMin": "6"
+    },
+    {
+     "mount": "MediumTankSiegeWMGGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "200",
+     "RangeMax": "40",
+     "RangeEffective": "35"
+    }
+   ]
+  },
+  "Silverhand Lordscar - Mk. X": {
+   "vehicle_hp": "3100",
+   "disable": "30",
+   "repair": "200",
+   "armour_hp": "14500",
+   "min_pen_chance": "28",
+   "max_pen_chance": "67",
+   "fuelcap": "375",
+   "fuelrate": "13.5",
+   "fuelrate_water": "13.5",
+   "speed": "7.75",
+   "offspeed": "5.42",
+   "seats": 4,
+   "field_cost": [
+    [
+     "Refined Materials",
+     155
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "600",
+     "InputVehicle": "Silverhand - Mk. IV",
+     "parts": [],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       15
+      ],
+      [
+       "Assembly Materials II",
+       25
+      ],
+      [
+       "Assembly Materials III",
+       25
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "MediumTankATWGunner",
+     "ammo": [
+      "94.5mm"
+     ],
+     "ReloadTime": "6",
+     "FireRate": "10",
+     "RangeMax": "40",
+     "RangeMin": "4"
+    }
+   ]
+  },
+  "Gallagher Brigand Mk. I": {
+   "vehicle_hp": "2950",
+   "disable": "30",
+   "repair": "150",
+   "armour_hp": "11000",
+   "min_pen_chance": "33",
+   "max_pen_chance": "67",
+   "fuelcap": "300",
+   "fuelrate": "9",
+   "fuelrate_water": "9",
+   "speed": "6.67",
+   "offspeed": "4.67",
+   "boostspeed": "9.76",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     150
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "MediumTank2WGunner",
+     "ammo": [
+      "30mm"
+     ],
+     "ReloadTime": "2.5",
+     "MagazineSize": "3",
+     "RangeMax": "40",
+     "RangeMin": "2.5"
+    },
+    {
+     "mount": "MediumTank2WMGGunner",
+     "ammo": [
+      "7.92mm"
+     ],
+     "ReloadTime": "2.5",
+     "MagazineSize": "30",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    }
+   ]
+  },
+  "Gallagher Outlaw Mk. II": {
+   "vehicle_hp": "2950",
+   "disable": "30",
+   "repair": "150",
+   "armour_hp": "11000",
+   "min_pen_chance": "33",
+   "max_pen_chance": "67",
+   "fuelcap": "300",
+   "fuelrate": "9",
+   "fuelrate_water": "9",
+   "speed": "6.67",
+   "offspeed": "4.67",
+   "boostspeed": "9.76",
+   "seats": 4,
+   "field_cost": [
+    [
+     "Refined Materials",
+     150
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "420",
+     "InputVehicle": "Gallagher Brigand Mk. I",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       10
+      ],
+      [
+       "Assembly Materials I",
+       10
+      ],
+      [
+       "Assembly Materials IV",
+       10
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "MediumTank2RangeWAssaultRifle",
+     "ammo": [
+      "7.92mm"
+     ],
+     "ReloadTime": "4",
+     "MagazineSize": "50",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    },
+    {
+     "mount": "MediumTank2RangeWGunner",
+     "ammo": [
+      "40mm"
+     ],
+     "ReloadTime": "5",
+     "FireRate": "8.6",
+     "RangeMax": "45",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "Gallagher Highwayman Mk. III": {
+   "vehicle_hp": "2950",
+   "disable": "30",
+   "repair": "150",
+   "armour_hp": "11000",
+   "min_pen_chance": "33",
+   "max_pen_chance": "67",
+   "fuelcap": "300",
+   "fuelrate": "9",
+   "fuelrate_water": "9",
+   "speed": "6.67",
+   "offspeed": "4.67",
+   "boostspeed": "9.76",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     150
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "420",
+     "InputVehicle": "Gallagher Brigand Mk. I",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       5
+      ],
+      [
+       "Assembly Materials II",
+       10
+      ],
+      [
+       "Assembly Materials III",
+       5
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "MediumTank2MultiWCommanderGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "125",
+     "RangeMax": "40",
+     "RangeEffective": "35"
+    },
+    {
+     "mount": "MediumTank2MultiWGunner",
+     "ammo": [
+      "14.5mm"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "16",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    }
+   ]
+  },
+  "Gallagher Thornfall Mk. VI": {
+   "vehicle_hp": "2650",
+   "disable": "30",
+   "repair": "150",
+   "armour_hp": "11000",
+   "min_pen_chance": "33",
+   "max_pen_chance": "67",
+   "fuelcap": "300",
+   "fuelrate": "9",
+   "fuelrate_water": "9",
+   "speed": "6.67",
+   "offspeed": "4.67",
+   "boostspeed": "9.76",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     150
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "600",
+     "InputVehicle": "Gallagher Brigand Mk. I",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       60
+      ],
+      [
+       "Assembly Materials I",
+       10
+      ],
+      [
+       "Assembly Materials IV",
+       15
+      ],
+      [
+       "Assembly Materials III",
+       15
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "MediumTank2IndirectWGunner",
+     "ammo": [
+      "7.92mm"
+     ],
+     "ReloadTime": "4",
+     "MagazineSize": "50",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    },
+    {
+     "mount": "MediumTank2IndirectWRackGunner",
+     "ammo": [
+      "ARC/RPG"
+     ],
+     "ReloadTime": "5.5",
+     "MagazineSize": "8",
+     "RangeMax": "35",
+     "RangeMin": "13"
+    }
+   ]
+  },
+  "Noble Widow MK. XIV": {
+   "vehicle_hp": "2200",
+   "disable": "30",
+   "repair": "150",
+   "armour_hp": "17650",
+   "min_pen_chance": "22",
+   "max_pen_chance": "50",
+   "fuelcap": "350",
+   "fuelrate": "21",
+   "fuelrate_water": "21",
+   "speed": "5.52",
+   "offspeed": "5.52",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     160
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "DestroyerTankWGunner",
+     "ammo": [
+      "68mm"
+     ],
+     "ReloadTime": "4.5",
+     "FireRate": "9.2",
+     "RangeMax": "40",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "Noble Firebrand Mk. XVII": {
+   "vehicle_hp": "2200",
+   "disable": "30",
+   "repair": "150",
+   "armour_hp": "17650",
+   "min_pen_chance": "22",
+   "max_pen_chance": "50",
+   "fuelcap": "325",
+   "fuelrate": "15.75",
+   "fuelrate_water": "15.75",
+   "speed": "3.94",
+   "offspeed": "3.94",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     160
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "420",
+     "InputVehicle": "Noble Widow MK. XIV",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       10
+      ],
+      [
+       "Assembly Materials II",
+       10
+      ],
+      [
+       "Assembly Materials III",
+       15
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "DestroyerTankWFlameGunner",
+     "ammo": [
+      "Flame Ammo"
+     ],
+     "ReloadTime": "5.5",
+     "MagazineSize": "150",
+     "RangeMax": "18",
+     "RangeMin": "3"
+    }
+   ]
+  },
+  "Lance-36": {
+   "vehicle_hp": "6250",
+   "disable": "30",
+   "repair": "200",
+   "armour_hp": "15650",
+   "min_pen_chance": "25",
+   "max_pen_chance": "50",
+   "fuelcap": "600",
+   "fuelrate": "30",
+   "fuelrate_water": "30",
+   "fueltype": "Heavy Oil",
+   "speed": "6.25",
+   "offspeed": "4.37",
+   "seats": 5,
+   "field_cost": [
+    [
+     "Refined Materials",
+     350
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "64800",
+     "parts": [],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       50
+      ],
+      [
+       "Assembly Materials III",
+       30
+      ],
+      [
+       "Assembly Materials IV",
+       60
+      ],
+      [
+       "Assembly Materials V",
+       35
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "BattleTankCMachineGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "4.5",
+     "MagazineSize": "200",
+     "RangeMax": "40",
+     "RangeEffective": "35"
+    },
+    {
+     "mount": "BattleTankGunner",
+     "ammo": [
+      "75mm"
+     ],
+     "ReloadTime": "6",
+     "FireRate": "10",
+     "RangeMax": "35",
+     "RangeMin": "4"
+    }
+   ]
+  },
+  "Lance-25 “Hasta”": {
+   "vehicle_hp": "6250",
+   "disable": "30",
+   "repair": "230",
+   "armour_hp": "15650",
+   "min_pen_chance": "20",
+   "max_pen_chance": "50",
+   "fuelcap": "750",
+   "fuelrate": "30",
+   "fuelrate_water": "30",
+   "fueltype": "Heavy Oil",
+   "speed": "4.92",
+   "offspeed": "3.45",
+   "seats": 4,
+   "field_cost": [
+    [
+     "Refined Materials",
+     400
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "86400",
+     "parts": [],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       60
+      ],
+      [
+       "Assembly Materials III",
+       65
+      ],
+      [
+       "Assembly Materials IV",
+       45
+      ],
+      [
+       "Assembly Materials V",
+       65
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "BattleTankATCGunner",
+     "ammo": [
+      "94.5mm"
+     ],
+     "ReloadTime": "6",
+     "FireRate": "10",
+     "RangeMax": "40",
+     "RangeMin": "4"
+    }
+   ]
+  },
+  "Lance-46 “Sarissa”": {
+   "vehicle_hp": "6250",
+   "disable": "30",
+   "repair": "200",
+   "armour_hp": "12000",
+   "min_pen_chance": "25",
+   "max_pen_chance": "50",
+   "fuelcap": "600",
+   "fuelrate": "30",
+   "fuelrate_water": "30",
+   "fueltype": "Heavy Oil",
+   "speed": "3.13",
+   "offspeed": "2.19",
+   "seats": 7,
+   "field_cost": [
+    [
+     "Refined Materials",
+     350
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "86400",
+     "parts": [],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       150
+      ],
+      [
+       "Assembly Materials III",
+       65
+      ],
+      [
+       "Assembly Materials IV",
+       40
+      ],
+      [
+       "Assembly Materials V",
+       85
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "BattleTankHeavyArtilleryCGunner",
+     "ammo": [
+      "150mm"
+     ],
+     "ReloadTime": "3",
+     "RangeMax": "250",
+     "RangeMin": "120"
+    }
+   ]
+  },
+  "Lance-50 “Lampades”": {
+   "vehicle_hp": "6250",
+   "disable": "30",
+   "repair": "200",
+   "armour_hp": "15650",
+   "min_pen_chance": "25",
+   "max_pen_chance": "50",
+   "fuelcap": "600",
+   "fuelrate": "30",
+   "fuelrate_water": "30",
+   "fueltype": "Heavy Oil",
+   "speed": "6.25",
+   "offspeed": "4.37",
+   "seats": 5,
+   "field_cost": [
+    [
+     "Refined Materials",
+     400
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "64800",
+     "parts": [],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       75
+      ],
+      [
+       "Assembly Materials III",
+       80
+      ],
+      [
+       "Assembly Materials IV",
+       65
+      ],
+      [
+       "Assembly Materials V",
+       70
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "BattleTankAACGunner",
+     "ammo": [
+      "68mm"
+     ],
+     "ReloadTime": "5.5",
+     "MagazineSize": "3",
+     "RangeMax": "35",
+     "RangeMin": "4"
+    },
+    {
+     "mount": "BattleTankAACRocket",
+     "ammo": [
+      "921 Ogre Rocket"
+     ],
+     "ReloadTime": "6",
+     "MagazineSize": "24",
+     "RangeMax": "180",
+     "RangeMin": "20"
+    }
+   ]
+  },
+  "Flood Mk. I": {
+   "vehicle_hp": "5100",
+   "disable": "30",
+   "repair": "220",
+   "armour_hp": "15650",
+   "min_pen_chance": "25",
+   "max_pen_chance": "50",
+   "fuelcap": "600",
+   "fuelrate": "30",
+   "fuelrate_water": "30",
+   "fueltype": "Heavy Oil",
+   "speed": "7.21",
+   "offspeed": "5.05",
+   "seats": 5,
+   "field_cost": [
+    [
+     "Refined Materials",
+     400
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "64800",
+     "parts": [],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       50
+      ],
+      [
+       "Assembly Materials III",
+       30
+      ],
+      [
+       "Assembly Materials IV",
+       60
+      ],
+      [
+       "Assembly Materials V",
+       35
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "BattleTankGunner",
+     "ammo": [
+      "75mm"
+     ],
+     "ReloadTime": "6",
+     "FireRate": "10",
+     "RangeMax": "35",
+     "RangeMin": "4"
+    },
+    {
+     "mount": "BattleTankWMachineGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "125",
+     "RangeMax": "40",
+     "RangeEffective": "35"
+    }
+   ]
+  },
+  "Flood Juggernaut Mk. VII": {
+   "vehicle_hp": "5100",
+   "disable": "30",
+   "repair": "220",
+   "armour_hp": "16250",
+   "min_pen_chance": "23",
+   "max_pen_chance": "50",
+   "fuelcap": "600",
+   "fuelrate": "33",
+   "fuelrate_water": "33",
+   "fueltype": "Heavy Oil",
+   "speed": "6.39",
+   "offspeed": "4.47",
+   "seats": 5,
+   "field_cost": [
+    [
+     "Refined Materials",
+     400
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "79200",
+     "parts": [],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       40
+      ],
+      [
+       "Assembly Materials III",
+       65
+      ],
+      [
+       "Assembly Materials IV",
+       30
+      ],
+      [
+       "Assembly Materials V",
+       45
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "BattleTankDefensiveWFlameGunner",
+     "ammo": [
+      "Flame Ammo"
+     ],
+     "ReloadTime": "5.5",
+     "MagazineSize": "150",
+     "RangeMax": "18",
+     "RangeMin": "3"
+    },
+    {
+     "mount": "BattleTankGunner",
+     "ammo": [
+      "75mm"
+     ],
+     "ReloadTime": "6",
+     "FireRate": "10",
+     "RangeMax": "35",
+     "RangeMin": "4"
+    }
+   ]
+  },
+  "Flood Mk. IX Stain": {
+   "vehicle_hp": "4800",
+   "disable": "30",
+   "repair": "220",
+   "armour_hp": "12000",
+   "min_pen_chance": "25",
+   "max_pen_chance": "50",
+   "fuelcap": "600",
+   "fuelrate": "30",
+   "fuelrate_water": "30",
+   "fueltype": "Heavy Oil",
+   "speed": "3.65",
+   "offspeed": "2.56",
+   "seats": 4,
+   "field_cost": [
+    [
+     "Refined Materials",
+     400
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "86400",
+     "parts": [],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       150
+      ],
+      [
+       "Assembly Materials III",
+       65
+      ],
+      [
+       "Assembly Materials IV",
+       40
+      ],
+      [
+       "Assembly Materials V",
+       85
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "BattleTankHeavyArtilleryWGunner",
+     "ammo": [
+      "150mm"
+     ],
+     "ReloadTime": "3",
+     "RangeMax": "250",
+     "RangeMin": "120"
+    }
+   ]
+  },
+  "Flood Veilcleave Mk. X": {
+   "vehicle_hp": "5100",
+   "disable": "30",
+   "repair": "220",
+   "armour_hp": "15650",
+   "min_pen_chance": "25",
+   "max_pen_chance": "50",
+   "fuelcap": "600",
+   "fuelrate": "30",
+   "fuelrate_water": "30",
+   "fueltype": "Heavy Oil",
+   "speed": "3.65",
+   "offspeed": "2.56",
+   "seats": 5,
+   "field_cost": [
+    [
+     "Refined Materials",
+     400
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "64800",
+     "parts": [],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       75
+      ],
+      [
+       "Assembly Materials III",
+       80
+      ],
+      [
+       "Assembly Materials IV",
+       65
+      ],
+      [
+       "Assembly Materials V",
+       70
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "BattleTankAAWGunner",
+     "ammo": [
+      "40mm"
+     ],
+     "ReloadTime": "5.5",
+     "MagazineSize": "3",
+     "RangeMax": "35",
+     "RangeMin": "4"
+    },
+    {
+     "mount": "BattleTankAAWRocket",
+     "ammo": [
+      "921 Ogre Rocket"
+     ],
+     "ReloadTime": "6",
+     "MagazineSize": "24",
+     "RangeMax": "180",
+     "RangeMin": "20"
+    }
+   ]
+  },
+  "O-75b “Ares”": {
+   "vehicle_hp": "9250",
+   "disable": "50",
+   "repair": "350",
+   "armour_hp": "15650",
+   "min_pen_chance": "25",
+   "max_pen_chance": "50",
+   "fuelcap": "600",
+   "fuelrate": "30",
+   "fuelrate_water": "30",
+   "fueltype": "Enriched Oil",
+   "speed": "5.03",
+   "offspeed": "3.52",
+   "seats": 5,
+   "field_cost": [
+    [
+     "Refined Materials",
+     200
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "172800",
+     "parts": [],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       275
+      ],
+      [
+       "Assembly Materials V",
+       105
+      ],
+      [
+       "Assembly Materials III",
+       105
+      ],
+      [
+       "Assembly Materials IV",
+       95
+      ],
+      [
+       "Rare Alloys",
+       3
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "SuperTankCGunner",
+     "ammo": [
+      "75mm"
+     ],
+     "ReloadTime": "6",
+     "MagazineSize": "2",
+     "RangeMax": "40",
+     "RangeMin": "4.5"
+    }
+   ]
+  },
+  "Cullen Predator Mk. III": {
+   "vehicle_hp": "12000",
+   "disable": "50",
+   "repair": "235",
+   "armour_hp": "17650",
+   "min_pen_chance": "22",
+   "max_pen_chance": "50",
+   "fuelcap": "600",
+   "fuelrate": "30",
+   "fuelrate_water": "30",
+   "fueltype": "Enriched Oil",
+   "speed": "7.21",
+   "offspeed": "5.05",
+   "seats": 6,
+   "field_cost": [
+    [
+     "Refined Materials",
+     200
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "172800",
+     "parts": [],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       275
+      ],
+      [
+       "Assembly Materials V",
+       105
+      ],
+      [
+       "Assembly Materials III",
+       105
+      ],
+      [
+       "Assembly Materials IV",
+       95
+      ],
+      [
+       "Rare Alloys",
+       3
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "SuperTankWGrenadeLauncherGunner",
+     "ammo": [
+      "Tremola Grenade GPb-1",
+      "PT-815 Smoke Grenade",
+      "Green Ash Grenade",
+      "A3 Harpa Fragmentation Grenade",
+      "B2 Varsi Anti-Tank Grenade"
+     ],
+     "ReloadTime": "3",
+     "MagazineSize": "4"
+    },
+    {
+     "mount": "SuperTankWGrenadeLauncherGunner",
+     "ammo": [
+      "Tremola Grenade GPb-1",
+      "PT-815 Smoke Grenade",
+      "Green Ash Grenade",
+      "A3 Harpa Fragmentation Grenade",
+      "B2 Varsi Anti-Tank Grenade"
+     ],
+     "ReloadTime": "3",
+     "MagazineSize": "4"
+    },
+    {
+     "mount": "SuperTankWGunner",
+     "ammo": [
+      "94.5mm"
+     ],
+     "ReloadTime": "6",
+     "FireRate": "10",
+     "RangeMax": "40",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "Drummond 100a": {
+   "vehicle_hp": "1150",
+   "disable": "40",
+   "repair": "120",
+   "fuelcap": "100",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "speed": "15.11",
+   "offspeed": "7.55",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     10
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "Drummond Spitfire 100d": {
+   "vehicle_hp": "1150",
+   "disable": "40",
+   "repair": "120",
+   "fuelcap": "100",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "speed": "15.11",
+   "offspeed": "6.8",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     15
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "180",
+     "InputVehicle": "Drummond 100a",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       3
+      ],
+      [
+       "Assembly Materials II",
+       10
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "ScoutVehicleOffensiveWGunner",
+     "ammo": [
+      "7.92mm"
+     ],
+     "MagazineSize": "30",
+     "RangeMax": "40",
+     "RangeEffective": "27"
+    }
+   ]
+  },
+  "Drummond Loscann 55c": {
+   "vehicle_hp": "900",
+   "disable": "40",
+   "repair": "120",
+   "fuelcap": "100",
+   "fuelrate": "6",
+   "fuelrate_water": "21",
+   "speed": "13.94",
+   "offspeed": "6.27",
+   "seats": 4,
+   "field_cost": [
+    [
+     "Refined Materials",
+     10
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "180",
+     "InputVehicle": "Drummond 100a",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       3
+      ],
+      [
+       "Assembly Materials II",
+       5
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "O'Brien V.110": {
+   "vehicle_hp": "1150",
+   "disable": "30",
+   "repair": "100",
+   "armour_hp": "2700",
+   "min_pen_chance": "85",
+   "max_pen_chance": "95",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     25
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "ArmoredCarGunner",
+     "ammo": [
+      "7.92mm"
+     ],
+     "ReloadTime": "4",
+     "MagazineSize": "50",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    }
+   ]
+  },
+  "O'Brien V.121 Highlander": {
+   "vehicle_hp": "1250",
+   "disable": "30",
+   "repair": "120",
+   "armour_hp": "2700",
+   "min_pen_chance": "85",
+   "max_pen_chance": "95",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     40
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "O'Brien V.110",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       5
+      ],
+      [
+       "Assembly Materials I",
+       5
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "ArmoredCarGunner",
+     "ammo": [
+      "7.92mm"
+     ],
+     "ReloadTime": "4",
+     "MagazineSize": "50",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    }
+   ]
+  },
+  "O'Brien V.130 Wild Jack": {
+   "vehicle_hp": "1250",
+   "disable": "30",
+   "repair": "115",
+   "armour_hp": "2700",
+   "min_pen_chance": "85",
+   "max_pen_chance": "95",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     40
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "O'Brien V.110",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       10
+      ],
+      [
+       "Assembly Materials I",
+       10
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "ArmoredCarFlameWGunner",
+     "ammo": [
+      "Flame Ammo"
+     ],
+     "ReloadTime": "5.5",
+     "MagazineSize": "100",
+     "RangeMax": "15",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "O'Brien V.113 Gravekeeper": {
+   "vehicle_hp": "1250",
+   "disable": "30",
+   "repair": "115",
+   "armour_hp": "2450",
+   "min_pen_chance": "85",
+   "max_pen_chance": "95",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     45
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "O'Brien V.110",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       10
+      ],
+      [
+       "Assembly Materials I",
+       10
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "ArmoredCarATGunnerW",
+     "ammo": [
+      "ARC/RPG"
+     ],
+     "ReloadTime": "3.5",
+     "FireRate": "13.3",
+     "RangeMax": "35",
+     "RangeMin": "5"
+    }
+   ]
+  },
+  "O'Brien V.101 Freeman": {
+   "vehicle_hp": "1500",
+   "disable": "30",
+   "repair": "130",
+   "armour_hp": "2100",
+   "min_pen_chance": "75",
+   "max_pen_chance": "95",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     60
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "O'Brien V.190 Knave",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       15
+      ],
+      [
+       "Assembly Materials I",
+       15
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "ArmoredCar2LargeGunnerW",
+     "ammo": [
+      "40mm"
+     ],
+     "ReloadTime": "5",
+     "FireRate": "8.6",
+     "RangeMax": "35",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "O'Brien V.190 Knave": {
+   "vehicle_hp": "1500",
+   "disable": "30",
+   "repair": "110",
+   "armour_hp": "2100",
+   "min_pen_chance": "75",
+   "max_pen_chance": "95",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     40
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "ArmoredCar2TwinGunnerW",
+     "ammo": [
+      "Tremola Grenade GPb-1",
+      "PT-815 Smoke Grenade",
+      "Green Ash Grenade",
+      "A3 Harpa Fragmentation Grenade",
+      "B2 Varsi Anti-Tank Grenade"
+     ],
+     "ReloadTime": "2",
+     "MagazineSize": "2"
+    }
+   ]
+  },
+  "O'Brien V.200 Squire": {
+   "vehicle_hp": "1500",
+   "disable": "30",
+   "repair": "130",
+   "armour_hp": "2100",
+   "min_pen_chance": "75",
+   "max_pen_chance": "95",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     60
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "O'Brien V.190 Knave",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       35
+      ],
+      [
+       "Assembly Materials I",
+       10
+      ],
+      [
+       "Assembly Materials III",
+       8
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "ArmoredCar2MultiWGunner",
+     "ammo": [
+      "3C-High Explosive Rocket"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "10",
+     "RangeMax": "500",
+     "RangeMin": "375"
+    }
+   ]
+  },
+  "Niska Mk. I Gun Motor Carriage": {
+   "vehicle_hp": "1500",
+   "disable": "30",
+   "repair": "110",
+   "armour_hp": "4600",
+   "min_pen_chance": "65",
+   "max_pen_chance": "90",
+   "fuelcap": "150",
+   "fuelrate": "6",
+   "fuelrate_water": "6",
+   "speed": "8.47",
+   "offspeed": "4.66",
+   "seats": 7,
+   "field_cost": [
+    [
+     "Refined Materials",
+     60
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "Niska Mk. II Blinder": {
+   "vehicle_hp": "1500",
+   "disable": "30",
+   "repair": "130",
+   "armour_hp": "4600",
+   "min_pen_chance": "65",
+   "max_pen_chance": "90",
+   "fuelcap": "150",
+   "fuelrate": "7.5",
+   "fuelrate_water": "7.5",
+   "speed": "7.66",
+   "offspeed": "4.21",
+   "seats": 4,
+   "field_cost": [
+    [
+     "Refined Materials",
+     85
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "Niska Mk. I Gun Motor Carriage",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       5
+      ],
+      [
+       "Assembly Materials II",
+       10
+      ],
+      [
+       "Assembly Materials IV",
+       3
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "HalfTrackOffensiveGunner",
+     "ammo": [
+      "68mm"
+     ],
+     "ReloadTime": "4",
+     "FireRate": "10",
+     "RangeMax": "45",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "Niska Mk. III Scar Twin": {
+   "vehicle_hp": "1500",
+   "disable": "30",
+   "repair": "110",
+   "armour_hp": "4600",
+   "min_pen_chance": "65",
+   "max_pen_chance": "90",
+   "fuelcap": "150",
+   "fuelrate": "4.5",
+   "fuelrate_water": "4.5",
+   "speed": "7.94",
+   "offspeed": "4.36",
+   "seats": 7,
+   "field_cost": [
+    [
+     "Refined Materials",
+     60
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "Niska Mk. I Gun Motor Carriage",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       5
+      ],
+      [
+       "Assembly Materials IV",
+       5
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "HalftrackTwinWGunnerL",
+     "ammo": [
+      "7.92mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "50",
+     "RangeMax": "42.5",
+     "RangeEffective": "32.5"
+    },
+    {
+     "mount": "HalftrackTwinWGunnerR",
+     "ammo": [
+      "7.92mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "50",
+     "RangeMax": "42.5",
+     "RangeEffective": "32.5"
+    }
+   ]
+  },
+  "Niska-Rycker Mk. IX Skycaller": {
+   "vehicle_hp": "1500",
+   "disable": "30",
+   "repair": "110",
+   "armour_hp": "4600",
+   "min_pen_chance": "65",
+   "max_pen_chance": "90",
+   "fuelcap": "150",
+   "fuelrate": "6",
+   "fuelrate_water": "6",
+   "speed": "8.47",
+   "offspeed": "4.66",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     60
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "Niska Mk. I Gun Motor Carriage",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       10
+      ],
+      [
+       "Assembly Materials I",
+       10
+      ],
+      [
+       "Assembly Materials III",
+       8
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "HalftrackMultiWGunner",
+     "ammo": [
+      "4C-Fire Rocket"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "17",
+     "RangeMax": "350",
+     "RangeMin": "275"
+    }
+   ]
+  },
+  "Dunne Transport": {
+   "vehicle_hp": "900",
+   "disable": "81.25",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "1.5",
+   "fuelrate_water": "1.5",
+   "speed": "17.32",
+   "offspeed": "3.46",
+   "seats": 6,
+   "field_cost": [
+    [
+     "Basic Materials",
+     100
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "Dunne Loadlugger 3c": {
+   "vehicle_hp": "1000",
+   "disable": "81.25",
+   "repair": "100",
+   "fuelcap": "120",
+   "fuelrate": "2.25",
+   "fuelrate_water": "2.25",
+   "speed": "17.32",
+   "offspeed": "3.46",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     120
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "Dunne Landrunner 12c": {
+   "vehicle_hp": "900",
+   "disable": "81.25",
+   "repair": "120",
+   "fuelcap": "100",
+   "fuelrate": "2.25",
+   "fuelrate_water": "2.25",
+   "speed": "12.62",
+   "offspeed": "5.05",
+   "seats": 6,
+   "field_cost": [
+    [
+     "Basic Materials",
+     120
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "Dunne Transport",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       10
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "Dunne Leatherback 2a": {
+   "vehicle_hp": "1250",
+   "disable": "50",
+   "repair": "120",
+   "fuelcap": "100",
+   "fuelrate": "1.5",
+   "fuelrate_water": "1.5",
+   "speed": "17.32",
+   "offspeed": "3.46",
+   "seats": 6,
+   "field_cost": [
+    [
+     "Basic Materials",
+     145
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "Dunne Transport",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       10
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "Cnute Cliffwrest": {
+   "vehicle_hp": "1150",
+   "disable": "50",
+   "repair": "100",
+   "armour_hp": "3000",
+   "min_pen_chance": "75",
+   "max_pen_chance": "90",
+   "fuelcap": "150",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "speed": "15.66",
+   "offspeed": "4.7",
+   "seats": 6,
+   "field_cost": [
+    [
+     "Refined Materials",
+     30
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "600",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       40
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "Dunne Fuelrunner 2d": {
+   "vehicle_hp": "1125",
+   "disable": "87.5",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "speed": "16.17",
+   "offspeed": "4.85",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     100
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "Dunne Caravaner 2f": {
+   "vehicle_hp": "600",
+   "disable": "66.67",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "1.5",
+   "fuelrate_water": "1.5",
+   "speed": "12.9",
+   "offspeed": "3.87",
+   "seats": 12,
+   "field_cost": [
+    [
+     "Basic Materials",
+     100
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "Dunne Responder 3e": {
+   "vehicle_hp": "750",
+   "disable": "81.25",
+   "repair": "150",
+   "fuelcap": "100",
+   "fuelrate": "1.5",
+   "fuelrate_water": "1.5",
+   "speed": "13.38",
+   "offspeed": "4.68",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     150
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "Dunne Dousing Engine 3r": {
+   "vehicle_hp": "750",
+   "disable": "81.25",
+   "repair": "150",
+   "fuelcap": "100",
+   "fuelrate": "1.5",
+   "fuelrate_water": "1.5",
+   "speed": "14.51",
+   "offspeed": "5.08",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Basic Materials",
+     150
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "Dunne Responder 3e",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       15
+      ],
+      [
+       "Assembly Materials II",
+       5
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "AmbulanceFlameWGunner",
+     "ammo": [
+      "Water"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "100",
+     "RangeMax": "15",
+     "RangeMin": "3"
+    }
+   ]
+  },
+  "Kivela Power Wheel 80-1": {
+   "vehicle_hp": "300",
+   "disable": "50",
+   "repair": "85",
+   "fuelcap": "100",
+   "fuelrate": "4.5",
+   "fuelrate_water": "4.5",
+   "speed": "15.19",
+   "offspeed": "6.84",
+   "boostspeed": "17.54",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     85
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "Faden & Co. Augur Relay Bike": {
+   "vehicle_hp": "900",
+   "disable": "50",
+   "repair": "85",
+   "fuelcap": "150",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "speed": "12.04",
+   "offspeed": "10.23",
+   "seats": 3,
+   "field_cost": [],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "600",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       30
+      ],
+      [
+       "Assembly Materials I",
+       3
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "O'Brien Warsmith v.215": {
+   "vehicle_hp": "3250",
+   "disable": "75",
+   "repair": "100",
+   "armour_hp": "100000",
+   "min_pen_chance": "23",
+   "max_pen_chance": "77",
+   "seats": 6,
+   "field_cost": [
+    [
+     "Basic Materials",
+     5
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "1800",
+     "parts": [],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       30
+      ],
+      [
+       "Assembly Materials I",
+       30
+      ],
+      [
+       "Assembly Materials IV",
+       30
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "TrainCombatCarWFrontGunner",
+     "ammo": [
+      "40mm"
+     ],
+     "ReloadTime": "5.5",
+     "FireRate": "8",
+     "RangeMax": "40",
+     "RangeMin": "2.5"
+    },
+    {
+     "mount": "TrainCombatCarWRearGunner",
+     "ammo": [
+      "40mm"
+     ],
+     "ReloadTime": "5.5",
+     "FireRate": "8",
+     "RangeMax": "40",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "UV-05a “Argonaut”": {
+   "vehicle_hp": "900",
+   "disable": "40",
+   "repair": "120",
+   "fuelcap": "100",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "speed": "15.64",
+   "offspeed": "10.17",
+   "seats": 4,
+   "field_cost": [
+    [
+     "Refined Materials",
+     10
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "UV-24 “Icarus”": {
+   "vehicle_hp": "1300",
+   "disable": "40",
+   "repair": "120",
+   "fuelcap": "100",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "speed": "15.11",
+   "offspeed": "6.04",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     25
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "180",
+     "InputVehicle": "UV-05a “Argonaut”",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       3
+      ],
+      [
+       "Assembly Materials II",
+       10
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "ScoutVehicleOffensiveCGunner",
+     "ammo": [
+      "RPG"
+     ],
+     "RangeMax": "40"
+    }
+   ]
+  },
+  "UV-5c “Odyssey”": {
+   "vehicle_hp": "1250",
+   "disable": "40",
+   "repair": "120",
+   "fuelcap": "100",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "speed": "15.11",
+   "offspeed": "7.55",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     10
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "180",
+     "InputVehicle": "UV-05a “Argonaut”",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       3
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "T3 “Xiphos”": {
+   "vehicle_hp": "1250",
+   "disable": "30",
+   "repair": "100",
+   "armour_hp": "2100",
+   "min_pen_chance": "85",
+   "max_pen_chance": "95",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     25
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "ArmoredCarGunner",
+     "ammo": [
+      "7.92mm"
+     ],
+     "ReloadTime": "4",
+     "MagazineSize": "50",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    }
+   ]
+  },
+  "T5 “Percutio”": {
+   "vehicle_hp": "1250",
+   "disable": "30",
+   "repair": "100",
+   "armour_hp": "2100",
+   "min_pen_chance": "85",
+   "max_pen_chance": "95",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     40
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "T3 “Xiphos”",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       10
+      ],
+      [
+       "Assembly Materials I",
+       10
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "ArmoredCarOffensiveGunnerC",
+     "ammo": [
+      "14.5mm"
+     ],
+     "ReloadTime": "4",
+     "MagazineSize": "10",
+     "RangeMax": "40",
+     "RangeEffective": "34.5"
+    }
+   ]
+  },
+  "T8 “Gemini”": {
+   "vehicle_hp": "1250",
+   "disable": "30",
+   "repair": "115",
+   "armour_hp": "2350",
+   "min_pen_chance": "85",
+   "max_pen_chance": "95",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     45
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "T3 “Xiphos”",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       10
+      ],
+      [
+       "Assembly Materials I",
+       10
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "ArmoredCarTwinGunnerC",
+     "ammo": [
+      "RPG"
+     ],
+     "ReloadTime": "5.5",
+     "MagazineSize": "2",
+     "RangeMax": "40"
+    }
+   ]
+  },
+  "HH-a “Javelin”": {
+   "vehicle_hp": "1350",
+   "disable": "30",
+   "repair": "95",
+   "armour_hp": "3200",
+   "min_pen_chance": "75",
+   "max_pen_chance": "90",
+   "fuelcap": "150",
+   "fuelrate": "4.5",
+   "fuelrate_water": "4.5",
+   "speed": "8.99",
+   "offspeed": "5.39",
+   "seats": 7,
+   "field_cost": [
+    [
+     "Refined Materials",
+     55
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "HH-b “Hoplite”": {
+   "vehicle_hp": "1500",
+   "disable": "30",
+   "repair": "110",
+   "armour_hp": "4600",
+   "min_pen_chance": "65",
+   "max_pen_chance": "90",
+   "fuelcap": "150",
+   "fuelrate": "4.5",
+   "fuelrate_water": "4.5",
+   "speed": "7.94",
+   "offspeed": "4.36",
+   "seats": 7,
+   "field_cost": [
+    [
+     "Refined Materials",
+     70
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "HH-a “Javelin”",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       3
+      ],
+      [
+       "Assembly Materials IV",
+       3
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "HH-d “Peltast”": {
+   "vehicle_hp": "1350",
+   "disable": "30",
+   "repair": "95",
+   "armour_hp": "3200",
+   "min_pen_chance": "75",
+   "max_pen_chance": "90",
+   "fuelcap": "150",
+   "fuelrate": "4.5",
+   "fuelrate_water": "4.5",
+   "speed": "8.99",
+   "offspeed": "5.39",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     70
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "HH-a “Javelin”",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       5
+      ],
+      [
+       "Assembly Materials II",
+       5
+      ],
+      [
+       "Assembly Materials IV",
+       3
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "HalfTrackMortarGunner",
+     "ammo": [
+      "Mortar Shell",
+      "Shrapnel Mortar Shell",
+      "Flare Mortar Shell",
+      "Incendiary Mortar Shell"
+     ],
+     "ReloadTime": "3",
+     "RangeMax": "80",
+     "RangeMin": "45"
+    }
+   ]
+  },
+  "R-1 Hauler": {
+   "vehicle_hp": "900",
+   "disable": "81.25",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "1.5",
+   "fuelrate_water": "1.5",
+   "speed": "17.32",
+   "offspeed": "3.46",
+   "seats": 6,
+   "field_cost": [
+    [
+     "Basic Materials",
+     100
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "R-5 “Atlas” Hauler": {
+   "vehicle_hp": "1000",
+   "disable": "81.25",
+   "repair": "100",
+   "fuelcap": "120",
+   "fuelrate": "2.25",
+   "fuelrate_water": "2.25",
+   "speed": "17.32",
+   "offspeed": "3.46",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     120
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "R-5b “Sisyphus” Hauler": {
+   "vehicle_hp": "900",
+   "disable": "81.25",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "speed": "17.32",
+   "offspeed": "3.46",
+   "boostspeed": "19.98",
+   "seats": 6,
+   "field_cost": [
+    [
+     "Basic Materials",
+     100
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "R-1 Hauler",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       10
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "R-9 “Speartip” Escort": {
+   "vehicle_hp": "900",
+   "disable": "81.25",
+   "repair": "120",
+   "fuelcap": "100",
+   "fuelrate": "1.5",
+   "fuelrate_water": "1.5",
+   "speed": "17.32",
+   "offspeed": "3.46",
+   "seats": 6,
+   "field_cost": [
+    [
+     "Basic Materials",
+     145
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "R-1 Hauler",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       10
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "TruckOffensiveGunner",
+     "ammo": [
+      "7.92mm"
+     ],
+     "MagazineSize": "30",
+     "RangeMax": "40",
+     "RangeEffective": "27"
+    }
+   ]
+  },
+  "R-17 “Retiarius” Skirmisher": {
+   "vehicle_hp": "900",
+   "disable": "65",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "1.5",
+   "fuelrate_water": "1.5",
+   "speed": "17.32",
+   "offspeed": "3.46",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     100
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "R-1 Hauler",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       70
+      ],
+      [
+       "Assembly Materials I",
+       10
+      ],
+      [
+       "Assembly Materials III",
+       8
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "TruckMultiCGunner",
+     "ammo": [
+      "3C-High Explosive Rocket"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "16",
+     "RangeMax": "500",
+     "RangeMin": "375"
+    }
+   ]
+  },
+  "AU-A150 Taurine Rigger": {
+   "vehicle_hp": "1150",
+   "disable": "50",
+   "repair": "100",
+   "armour_hp": "3000",
+   "min_pen_chance": "75",
+   "max_pen_chance": "90",
+   "fuelcap": "150",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "speed": "14.06",
+   "offspeed": "5.63",
+   "seats": 6,
+   "field_cost": [
+    [
+     "Refined Materials",
+     30
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "600",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       40
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "RR-3 “Stolon” Tanker": {
+   "vehicle_hp": "1125",
+   "disable": "87.5",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "speed": "16.17",
+   "offspeed": "4.85",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     100
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "R-15 - “Chariot”": {
+   "vehicle_hp": "600",
+   "disable": "66.67",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "1.5",
+   "fuelrate_water": "1.5",
+   "speed": "12.9",
+   "offspeed": "3.87",
+   "seats": 12,
+   "field_cost": [
+    [
+     "Basic Materials",
+     100
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "R-12 - “Salus” Ambulance": {
+   "vehicle_hp": "750",
+   "disable": "81.25",
+   "repair": "150",
+   "fuelcap": "100",
+   "fuelrate": "1.5",
+   "fuelrate_water": "1.5",
+   "speed": "13.38",
+   "offspeed": "4.68",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     150
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "R-12b - “Salva” Flame Truck": {
+   "vehicle_hp": "750",
+   "disable": "81.25",
+   "repair": "150",
+   "fuelcap": "100",
+   "fuelrate": "1.5",
+   "fuelrate_water": "1.5",
+   "speed": "14.51",
+   "offspeed": "5.08",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Basic Materials",
+     150
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "R-12 - “Salus” Ambulance",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       15
+      ],
+      [
+       "Assembly Materials II",
+       5
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "AmbulanceFlameCGunner",
+     "ammo": [
+      "Water"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "100",
+     "RangeMax": "15",
+     "RangeMin": "3"
+    }
+   ]
+  },
+  "03MM “Caster”": {
+   "vehicle_hp": "300",
+   "disable": "50",
+   "repair": "85",
+   "fuelcap": "100",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "speed": "15.19",
+   "offspeed": "6.84",
+   "boostspeed": "17.54",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     85
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "00MS “Stinger”": {
+   "vehicle_hp": "300",
+   "disable": "50",
+   "repair": "110",
+   "fuelcap": "100",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "speed": "14.42",
+   "offspeed": "6.49",
+   "boostspeed": "16.67",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     110
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "180",
+     "InputVehicle": "03MM “Caster”",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       5
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "MotorcycleOffensiveGunner",
+     "ammo": [
+      "7.92mm"
+     ],
+     "MagazineSize": "30",
+     "RangeMax": "40",
+     "RangeEffective": "27"
+    }
+   ]
+  },
+  "Kb-12 “Oracle”": {
+   "vehicle_hp": "750",
+   "disable": "50",
+   "repair": "85",
+   "fuelcap": "150",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "speed": "11.57",
+   "offspeed": "10.41",
+   "seats": 3,
+   "field_cost": [],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "600",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       30
+      ],
+      [
+       "Assembly Materials I",
+       3
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "Aegis Steelbreaker K5a": {
+   "vehicle_hp": "4000",
+   "disable": "75",
+   "repair": "100",
+   "armour_hp": "100000",
+   "min_pen_chance": "23",
+   "max_pen_chance": "77",
+   "seats": 4,
+   "field_cost": [
+    [
+     "Basic Materials",
+     5
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "1800",
+     "parts": [],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       30
+      ],
+      [
+       "Assembly Materials I",
+       30
+      ],
+      [
+       "Assembly Materials IV",
+       30
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "TrainCombatCarCLeftGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "5.5",
+     "MagazineSize": "75",
+     "RangeMax": "40",
+     "RangeEffective": "35"
+    },
+    {
+     "mount": "TrainCombatCarCMainGunner",
+     "ammo": [
+      "40mm"
+     ],
+     "ReloadTime": "5.5",
+     "FireRate": "8",
+     "RangeMax": "45",
+     "RangeMin": "2.5"
+    },
+    {
+     "mount": "TrainCombatCarCRightGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "5.5",
+     "MagazineSize": "75",
+     "RangeMax": "40",
+     "RangeEffective": "35"
+    }
+   ]
+  },
+  "BMS - Universal Assembly Rig": {
+   "vehicle_hp": "1000",
+   "disable": "75",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "speed": "2.86",
+   "offspeed": "2.14",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     100
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "BMS - Fabricator": {
+   "vehicle_hp": "1000",
+   "disable": "75",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "speed": "2.86",
+   "offspeed": "2.14",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     100
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "900",
+     "InputVehicle": "BMS - Universal Assembly Rig",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       10
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "BMS - Class 2 Mobile Auto-Crane": {
+   "vehicle_hp": "1500",
+   "disable": "50",
+   "repair": "125",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     125
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "BMS - Packmule Flatbed": {
+   "vehicle_hp": "1125",
+   "disable": "80",
+   "repair": "100",
+   "fuelcap": "150",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "speed": "9.78",
+   "offspeed": "4.89",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     30
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "BMS - Stone Camel": {
+   "vehicle_hp": "1125",
+   "disable": "80",
+   "repair": "100",
+   "fuelcap": "150",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "speed": "9.78",
+   "offspeed": "4.89",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     100
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "BMS - Packmule Flatbed",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       10
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "BMS - Scrap Hauler": {
+   "vehicle_hp": "1250",
+   "disable": "50",
+   "repair": "120",
+   "fuelcap": "200",
+   "fuelrate": "9",
+   "fuelrate_water": "9",
+   "speed": "9.27",
+   "offspeed": "4.17",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     120
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "900",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       90
+      ],
+      [
+       "Assembly Materials IV",
+       25
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "Blumfield LK205": {
+   "vehicle_hp": "200",
+   "disable": "-99900",
+   "repair": "0",
+   "fuelcap": "100",
+   "fuelrate": "0",
+   "fuelrate_water": "0",
+   "seats": 1,
+   "field_cost": [
+    [
+     "Basic Materials",
+     10
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "Staff Car": {
+   "vehicle_hp": "900",
+   "disable": "40",
+   "repair": "100",
+   "fuelcap": "175",
+   "fuelrate": "3.75",
+   "fuelrate_water": "3.75",
+   "speed": "15.11",
+   "offspeed": "4.53",
+   "boostspeed": "17.28",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Relic Materials",
+     60
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "Repurposed Truck": {
+   "vehicle_hp": "800",
+   "disable": "81.25",
+   "repair": "100",
+   "fuelcap": "150",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "speed": "15.36",
+   "offspeed": "4.61",
+   "seats": 6,
+   "field_cost": [
+    [
+     "Relic Materials",
+     60
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "Armoured Fighting Tractor": {
+   "vehicle_hp": "1500",
+   "disable": "30",
+   "repair": "100",
+   "armour_hp": "3700",
+   "min_pen_chance": "65",
+   "max_pen_chance": "85",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Relic Materials",
+     80
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "RelicArmoredCarGunner",
+     "ammo": [
+      "7.92mm"
+     ],
+     "ReloadTime": "6.5",
+     "MagazineSize": "75",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    }
+   ]
+  },
+  "Storm Tank": {
+   "vehicle_hp": "2500",
+   "disable": "30",
+   "repair": "160",
+   "armour_hp": "6800",
+   "min_pen_chance": "40",
+   "max_pen_chance": "67",
+   "fuelcap": "300",
+   "fuelrate": "15.75",
+   "fuelrate_water": "15.75",
+   "speed": "6.81",
+   "offspeed": "4.76",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Relic Materials",
+     240
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "RelicLightTankGunner",
+     "ammo": [
+      "40mm"
+     ],
+     "ReloadTime": "2.75",
+     "FireRate": "12.6",
+     "RangeMax": "40",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "PL-1 “Phalanx”": {
+   "vehicle_hp": "4850",
+   "disable": "20",
+   "repair": "200",
+   "armour_hp": "8400",
+   "min_pen_chance": "30",
+   "max_pen_chance": "67",
+   "fuelcap": "450",
+   "fuelrate": "18",
+   "fuelrate_water": "18",
+   "speed": "3.72",
+   "offspeed": "2.61",
+   "seats": 7,
+   "field_cost": [
+    [
+     "Relic Materials",
+     2400
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "RelicMediumTankGunnerL",
+     "ammo": [
+      "40mm"
+     ],
+     "ReloadTime": "3.75",
+     "FireRate": "10.4",
+     "RangeMax": "47.5",
+     "RangeMin": "2.5"
+    },
+    {
+     "mount": "RelicMediumTankGunnerR",
+     "ammo": [
+      "40mm"
+     ],
+     "ReloadTime": "3.75",
+     "FireRate": "10.4",
+     "RangeMax": "47.5",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "Rooster - Junkwagon": {
+   "vehicle_hp": "900",
+   "disable": "50",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "0",
+   "fuelrate_water": "0",
+   "seats": 0,
+   "field_cost": [
+    [
+     "Basic Materials",
+     100
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "Rooster - Lamploader": {
+   "vehicle_hp": "900",
+   "disable": "50",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "0",
+   "fuelrate_water": "0",
+   "seats": 0,
+   "field_cost": [
+    [
+     "Basic Materials",
+     100
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "Rooster - Tumblebox": {
+   "vehicle_hp": "900",
+   "disable": "50",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "0",
+   "fuelrate_water": "0",
+   "seats": 0,
+   "field_cost": [
+    [
+     "Basic Materials",
+     100
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "BMS Black Bolt": {
+   "vehicle_hp": "3250",
+   "disable": "50",
+   "repair": "100",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     5
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "21600",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       200
+      ],
+      [
+       "Assembly Materials I",
+       60
+      ],
+      [
+       "Assembly Materials IV",
+       50
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "BMS Rockhold": {
+   "vehicle_hp": "1500",
+   "disable": "75",
+   "repair": "100",
+   "seats": 0,
+   "field_cost": [
+    [
+     "Basic Materials",
+     5
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "1800",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       20
+      ],
+      [
+       "Assembly Materials II",
+       15
+      ],
+      [
+       "Assembly Materials III",
+       5
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "BMS Longrider": {
+   "vehicle_hp": "1500",
+   "disable": "75",
+   "repair": "100",
+   "seats": 0,
+   "field_cost": [
+    [
+     "Basic Materials",
+     5
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "1800",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       20
+      ],
+      [
+       "Assembly Materials II",
+       15
+      ],
+      [
+       "Assembly Materials III",
+       10
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "BMS Holdout": {
+   "vehicle_hp": "3250",
+   "disable": "75",
+   "repair": "100",
+   "seats": 6,
+   "field_cost": [
+    [
+     "Basic Materials",
+     5
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "1800",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       20
+      ],
+      [
+       "Assembly Materials II",
+       15
+      ],
+      [
+       "Assembly Materials III",
+       5
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "BMS Bloodtender": {
+   "vehicle_hp": "4250",
+   "disable": "75",
+   "repair": "250",
+   "armour_hp": "100000",
+   "min_pen_chance": "33",
+   "max_pen_chance": "67",
+   "seats": 1,
+   "field_cost": [
+    [
+     "Basic Materials",
+     5
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "129600",
+     "parts": [],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       60
+      ],
+      [
+       "Assembly Materials III",
+       45
+      ],
+      [
+       "Assembly Materials IV",
+       55
+      ],
+      [
+       "Assembly Materials V",
+       40
+      ],
+      [
+       "Rare Alloys",
+       2
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "TrainHospitalGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "40",
+     "RangeEffective": "35"
+    }
+   ]
+  },
+  "BMS Roadhouse": {
+   "vehicle_hp": "1500",
+   "disable": "75",
+   "repair": "100",
+   "seats": 4,
+   "field_cost": [
+    [
+     "Basic Materials",
+     5
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "1800",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       20
+      ],
+      [
+       "Assembly Materials II",
+       15
+      ],
+      [
+       "Assembly Materials III",
+       5
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "Tempest Cannon RA-2": {
+   "vehicle_hp": "4000",
+   "disable": "75",
+   "repair": "250",
+   "armour_hp": "100000",
+   "min_pen_chance": "23",
+   "max_pen_chance": "77",
+   "fueltype": "Enriched Oil",
+   "seats": 1,
+   "field_cost": [
+    [
+     "Basic Materials",
+     5
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "259200",
+     "parts": [],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       285
+      ],
+      [
+       "Assembly Materials III",
+       95
+      ],
+      [
+       "Assembly Materials IV",
+       105
+      ],
+      [
+       "Assembly Materials V",
+       105
+      ],
+      [
+       "Rare Alloys",
+       35
+      ],
+      [
+       "Thermal Shielding",
+       45
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LongRangeArtilleryTrainGunner",
+     "ammo": [
+      "300mm"
+     ],
+     "ReloadTime": "5",
+     "FireRate": "10",
+     "RangeMax": "500",
+     "RangeMin": "350"
+    }
+   ]
+  },
+  "BMS - Overseer Sky-Hauler": {
+   "vehicle_hp": "2600",
+   "disable": "50",
+   "repair": "125",
+   "fueltype": "Oil",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Processed Construction Materials",
+     250
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "BMS Mineseeker": {
+   "vehicle_hp": "1650",
+   "disable": "50",
+   "repair": "100",
+   "seats": 1,
+   "field_cost": [
+    [
+     "Basic Materials",
+     200
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "900",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       125
+      ],
+      [
+       "Assembly Materials I",
+       10
+      ],
+      [
+       "Assembly Materials II",
+       20
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "BMS Railtruck": {
+   "vehicle_hp": "900",
+   "disable": "75",
+   "repair": "100",
+   "seats": 1,
+   "field_cost": [
+    [
+     "Basic Materials",
+     200
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       35
+      ],
+      [
+       "Assembly Materials I",
+       15
+      ],
+      [
+       "Assembly Materials II",
+       5
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "BMS Linerunner": {
+   "vehicle_hp": "900",
+   "disable": "75",
+   "repair": "100",
+   "seats": 1,
+   "field_cost": [
+    [
+     "Basic Materials",
+     200
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       35
+      ],
+      [
+       "Assembly Materials I",
+       15
+      ],
+      [
+       "Assembly Materials II",
+       5
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "BMS Tinderbox": {
+   "vehicle_hp": "900",
+   "disable": "75",
+   "repair": "100",
+   "seats": 1,
+   "field_cost": [
+    [
+     "Basic Materials",
+     200
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       35
+      ],
+      [
+       "Assembly Materials I",
+       5
+      ],
+      [
+       "Assembly Materials II",
+       15
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "BMS Stowheel": {
+   "vehicle_hp": "900",
+   "disable": "75",
+   "repair": "100",
+   "seats": 1,
+   "field_cost": [
+    [
+     "Basic Materials",
+     200
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       35
+      ],
+      [
+       "Assembly Materials I",
+       5
+      ],
+      [
+       "Assembly Materials II",
+       15
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "Swallowtail 988/127-2": {
+   "vehicle_hp": "1850",
+   "disable": "30",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "0",
+   "fuelrate_water": "0",
+   "speed": "3.19",
+   "offspeed": "1.92",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     20
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "FieldMachineGunGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "MagazineSize": "200",
+     "RangeMax": "40",
+     "RangeEffective": "35"
+    }
+   ]
+  },
+  "Duncan's Coin 14.5mm": {
+   "vehicle_hp": "1600",
+   "disable": "30",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "0",
+   "fuelrate_water": "0",
+   "speed": "3.19",
+   "offspeed": "1.92",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     20
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "600",
+     "InputVehicle": "Swallowtail 988/127-2",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       30
+      ],
+      [
+       "Assembly Materials II",
+       20
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "FieldAT2WGunner",
+     "ammo": [
+      "14.5mm"
+     ],
+     "ReloadTime": "4",
+     "MagazineSize": "4",
+     "RangeMax": "37.5",
+     "RangeEffective": "32"
+    }
+   ]
+  },
+  "Balfour Wolfhound 40mm": {
+   "vehicle_hp": "2850",
+   "disable": "30",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "0",
+   "fuelrate_water": "0",
+   "speed": "3.19",
+   "offspeed": "1.92",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     20
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "FieldCannonGunner",
+     "ammo": [
+      "40mm"
+     ],
+     "ReloadTime": "3",
+     "FireRate": "15",
+     "RangeMax": "35",
+     "RangeMin": "1.5"
+    }
+   ]
+  },
+  "Collins Cannon 68mm": {
+   "vehicle_hp": "2850",
+   "disable": "30",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "0",
+   "fuelrate_water": "0",
+   "speed": "3.19",
+   "offspeed": "1.92",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     20
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "FieldATGunGunner",
+     "ammo": [
+      "68mm"
+     ],
+     "ReloadTime": "3",
+     "FireRate": "15",
+     "RangeMax": "40",
+     "RangeMin": "1.5"
+    }
+   ]
+  },
+  "Balfour Rampart 68mm": {
+   "vehicle_hp": "4000",
+   "disable": "30",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "0",
+   "fuelrate_water": "0",
+   "speed": "2.77",
+   "offspeed": "1.66",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     40
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "Collins Cannon 68mm",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       5
+      ],
+      [
+       "Assembly Materials IV",
+       5
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "FieldATDamageWGunner",
+     "ammo": [
+      "68mm"
+     ],
+     "ReloadTime": "3",
+     "FireRate": "15",
+     "RangeMax": "45",
+     "RangeMin": "1.5"
+    }
+   ]
+  },
+  "Balfour Stockade 75mm": {
+   "vehicle_hp": "5000",
+   "disable": "30",
+   "repair": "125",
+   "fuelcap": "100",
+   "fuelrate": "0",
+   "fuelrate_water": "0",
+   "speed": "1.98",
+   "offspeed": "1.19",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     40
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "420",
+     "InputVehicle": "Balfour Wolfhound 40mm",
+     "parts": [],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       15
+      ],
+      [
+       "Assembly Materials II",
+       20
+      ],
+      [
+       "Assembly Materials III",
+       15
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LargeFieldCannonWGunner",
+     "ammo": [
+      "75mm"
+     ],
+     "ReloadTime": "3",
+     "FireRate": "15",
+     "RangeMax": "47.5",
+     "RangeMin": "1.5"
+    }
+   ]
+  },
+  "Balfour Falconer 250mm": {
+   "vehicle_hp": "2850",
+   "disable": "30",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "0",
+   "fuelrate_water": "0",
+   "speed": "3.19",
+   "offspeed": "1.92",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     35
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "FieldMortarGunnerW",
+     "ammo": [
+      "250mm “Purity” Shell"
+     ],
+     "ReloadTime": "5",
+     "RangeMax": "25",
+     "RangeMin": "6"
+    }
+   ]
+  },
+  "Rycker 4/3-F Wasp Nest": {
+   "vehicle_hp": "1000",
+   "disable": "30",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "0",
+   "fuelrate_water": "0",
+   "speed": "2.51",
+   "offspeed": "1.51",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     30
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "600",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       20
+      ],
+      [
+       "Assembly Materials II",
+       15
+      ],
+      [
+       "Assembly Materials IV",
+       3
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LargeFieldMultiWGunner",
+     "ammo": [
+      "4C-Fire Rocket"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "12",
+     "RangeMax": "450",
+     "RangeMin": "375"
+    }
+   ]
+  },
+  "Huber Lariat 120mm": {
+   "structure_hp": "750",
+   "repair": "100",
+   "field_cost": [
+    [
+     "Refined Materials",
+     35
+    ]
+   ],
+   "arms": [
+    {
+     "mount": "EmplacedLightArtilleryWGunner",
+     "ammo": [
+      "120mm"
+     ],
+     "ReloadTime": "4.5",
+     "RangeMax": "300",
+     "RangeMin": "100"
+    }
+   ]
+  },
+  "Huber Exalt 150mm": {
+   "structure_hp": "1250",
+   "repair": "100",
+   "field_cost": [
+    [
+     "Refined Materials",
+     175
+    ]
+   ],
+   "arms": [
+    {
+     "mount": "EmplacedHeavyArtilleryWGunner",
+     "ammo": [
+      "150mm"
+     ],
+     "ReloadTime": "4.5",
+     "RangeMax": "300",
+     "RangeMin": "100"
+    }
+   ]
+  },
+  "G40 “Sagittarii”": {
+   "vehicle_hp": "1850",
+   "disable": "30",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "0",
+   "fuelrate_water": "0",
+   "speed": "3.19",
+   "offspeed": "1.92",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     20
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "FieldMachineGunGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "MagazineSize": "200",
+     "RangeMax": "40",
+     "RangeEffective": "35"
+    }
+   ]
+  },
+  "GA6 “Cestus”": {
+   "vehicle_hp": "1600",
+   "disable": "30",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "0",
+   "fuelrate_water": "0",
+   "speed": "3.19",
+   "offspeed": "1.92",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     20
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "600",
+     "InputVehicle": "G40 “Sagittarii”",
+     "parts": [],
+     "cost": [
+      [
+       "Construction Materials",
+       30
+      ],
+      [
+       "Assembly Materials II",
+       20
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "FieldAT2CGunner",
+     "ammo": [
+      "14.5mm"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "6",
+     "RangeMax": "37.5",
+     "RangeEffective": "30"
+    }
+   ]
+  },
+  "40-45 “Smelter”": {
+   "vehicle_hp": "4000",
+   "disable": "30",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "0",
+   "fuelrate_water": "0",
+   "speed": "2.64",
+   "offspeed": "1.58",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     40
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "AA-2 “Battering Ram”",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       5
+      ],
+      [
+       "Assembly Materials IV",
+       5
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "FieldCannonDamageCGunGunner",
+     "ammo": [
+      "40mm"
+     ],
+     "ReloadTime": "3",
+     "FireRate": "15",
+     "RangeMax": "45",
+     "RangeMin": "1.5"
+    }
+   ]
+  },
+  "AA-2 “Battering Ram”": {
+   "vehicle_hp": "2850",
+   "disable": "30",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "0",
+   "fuelrate_water": "0",
+   "speed": "3.19",
+   "offspeed": "1.92",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     20
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "FieldATGunGunner",
+     "ammo": [
+      "68mm"
+     ],
+     "ReloadTime": "3",
+     "FireRate": "15",
+     "RangeMax": "40",
+     "RangeMin": "1.5"
+    }
+   ]
+  },
+  "945g “Stygian Bolt”": {
+   "vehicle_hp": "5000",
+   "disable": "30",
+   "repair": "125",
+   "fuelcap": "100",
+   "fuelrate": "0",
+   "fuelrate_water": "0",
+   "speed": "1.6",
+   "offspeed": "0.96",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     40
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "420",
+     "InputVehicle": "AA-2 “Battering Ram”",
+     "parts": [],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       15
+      ],
+      [
+       "Assembly Materials II",
+       20
+      ],
+      [
+       "Assembly Materials III",
+       15
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LargeFieldATCGunner",
+     "ammo": [
+      "94.5mm"
+     ],
+     "ReloadTime": "3",
+     "FireRate": "15",
+     "RangeMax": "47.5",
+     "RangeMin": "1.5"
+    }
+   ]
+  },
+  "30-250 “Tisiphone” Field Cannon": {
+   "vehicle_hp": "2450",
+   "disable": "30",
+   "repair": "100",
+   "fuelcap": "100",
+   "fuelrate": "0",
+   "fuelrate_water": "0",
+   "speed": "2.77",
+   "offspeed": "1.66",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     35
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "FieldMortarGunnerC",
+     "ammo": [
+      "250mm “Purity” Shell"
+     ],
+     "ReloadTime": "5.5",
+     "RangeMax": "30",
+     "RangeMin": "6"
+    }
+   ]
+  },
+  "40-250 “Alekto” Heavy Cannon": {
+   "vehicle_hp": "3750",
+   "disable": "30",
+   "repair": "125",
+   "fuelcap": "100",
+   "fuelrate": "0",
+   "fuelrate_water": "0",
+   "speed": "1.6",
+   "offspeed": "0.96",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     35
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "420",
+     "InputVehicle": "30-250 “Tisiphone” Field Cannon",
+     "parts": [],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       10
+      ],
+      [
+       "Assembly Materials II",
+       20
+      ],
+      [
+       "Assembly Materials III",
+       15
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LargeFieldMortarCGunner",
+     "ammo": [
+      "250mm “Fury” Shell"
+     ],
+     "ReloadTime": "5.5",
+     "RangeMax": "40",
+     "RangeMin": "30"
+    }
+   ]
+  },
+  "120-68 “Koronides” Field Gun": {
+   "vehicle_hp": "1000",
+   "disable": "30",
+   "repair": "120",
+   "fuelcap": "100",
+   "fuelrate": "0",
+   "fuelrate_water": "0",
+   "speed": "2.17",
+   "offspeed": "1.3",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     50
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "LargeFieldLightArtilleryCGunner",
+     "ammo": [
+      "120mm"
+     ],
+     "ReloadTime": "3.5",
+     "RangeMax": "250",
+     "RangeMin": "100"
+    }
+   ]
+  },
+  "50-500 “Thunderbolt” Cannon": {
+   "structure_hp": "1000",
+   "repair": "100",
+   "field_cost": [
+    [
+     "Refined Materials",
+     195
+    ]
+   ],
+   "arms": [
+    {
+     "mount": "EmplacedHeavyArtilleryCGunner",
+     "ammo": [
+      "150mm"
+     ],
+     "ReloadTime": "5.5",
+     "RangeMax": "350",
+     "RangeMin": "200"
+    }
+   ]
+  },
+  "Luminary Mk. VI Emissary": {
+   "vehicle_hp": "300",
+   "disable": "50",
+   "repair": "75",
+   "fuelcap": "150",
+   "fuelrate": "15.96",
+   "fuelrate_water": "15.96",
+   "airspeed": "15.5",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     100
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "AircraftScout2W_HMG",
+     "ammo": [
+      "20mm"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "35",
+     "FireRate": "240",
+     "RangeMax": "65",
+     "RangeEffective": "40"
+    },
+    {
+     "mount": "AircraftScoutCBomber",
+     "ammo": [
+      "E681-B Hullbreaker Mine"
+     ],
+     "ReloadTime": "6",
+     "MagazineSize": "2"
+    }
+   ]
+  },
+  "Luminary Mk. IV Herald": {
+   "vehicle_hp": "300",
+   "disable": "50",
+   "repair": "75",
+   "fuelcap": "100",
+   "fuelrate": "13.02",
+   "fuelrate_water": "13.02",
+   "airspeed": "15.5",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     100
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "AircraftScoutWBomber",
+     "ammo": [
+      "Quillback Torpedo"
+     ],
+     "ReloadTime": "4.5",
+     "MagazineSize": "2"
+    },
+    {
+     "mount": "AircraftScoutW_HMG",
+     "ammo": [
+      "20mm"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "35",
+     "FireRate": "240",
+     "RangeMax": "65",
+     "RangeEffective": "40"
+    }
+   ]
+  },
+  "Luminary Mk. II Harbinger": {
+   "vehicle_hp": "6000",
+   "disable": "50",
+   "repair": "150",
+   "fuelcap": "100",
+   "fuelrate": "14.34",
+   "fuelrate_water": "14.34",
+   "fueltype": "Heavy Oil",
+   "airspeed": "22",
+   "seats": 1,
+   "field_cost": [
+    [
+     "Refined Materials",
+     250
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "3600",
+     "parts": [
+      [
+       "Warden Aircraft Engine (Small)",
+       1
+      ],
+      [
+       "Warden Aircraft Mechanical Parts (Small)",
+       5
+      ]
+     ],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       40
+      ],
+      [
+       "Assembly Materials III",
+       50
+      ],
+      [
+       "Assembly Materials IV",
+       50
+      ],
+      [
+       "Rare Alloys",
+       2
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "AircraftFighterW_Cannon",
+     "ammo": [
+      "14.5mm"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "20",
+     "FireRate": "75",
+     "RangeMax": "75",
+     "RangeEffective": "50"
+    },
+    {
+     "mount": "AircraftFighterW_HMG",
+     "ammo": [
+      "20mm"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "50",
+     "FireRate": "300",
+     "RangeMax": "75",
+     "RangeEffective": "50"
+    }
+   ]
+  },
+  "Tulka I1.9 White Raven": {
+   "vehicle_hp": "5750",
+   "disable": "50",
+   "repair": "150",
+   "fuelcap": "100",
+   "fuelrate": "16.32",
+   "fuelrate_water": "16.32",
+   "fueltype": "Heavy Oil",
+   "airspeed": "18.5",
+   "seats": 1,
+   "field_cost": [
+    [
+     "Refined Materials",
+     100
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "3600",
+     "parts": [
+      [
+       "Warden Aircraft Engine (Small)",
+       1
+      ],
+      [
+       "Warden Aircraft Mechanical Parts (Small)",
+       5
+      ]
+     ],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       40
+      ],
+      [
+       "Assembly Materials II",
+       200
+      ],
+      [
+       "Assembly Materials III",
+       50
+      ],
+      [
+       "Rare Alloys",
+       2
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "AircraftWaterW_HMG",
+     "ammo": [
+      "20mm"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "50",
+     "FireRate": "300",
+     "RangeMax": "70",
+     "RangeEffective": "45"
+    }
+   ]
+  },
+  "Tulka S2 Wyvern": {
+   "vehicle_hp": "5750",
+   "disable": "50",
+   "repair": "150",
+   "fuelcap": "100",
+   "fuelrate": "14.34",
+   "fuelrate_water": "14.34",
+   "fueltype": "Heavy Oil",
+   "airspeed": "17.5",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     250
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "3600",
+     "parts": [
+      [
+       "Warden Aircraft Engine (Small)",
+       2
+      ],
+      [
+       "Warden Aircraft Mechanical Parts (Small)",
+       5
+      ]
+     ],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       25
+      ],
+      [
+       "Assembly Materials I",
+       85
+      ],
+      [
+       "Assembly Materials II",
+       135
+      ],
+      [
+       "Assembly Materials III",
+       30
+      ],
+      [
+       "Rare Alloys",
+       4
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "AircraftRocketWFrontGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "70",
+     "RangeEffective": "50"
+    }
+   ]
+  },
+  "M925 Austringer Man-O-War": {
+   "vehicle_hp": "7000",
+   "disable": "50",
+   "repair": "150",
+   "fuelcap": "200",
+   "fuelrate": "28.68",
+   "fuelrate_water": "28.68",
+   "fueltype": "Heavy Oil",
+   "airspeed": "16.5",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     200
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "3600",
+     "parts": [
+      [
+       "Warden Aircraft Engine (Small)",
+       3
+      ],
+      [
+       "Warden Aircraft Mechanical Parts (Small)",
+       5
+      ]
+     ],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       25
+      ],
+      [
+       "Assembly Materials I",
+       85
+      ],
+      [
+       "Assembly Materials II",
+       100
+      ],
+      [
+       "Assembly Materials III",
+       20
+      ],
+      [
+       "Rare Alloys",
+       4
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "AircraftTorpedoWDriver",
+     "ammo": [
+      "Tenta Torpedo"
+     ],
+     "ReloadTime": "6",
+     "MagazineSize": "2"
+    },
+    {
+     "mount": "AircraftTorpedoWRearGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "70",
+     "RangeEffective": "50"
+    }
+   ]
+  },
+  "Rinnspeir Mk. I Zealot": {
+   "vehicle_hp": "7000",
+   "disable": "50",
+   "repair": "150",
+   "fuelcap": "250",
+   "fuelrate": "33.48",
+   "fuelrate_water": "33.48",
+   "fueltype": "Heavy Oil",
+   "airspeed": "17.5",
+   "seats": 15,
+   "field_cost": [],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "7200",
+     "parts": [
+      [
+       "Warden Aircraft Engine (Large)",
+       2
+      ],
+      [
+       "Warden Aircraft Mechanical Parts (Large)",
+       5
+      ]
+     ],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       5
+      ],
+      [
+       "Assembly Materials III",
+       20
+      ],
+      [
+       "Assembly Materials IV",
+       20
+      ],
+      [
+       "Rare Alloys",
+       6
+      ],
+      [
+       "Thermal Shielding",
+       10
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "AircraftParatrooperWGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "70",
+     "RangeEffective": "50"
+    }
+   ]
+  },
+  "Tulka P4 Welkinrive": {
+   "vehicle_hp": "10000",
+   "disable": "50",
+   "repair": "150",
+   "fuelcap": "300",
+   "fuelrate": "44.15",
+   "fuelrate_water": "44.15",
+   "fueltype": "Heavy Oil",
+   "airspeed": "17.5",
+   "seats": 4,
+   "field_cost": [],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "14400",
+     "parts": [
+      [
+       "Warden Aircraft Engine (Large)",
+       2
+      ],
+      [
+       "Warden Aircraft Mechanical Parts (Large)",
+       9
+      ]
+     ],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       60
+      ],
+      [
+       "Assembly Materials V",
+       65
+      ],
+      [
+       "Assembly Materials III",
+       25
+      ],
+      [
+       "Assembly Materials IV",
+       40
+      ],
+      [
+       "Rare Alloys",
+       12
+      ],
+      [
+       "Thermal Shielding",
+       10
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "AircraftBomberWBomber",
+     "ammo": [
+      "Mark II Raidbreaker"
+     ],
+     "MagazineSize": "35"
+    },
+    {
+     "mount": "AircraftBomberWGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "70",
+     "RangeEffective": "50"
+    },
+    {
+     "mount": "AircraftBomberWTopGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "70",
+     "RangeEffective": "50"
+    }
+   ]
+  },
+  "A59 Venti “Perdix”": {
+   "vehicle_hp": "300",
+   "disable": "50",
+   "repair": "75",
+   "fuelcap": "100",
+   "fuelrate": "13.02",
+   "fuelrate_water": "13.02",
+   "airspeed": "15.5",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     100
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "AircraftScout2CBomber",
+     "ammo": [
+      "Quillback Torpedo"
+     ],
+     "ReloadTime": "4.5",
+     "MagazineSize": "2"
+    },
+    {
+     "mount": "AircraftScout2C_HMG",
+     "ammo": [
+      "20mm"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "35",
+     "FireRate": "240",
+     "RangeMax": "65",
+     "RangeEffective": "40"
+    }
+   ]
+  },
+  "A51 Venti “Daedalus”": {
+   "vehicle_hp": "300",
+   "disable": "50",
+   "repair": "75",
+   "fuelcap": "150",
+   "fuelrate": "15.96",
+   "fuelrate_water": "15.96",
+   "airspeed": "15.5",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     100
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "AircraftScoutCBomber",
+     "ammo": [
+      "E681-B Hullbreaker Mine"
+     ],
+     "ReloadTime": "6",
+     "MagazineSize": "2"
+    },
+    {
+     "mount": "AircraftScoutC_HMG",
+     "ammo": [
+      "20mm"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "35",
+     "FireRate": "240",
+     "RangeMax": "65",
+     "RangeEffective": "40"
+    }
+   ]
+  },
+  "Toxot-902 “Blind Silver”": {
+   "vehicle_hp": "5500",
+   "disable": "50",
+   "repair": "150",
+   "fuelcap": "100",
+   "fuelrate": "14.34",
+   "fuelrate_water": "14.34",
+   "fueltype": "Heavy Oil",
+   "airspeed": "22.75",
+   "seats": 1,
+   "field_cost": [
+    [
+     "Refined Materials",
+     250
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "3600",
+     "parts": [
+      [
+       "Colonial Aircraft Engine (Small)",
+       1
+      ],
+      [
+       "Colonial Aircraft Mechanical Parts (Small)",
+       5
+      ]
+     ],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       40
+      ],
+      [
+       "Assembly Materials III",
+       50
+      ],
+      [
+       "Assembly Materials IV",
+       50
+      ],
+      [
+       "Rare Alloys",
+       2
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "AircraftFighterC_HMG",
+     "ammo": [
+      "20mm"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "50",
+     "FireRate": "300",
+     "RangeMax": "75",
+     "RangeEffective": "50"
+    }
+   ]
+  },
+  "Daimon aK-5 “Harpy”": {
+   "vehicle_hp": "6500",
+   "disable": "50",
+   "repair": "150",
+   "fuelcap": "100",
+   "fuelrate": "11.52",
+   "fuelrate_water": "11.52",
+   "fueltype": "Heavy Oil",
+   "airspeed": "18.5",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     250
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "3600",
+     "parts": [
+      [
+       "Colonial Aircraft Engine (Small)",
+       2
+      ],
+      [
+       "Colonial Aircraft Mechanical Parts (Small)",
+       7
+      ]
+     ],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       40
+      ],
+      [
+       "Assembly Materials II",
+       200
+      ],
+      [
+       "Assembly Materials III",
+       50
+      ],
+      [
+       "Rare Alloys",
+       2
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "AircraftFighter2CTopGunner",
+     "ammo": [
+      "20mm"
+     ],
+     "ReloadTime": "7.5",
+     "MagazineSize": "75",
+     "RangeMax": "70",
+     "RangeEffective": "50"
+    },
+    {
+     "mount": "AircraftFighter2C_Cannon",
+     "ammo": [
+      "14.5mm"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "20",
+     "FireRate": "133.3",
+     "RangeMax": "75",
+     "RangeEffective": "50"
+    }
+   ]
+  },
+  "Mergo-4 “Myrmidon”": {
+   "vehicle_hp": "5500",
+   "disable": "50",
+   "repair": "150",
+   "fuelcap": "100",
+   "fuelrate": "14.34",
+   "fuelrate_water": "14.34",
+   "fueltype": "Heavy Oil",
+   "airspeed": "17.5",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     250
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "3600",
+     "parts": [
+      [
+       "Colonial Aircraft Engine (Small)",
+       1
+      ],
+      [
+       "Colonial Aircraft Mechanical Parts (Small)",
+       5
+      ]
+     ],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       40
+      ],
+      [
+       "Assembly Materials I",
+       85
+      ],
+      [
+       "Assembly Materials II",
+       175
+      ],
+      [
+       "Assembly Materials III",
+       50
+      ],
+      [
+       "Rare Alloys",
+       4
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "AircraftDiveCGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "70",
+     "RangeEffective": "50"
+    }
+   ]
+  },
+  "Daimon eO-1 “Siren”": {
+   "vehicle_hp": "7000",
+   "disable": "50",
+   "repair": "150",
+   "fuelcap": "200",
+   "fuelrate": "28.68",
+   "fuelrate_water": "28.68",
+   "fueltype": "Heavy Oil",
+   "airspeed": "16.53",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     200
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "3600",
+     "parts": [
+      [
+       "Colonial Aircraft Engine (Small)",
+       2
+      ],
+      [
+       "Colonial Aircraft Mechanical Parts (Small)",
+       5
+      ]
+     ],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       40
+      ],
+      [
+       "Assembly Materials I",
+       85
+      ],
+      [
+       "Assembly Materials II",
+       100
+      ],
+      [
+       "Assembly Materials III",
+       55
+      ],
+      [
+       "Rare Alloys",
+       4
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "AircraftTorpedoCDriver",
+     "ammo": [
+      "Tenta Torpedo"
+     ],
+     "ReloadTime": "6",
+     "MagazineSize": "2"
+    },
+    {
+     "mount": "AircraftTorpedoCRearGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "70",
+     "RangeEffective": "50"
+    }
+   ]
+  },
+  "V-5b Pegasus": {
+   "vehicle_hp": "7000",
+   "disable": "50",
+   "repair": "150",
+   "fuelcap": "425",
+   "fuelrate": "62.4",
+   "fuelrate_water": "62.4",
+   "fueltype": "Heavy Oil",
+   "airspeed": "17.5",
+   "seats": 15,
+   "field_cost": [],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "7200",
+     "parts": [
+      [
+       "Colonial Aircraft Engine (Large)",
+       2
+      ],
+      [
+       "Colonial Aircraft Mechanical Parts (Large)",
+       6
+      ]
+     ],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       5
+      ],
+      [
+       "Assembly Materials III",
+       20
+      ],
+      [
+       "Assembly Materials IV",
+       20
+      ],
+      [
+       "Rare Alloys",
+       6
+      ],
+      [
+       "Thermal Shielding",
+       10
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "AircraftParatrooperCGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "70",
+     "RangeEffective": "50"
+    }
+   ]
+  },
+  "V-1 Tzykalia": {
+   "vehicle_hp": "10000",
+   "disable": "50",
+   "repair": "150",
+   "fuelcap": "350",
+   "fuelrate": "51.48",
+   "fuelrate_water": "51.48",
+   "fueltype": "Heavy Oil",
+   "airspeed": "17.5",
+   "seats": 5,
+   "field_cost": [],
+   "prod": [
+    {
+     "Source": "Large Assembly Station",
+     "InputPower": "8",
+     "ProductionTime": "14400",
+     "parts": [
+      [
+       "Colonial Aircraft Engine (Large)",
+       2
+      ],
+      [
+       "Colonial Aircraft Mechanical Parts (Large)",
+       9
+      ]
+     ],
+     "cost": [
+      [
+       "Steel Construction Materials",
+       60
+      ],
+      [
+       "Assembly Materials V",
+       65
+      ],
+      [
+       "Assembly Materials III",
+       25
+      ],
+      [
+       "Assembly Materials IV",
+       40
+      ],
+      [
+       "Rare Alloys",
+       12
+      ],
+      [
+       "Thermal Shielding",
+       10
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "AircraftBomberCBomber",
+     "ammo": [
+      "Mark II Raidbreaker"
+     ],
+     "MagazineSize": "35"
+    },
+    {
+     "mount": "AircraftBomberCGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "70",
+     "RangeEffective": "50"
+    },
+    {
+     "mount": "AircraftBomberCGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "70",
+     "RangeEffective": "50"
+    },
+    {
+     "mount": "AircraftBomberCTopGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "70",
+     "RangeEffective": "50"
+    }
+   ]
+  },
+  "Mulloy LPC": {
+   "vehicle_hp": "1000",
+   "disable": "50",
+   "repair": "140",
+   "armour_hp": "5450",
+   "min_pen_chance": "55",
+   "max_pen_chance": "90",
+   "fuelcap": "150",
+   "fuelrate": "4.5",
+   "fuelrate_water": "4.5",
+   "speed": "4.77",
+   "offspeed": "4.06",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     20
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "MacConmara Shorerunner": {
+   "vehicle_hp": "2250",
+   "disable": "50",
+   "repair": "150",
+   "armour_hp": "5450",
+   "min_pen_chance": "55",
+   "max_pen_chance": "90",
+   "fuelcap": "10",
+   "fuelrate": "3.3",
+   "fuelrate_water": "3.3",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     10
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "68A-4 Ronan Fathomer": {
+   "vehicle_hp": "1750",
+   "disable": "30",
+   "repair": "150",
+   "armour_hp": "7500",
+   "min_pen_chance": "30",
+   "max_pen_chance": "67",
+   "fuelcap": "200",
+   "fuelrate": "4.5",
+   "fuelrate_water": "4.5",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Basic Materials",
+     250
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "LightBoatInfantryWMainGunner",
+     "ammo": [
+      "20mm"
+     ],
+     "ReloadTime": "6",
+     "MagazineSize": "100",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    }
+   ]
+  },
+  "Rinnspeir Reefward Patrol Boat": {
+   "vehicle_hp": "1750",
+   "disable": "30",
+   "repair": "130",
+   "armour_hp": "7500",
+   "min_pen_chance": "30",
+   "max_pen_chance": "67",
+   "fuelcap": "200",
+   "fuelrate": "4.5",
+   "fuelrate_water": "4.5",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Basic Materials",
+     300
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "LightBoatSonarWDepthChargeGunner",
+     "ammo": [
+      "Model-8 “Kappa”"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "2"
+    }
+   ]
+  },
+  "74b-1 Ronan Gunship": {
+   "vehicle_hp": "1650",
+   "disable": "30",
+   "repair": "200",
+   "armour_hp": "9500",
+   "min_pen_chance": "22",
+   "max_pen_chance": "67",
+   "fuelcap": "200",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "seats": 5,
+   "field_cost": [
+    [
+     "Refined Materials",
+     140
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "GunboatWMainGunner",
+     "ammo": [
+      "Mortar Shell",
+      "Shrapnel Mortar Shell",
+      "Flare Mortar Shell",
+      "Incendiary Mortar Shell"
+     ],
+     "ReloadTime": "3",
+     "FireRate": "16.4",
+     "RangeMax": "100",
+     "RangeMin": "75"
+    }
+   ]
+  },
+  "81f-f Ronan Blackguard": {
+   "vehicle_hp": "2000",
+   "disable": "30",
+   "repair": "150",
+   "armour_hp": "9500",
+   "min_pen_chance": "30",
+   "max_pen_chance": "67",
+   "fuelcap": "200",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     100
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "Gunboat2WMainGunner",
+     "ammo": [
+      "250mm “Fury” Shell"
+     ],
+     "ReloadTime": "5.5",
+     "RangeMax": "40",
+     "RangeMin": "15"
+    }
+   ]
+  },
+  "Rinnspeir Ornitier-Class Gunship": {
+   "vehicle_hp": "2050",
+   "disable": "30",
+   "repair": "200",
+   "armour_hp": "9100",
+   "min_pen_chance": "22",
+   "max_pen_chance": "70",
+   "fuelcap": "250",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "seats": 5,
+   "field_cost": [
+    [
+     "Basic Materials",
+     450
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "MediumBoatWBowGunner",
+     "ammo": [
+      "RPG"
+     ],
+     "ReloadTime": "4",
+     "MagazineSize": "2",
+     "RangeMax": "40"
+    },
+    {
+     "mount": "MediumBoatWISGGunner",
+     "ammo": [
+      "30mm"
+     ],
+     "ReloadTime": "2.5",
+     "MagazineSize": "2",
+     "RangeMax": "40",
+     "RangeMin": "3"
+    },
+    {
+     "mount": "MediumBoatWISGGunner",
+     "ammo": [
+      "30mm"
+     ],
+     "ReloadTime": "2.5",
+     "MagazineSize": "2",
+     "RangeMax": "40",
+     "RangeMin": "3"
+    }
+   ]
+  },
+  "Hodari": {
+   "vehicle_hp": "1750",
+   "disable": "50",
+   "repair": "250",
+   "armour_hp": "9100",
+   "min_pen_chance": "28",
+   "max_pen_chance": "67",
+   "fuelcap": "200",
+   "fuelrate": "4.5",
+   "fuelrate_water": "4.5",
+   "seats": 5,
+   "field_cost": [
+    [
+     "Refined Materials",
+     125
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "LargeShipDestroyerCMachineGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    },
+    {
+     "mount": "SubmarineLightCTorpedoGunner",
+     "ammo": [
+      "Quillback Torpedo"
+     ],
+     "ReloadTime": "13",
+     "MagazineSize": "6",
+     "RangeMax": "150",
+     "RangeMin": "30"
+    }
+   ]
+  },
+  "Nakki": {
+   "vehicle_hp": "21275",
+   "disable": "50",
+   "repair": "500",
+   "armour_hp": "21275",
+   "min_pen_chance": "10",
+   "max_pen_chance": "50",
+   "fuelcap": "1000",
+   "fuelrate": "19.8",
+   "fuelrate_water": "19.8",
+   "fueltype": "Heavy Oil",
+   "seats": 10,
+   "field_cost": [
+    [
+     "Basic Materials",
+     150
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Dry Dock",
+     "InputPower": "10",
+     "ProductionTime": "21600",
+     "parts": [],
+     "cost": [
+      [
+       "Naval Hull Segments",
+       15
+      ],
+      [
+       "Naval Shell Plating",
+       15
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LargeShipSubmarineWDirectGunner",
+     "ammo": [
+      "68mm"
+     ],
+     "ReloadTime": "2",
+     "MagazineSize": "2",
+     "RangeMax": "45",
+     "RangeMin": "2.5"
+    },
+    {
+     "mount": "LargeShipSubmarineWTorpedoGunner",
+     "ammo": [
+      "Moray Torpedo"
+     ],
+     "ReloadTime": "13",
+     "FireRate": "4.3",
+     "RangeMax": "150",
+     "RangeMin": "30"
+    },
+    {
+     "mount": "LargeShipSubmarineWTorpedoGunner",
+     "ammo": [
+      "Moray Torpedo"
+     ],
+     "ReloadTime": "13",
+     "FireRate": "4.3",
+     "RangeMax": "150",
+     "RangeMin": "30"
+    }
+   ]
+  },
+  "Blacksteele": {
+   "vehicle_hp": "41400",
+   "disable": "50",
+   "repair": "500",
+   "armour_hp": "34500",
+   "min_pen_chance": "10",
+   "max_pen_chance": "50",
+   "fuelcap": "1000",
+   "fuelrate": "16.8",
+   "fuelrate_water": "16.8",
+   "fueltype": "Heavy Oil",
+   "seats": 10,
+   "field_cost": [
+    [
+     "Basic Materials",
+     150
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Dry Dock",
+     "InputPower": "10",
+     "ProductionTime": "21600",
+     "parts": [],
+     "cost": [
+      [
+       "Naval Hull Segments",
+       12
+      ],
+      [
+       "Naval Shell Plating",
+       12
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LargeShipDestroyerWArtilleryGunnerAft",
+     "ammo": [
+      "120mm"
+     ],
+     "ReloadTime": "2.2",
+     "FireRate": "25",
+     "RangeMax": "200",
+     "RangeMin": "100"
+    },
+    {
+     "mount": "LargeShipDestroyerWArtilleryGunnerMid",
+     "ammo": [
+      "120mm"
+     ],
+     "ReloadTime": "2.2",
+     "FireRate": "25",
+     "RangeMax": "200",
+     "RangeMin": "100"
+    },
+    {
+     "mount": "LargeShipDestroyerWDepthChargeGunner",
+     "ammo": [
+      "Model-7 “Evie”"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "4",
+     "RangeMax": "25",
+     "RangeMin": "10"
+    },
+    {
+     "mount": "LargeShipDestroyerWDirectGunnerPort",
+     "ammo": [
+      "68mm"
+     ],
+     "ReloadTime": "2",
+     "FireRate": "20",
+     "RangeMax": "45",
+     "RangeMin": "2.5"
+    },
+    {
+     "mount": "LargeShipDestroyerWDirectGunnerStarboard",
+     "ammo": [
+      "68mm"
+     ],
+     "ReloadTime": "2",
+     "FireRate": "20",
+     "RangeMax": "45",
+     "RangeMin": "2.5"
+    },
+    {
+     "mount": "LargeShipDestroyerWMachineGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "4.5",
+     "MagazineSize": "150",
+     "RangeMax": "45",
+     "RangeEffective": "37.5"
+    },
+    {
+     "mount": "LargeShipDestroyerWMachineGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "4.5",
+     "MagazineSize": "150",
+     "RangeMax": "45",
+     "RangeEffective": "37.5"
+    }
+   ]
+  },
+  "Mercy": {
+   "vehicle_hp": "74750",
+   "disable": "50",
+   "repair": "500",
+   "armour_hp": "74750",
+   "min_pen_chance": "5",
+   "max_pen_chance": "25",
+   "fuelcap": "3500",
+   "fuelrate": "54",
+   "fuelrate_water": "54",
+   "fueltype": "Heavy Oil",
+   "seats": 11,
+   "field_cost": [
+    [
+     "Basic Materials",
+     150
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Dry Dock",
+     "InputPower": "10",
+     "ProductionTime": "36000",
+     "parts": [],
+     "cost": [
+      [
+       "Naval Hull Segments",
+       16
+      ],
+      [
+       "Naval Shell Plating",
+       20
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LargeShipBattleShipAircraftWHeavyMGPort",
+     "ammo": [
+      "20mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "200",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    },
+    {
+     "mount": "LargeShipBattleShipAircraftWHeavyMGStar",
+     "ammo": [
+      "20mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "200",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    },
+    {
+     "mount": "LargeShipBattleshipAircraftWMG",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "4.5",
+     "MagazineSize": "150",
+     "RangeMax": "45",
+     "RangeEffective": "37.5"
+    },
+    {
+     "mount": "LargeShipBattleshipAircraftWMG",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "4.5",
+     "MagazineSize": "150",
+     "RangeMax": "45",
+     "RangeEffective": "37.5"
+    }
+   ]
+  },
+  "Callahan": {
+   "vehicle_hp": "85960",
+   "disable": "50",
+   "repair": "500",
+   "armour_hp": "74750",
+   "min_pen_chance": "5",
+   "max_pen_chance": "25",
+   "fuelcap": "3500",
+   "fuelrate": "54",
+   "fuelrate_water": "54",
+   "fueltype": "Heavy Oil",
+   "seats": 13,
+   "field_cost": [
+    [
+     "Basic Materials",
+     150
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Dry Dock",
+     "InputPower": "10",
+     "ProductionTime": "36000",
+     "parts": [],
+     "cost": [
+      [
+       "Naval Hull Segments",
+       20
+      ],
+      [
+       "Naval Shell Plating",
+       20
+      ],
+      [
+       "Naval Turbine Components",
+       4
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LargeShipBattleShipWArtilleryGunnerPort",
+     "ammo": [
+      "120mm"
+     ],
+     "ReloadTime": "4",
+     "MagazineSize": "2",
+     "RangeMax": "200",
+     "RangeMin": "100"
+    },
+    {
+     "mount": "LargeShipBattleShipWArtilleryGunnerStar",
+     "ammo": [
+      "120mm"
+     ],
+     "ReloadTime": "4",
+     "MagazineSize": "2",
+     "RangeMax": "200",
+     "RangeMin": "100"
+    },
+    {
+     "mount": "LargeShipBattleShipWHeavyArtilleryGunnerForward",
+     "ammo": [
+      "150mm"
+     ],
+     "ReloadTime": "6",
+     "MagazineSize": "2",
+     "RangeMax": "225",
+     "RangeMin": "100"
+    },
+    {
+     "mount": "LargeShipBattleShipWHeavyArtilleryGunnerRear",
+     "ammo": [
+      "150mm"
+     ],
+     "ReloadTime": "6",
+     "MagazineSize": "2",
+     "RangeMax": "225",
+     "RangeMin": "100"
+    },
+    {
+     "mount": "LargeShipBattleShipWHeavyArtilleryGunnerRear",
+     "ammo": [
+      "150mm"
+     ],
+     "ReloadTime": "6",
+     "MagazineSize": "2",
+     "RangeMax": "225",
+     "RangeMin": "100"
+    },
+    {
+     "mount": "LargeShipBattleShipWISGGunnerPort",
+     "ammo": [
+      "30mm"
+     ],
+     "ReloadTime": "2",
+     "FireRate": "20",
+     "RangeMax": "40",
+     "RangeMin": "3"
+    },
+    {
+     "mount": "LargeShipBattleShipWISGGunnerPort",
+     "ammo": [
+      "30mm"
+     ],
+     "ReloadTime": "2",
+     "FireRate": "20",
+     "RangeMax": "40",
+     "RangeMin": "3"
+    },
+    {
+     "mount": "LargeShipBattleShipWISGGunnerStar",
+     "ammo": [
+      "30mm"
+     ],
+     "ReloadTime": "2",
+     "FireRate": "20",
+     "RangeMax": "40",
+     "RangeMin": "3"
+    },
+    {
+     "mount": "LargeShipBattleShipWISGGunnerStar",
+     "ammo": [
+      "30mm"
+     ],
+     "ReloadTime": "2",
+     "FireRate": "20",
+     "RangeMax": "40",
+     "RangeMin": "3"
+    },
+    {
+     "mount": "LargeShipBattleshipWMachineGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "4.5",
+     "MagazineSize": "150",
+     "RangeMax": "45",
+     "RangeEffective": "37.5"
+    },
+    {
+     "mount": "LargeShipBattleshipWMachineGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "4.5",
+     "MagazineSize": "150",
+     "RangeMax": "45",
+     "RangeEffective": "37.5"
+    }
+   ]
+  },
+  "AB-8 “Acheron”": {
+   "vehicle_hp": "1000",
+   "disable": "50",
+   "repair": "140",
+   "armour_hp": "5450",
+   "min_pen_chance": "55",
+   "max_pen_chance": "90",
+   "fuelcap": "150",
+   "fuelrate": "4.5",
+   "fuelrate_water": "4.5",
+   "speed": "4.77",
+   "offspeed": "4.06",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Refined Materials",
+     20
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "AB-11 “Doru”": {
+   "vehicle_hp": "1000",
+   "disable": "50",
+   "repair": "140",
+   "armour_hp": "5450",
+   "min_pen_chance": "55",
+   "max_pen_chance": "90",
+   "fuelcap": "150",
+   "fuelrate": "4.5",
+   "fuelrate_water": "4.5",
+   "speed": "4.77",
+   "offspeed": "4.06",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     45
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Small Assembly Station",
+     "InputPower": "2",
+     "ProductionTime": "300",
+     "InputVehicle": "AB-8 “Acheron”",
+     "parts": [],
+     "cost": [
+      [
+       "Processed Construction Materials",
+       5
+      ],
+      [
+       "Assembly Materials III",
+       3
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LandingCraftOffensiveCGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "40",
+     "RangeEffective": "35"
+    }
+   ]
+  },
+  "Interceptor PA-12": {
+   "vehicle_hp": "2250",
+   "disable": "50",
+   "repair": "150",
+   "armour_hp": "5450",
+   "min_pen_chance": "55",
+   "max_pen_chance": "90",
+   "fuelcap": "10",
+   "fuelrate": "3.3",
+   "fuelrate_water": "3.3",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     10
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "K-81e “Sombre”": {
+   "vehicle_hp": "1500",
+   "disable": "50",
+   "repair": "130",
+   "armour_hp": "7000",
+   "min_pen_chance": "40",
+   "max_pen_chance": "67",
+   "fuelcap": "100",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     200
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "LightBoatInfantryCMainGunner",
+     "ammo": [
+      "20mm"
+     ],
+     "ReloadTime": "6",
+     "MagazineSize": "150",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    }
+   ]
+  },
+  "Type F - “Abyss Trawler”": {
+   "vehicle_hp": "1950",
+   "disable": "30",
+   "repair": "150",
+   "armour_hp": "7500",
+   "min_pen_chance": "30",
+   "max_pen_chance": "67",
+   "fuelcap": "200",
+   "fuelrate": "4.5",
+   "fuelrate_water": "4.5",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Basic Materials",
+     300
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "LightBoatSonarCDepthChargeGunner",
+     "ammo": [
+      "Model-8 “Kappa”"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "2"
+    }
+   ]
+  },
+  "Type C - “Charon”": {
+   "vehicle_hp": "1850",
+   "disable": "30",
+   "repair": "200",
+   "armour_hp": "9100",
+   "min_pen_chance": "25",
+   "max_pen_chance": "67",
+   "fuelcap": "200",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "seats": 5,
+   "field_cost": [
+    [
+     "Refined Materials",
+     140
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "GunboatCGunner",
+     "ammo": [
+      "Mortar Shell",
+      "Shrapnel Mortar Shell",
+      "Flare Mortar Shell",
+      "Incendiary Mortar Shell"
+     ],
+     "ReloadTime": "3",
+     "FireRate": "16.4",
+     "RangeMax": "100",
+     "RangeMin": "75"
+    }
+   ]
+  },
+  "Type B - “Lucian”": {
+   "vehicle_hp": "1800",
+   "disable": "30",
+   "repair": "140",
+   "armour_hp": "9100",
+   "min_pen_chance": "30",
+   "max_pen_chance": "67",
+   "fuelcap": "200",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Refined Materials",
+     100
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "Gunboat2CGunner",
+     "ammo": [
+      "Shatter Missile"
+     ],
+     "ReloadTime": "5",
+     "MagazineSize": "6",
+     "RangeMax": "50",
+     "RangeMin": "25"
+    }
+   ]
+  },
+  "Strider": {
+   "vehicle_hp": "2300",
+   "disable": "30",
+   "repair": "200",
+   "armour_hp": "8500",
+   "min_pen_chance": "25",
+   "max_pen_chance": "90",
+   "fuelcap": "250",
+   "fuelrate": "4.5",
+   "fuelrate_water": "4.5",
+   "seats": 6,
+   "field_cost": [
+    [
+     "Basic Materials",
+     500
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "MediumBoatCBowGunner",
+     "ammo": [
+      "40mm"
+     ],
+     "ReloadTime": "5",
+     "FireRate": "10.9",
+     "RangeMax": "40",
+     "RangeMin": "2.5"
+    },
+    {
+     "mount": "MediumBoatCPortGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "40"
+    },
+    {
+     "mount": "MediumBoatCStarboardGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "40"
+    },
+    {
+     "mount": "MediumBoatCSternGunner",
+     "ammo": [
+      "30mm"
+     ],
+     "ReloadTime": "2.5",
+     "MagazineSize": "3",
+     "RangeMax": "35",
+     "RangeMin": "2.5"
+    }
+   ]
+  },
+  "AF-e “Palaemon”": {
+   "vehicle_hp": "1900",
+   "disable": "50",
+   "repair": "250",
+   "armour_hp": "8000",
+   "min_pen_chance": "30",
+   "max_pen_chance": "70",
+   "fuelcap": "200",
+   "fuelrate": "4.5",
+   "fuelrate_water": "4.5",
+   "seats": 5,
+   "field_cost": [
+    [
+     "Refined Materials",
+     125
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "LargeShipDestroyerCMachineGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    },
+    {
+     "mount": "SubmarineLightCTorpedoGunner",
+     "ammo": [
+      "Quillback Torpedo"
+     ],
+     "ReloadTime": "13",
+     "MagazineSize": "6",
+     "RangeMax": "150",
+     "RangeMin": "30"
+    }
+   ]
+  },
+  "AC-b “Trident”": {
+   "vehicle_hp": "28500",
+   "disable": "50",
+   "repair": "500",
+   "armour_hp": "28500",
+   "min_pen_chance": "10",
+   "max_pen_chance": "50",
+   "fuelcap": "1200",
+   "fuelrate": "19.8",
+   "fuelrate_water": "19.8",
+   "fueltype": "Heavy Oil",
+   "seats": 10,
+   "field_cost": [
+    [
+     "Basic Materials",
+     150
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Dry Dock",
+     "InputPower": "10",
+     "ProductionTime": "21600",
+     "parts": [],
+     "cost": [
+      [
+       "Naval Hull Segments",
+       15
+      ],
+      [
+       "Naval Shell Plating",
+       15
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LargeShipSubmarineCHeavyArtillery",
+     "ammo": [
+      "120mm"
+     ],
+     "ReloadTime": "3",
+     "FireRate": "18.8",
+     "RangeMax": "225",
+     "RangeMin": "100"
+    },
+    {
+     "mount": "LargeShipSubmarineWTorpedoGunner",
+     "ammo": [
+      "Moray Torpedo"
+     ],
+     "ReloadTime": "13",
+     "FireRate": "4.3",
+     "RangeMax": "150",
+     "RangeMin": "30"
+    },
+    {
+     "mount": "LargeShipSubmarineWTorpedoGunner",
+     "ammo": [
+      "Moray Torpedo"
+     ],
+     "ReloadTime": "13",
+     "FireRate": "4.3",
+     "RangeMax": "150",
+     "RangeMin": "30"
+    }
+   ]
+  },
+  "Conqueror": {
+   "vehicle_hp": "46200",
+   "disable": "50",
+   "repair": "500",
+   "armour_hp": "38500",
+   "min_pen_chance": "10",
+   "max_pen_chance": "50",
+   "fuelcap": "1500",
+   "fuelrate": "16.8",
+   "fuelrate_water": "16.8",
+   "fueltype": "Heavy Oil",
+   "seats": 10,
+   "field_cost": [
+    [
+     "Basic Materials",
+     150
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Dry Dock",
+     "InputPower": "10",
+     "ProductionTime": "21600",
+     "parts": [],
+     "cost": [
+      [
+       "Naval Hull Segments",
+       12
+      ],
+      [
+       "Naval Shell Plating",
+       12
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LargeShipDestroyerCArtilleryGunnerFront",
+     "ammo": [
+      "120mm"
+     ],
+     "ReloadTime": "4",
+     "MagazineSize": "2",
+     "RangeMax": "200",
+     "RangeMin": "100"
+    },
+    {
+     "mount": "LargeShipDestroyerCArtilleryGunnerRear",
+     "ammo": [
+      "120mm"
+     ],
+     "ReloadTime": "4",
+     "MagazineSize": "2",
+     "RangeMax": "200",
+     "RangeMin": "100"
+    },
+    {
+     "mount": "LargeShipDestroyerCDirectGunner",
+     "ammo": [
+      "68mm"
+     ],
+     "ReloadTime": "2",
+     "MagazineSize": "2",
+     "RangeMax": "45",
+     "RangeMin": "2.5"
+    },
+    {
+     "mount": "LargeShipDestroyerCMachineGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    },
+    {
+     "mount": "LargeShipDestroyerCMachineGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    },
+    {
+     "mount": "LargeShipDestroyerDepthChargeGunnerL",
+     "ammo": [
+      "Model-7 “Evie”"
+     ],
+     "ReloadTime": "5",
+     "RangeMax": "25",
+     "RangeMin": "5"
+    },
+    {
+     "mount": "LargeShipDestroyerDepthChargeGunnerR",
+     "ammo": [
+      "Model-7 “Evie”"
+     ],
+     "ReloadTime": "5",
+     "RangeMax": "25",
+     "RangeMin": "5"
+    }
+   ]
+  },
+  "Poseidon": {
+   "vehicle_hp": "78050",
+   "disable": "50",
+   "repair": "500",
+   "armour_hp": "78050",
+   "min_pen_chance": "5",
+   "max_pen_chance": "25",
+   "fuelcap": "3000",
+   "fuelrate": "42",
+   "fuelrate_water": "42",
+   "fueltype": "Heavy Oil",
+   "seats": 7,
+   "field_cost": [
+    [
+     "Basic Materials",
+     150
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Dry Dock",
+     "InputPower": "10",
+     "ProductionTime": "36000",
+     "parts": [],
+     "cost": [
+      [
+       "Naval Hull Segments",
+       16
+      ],
+      [
+       "Naval Shell Plating",
+       20
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LargeShipAircraftCMachineGunnerPort",
+     "ammo": [
+      "20mm"
+     ],
+     "ReloadTime": "6",
+     "MagazineSize": "300",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    },
+    {
+     "mount": "LargeShipAircraftCMachineGunnerPort",
+     "ammo": [
+      "20mm"
+     ],
+     "ReloadTime": "6",
+     "MagazineSize": "300",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    },
+    {
+     "mount": "LargeShipAircraftCMachineGunnerStar",
+     "ammo": [
+      "20mm"
+     ],
+     "ReloadTime": "6",
+     "MagazineSize": "300",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    },
+    {
+     "mount": "LargeShipAircraftCMachineGunnerStar",
+     "ammo": [
+      "20mm"
+     ],
+     "ReloadTime": "6",
+     "MagazineSize": "300",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    }
+   ]
+  },
+  "Titan": {
+   "vehicle_hp": "85960",
+   "disable": "50",
+   "repair": "500",
+   "armour_hp": "66000",
+   "min_pen_chance": "5",
+   "max_pen_chance": "25",
+   "fuelcap": "3000",
+   "fuelrate": "42",
+   "fuelrate_water": "42",
+   "fueltype": "Heavy Oil",
+   "seats": 9,
+   "field_cost": [
+    [
+     "Basic Materials",
+     150
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Dry Dock",
+     "InputPower": "10",
+     "ProductionTime": "36000",
+     "parts": [],
+     "cost": [
+      [
+       "Naval Hull Segments",
+       20
+      ],
+      [
+       "Naval Shell Plating",
+       20
+      ],
+      [
+       "Naval Turbine Components",
+       4
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LargeShipBattleShipCDirectGunnerPort",
+     "ammo": [
+      "68mm"
+     ],
+     "ReloadTime": "4.5",
+     "RangeMax": "45",
+     "RangeMin": "0"
+    },
+    {
+     "mount": "LargeShipBattleShipCDirectGunnerStar",
+     "ammo": [
+      "68mm"
+     ],
+     "ReloadTime": "4.5",
+     "RangeMax": "45",
+     "RangeMin": "0"
+    },
+    {
+     "mount": "LargeShipBattleShipCHeavyArtilleryGunnerForward",
+     "ammo": [
+      "150mm"
+     ],
+     "ReloadTime": "6",
+     "MagazineSize": "3",
+     "RangeMax": "225",
+     "RangeMin": "100"
+    },
+    {
+     "mount": "LargeShipBattleShipCHeavyArtilleryGunnerRear",
+     "ammo": [
+      "150mm"
+     ],
+     "ReloadTime": "6",
+     "MagazineSize": "3",
+     "RangeMax": "225",
+     "RangeMin": "100"
+    },
+    {
+     "mount": "LargeShipBattleShipCLightArtilleryGunnerMid",
+     "ammo": [
+      "120mm"
+     ],
+     "ReloadTime": "4",
+     "MagazineSize": "2",
+     "RangeMax": "200",
+     "RangeMin": "100"
+    },
+    {
+     "mount": "LargeShipBattleshipCMachineGunnerPort",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3",
+     "MagazineSize": "75",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    },
+    {
+     "mount": "LargeShipBattleshipCMachineGunnerStar",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3",
+     "MagazineSize": "75",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    }
+   ]
+  },
+  "BMS - Grouper": {
+   "vehicle_hp": "200",
+   "disable": "50",
+   "repair": "60",
+   "fuelcap": "100",
+   "fuelrate": "4.5",
+   "fuelrate_water": "4.5",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Basic Materials",
+     60
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "BMS - Aquatipper": {
+   "vehicle_hp": "950",
+   "disable": "50",
+   "repair": "150",
+   "fuelcap": "200",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "seats": 1,
+   "field_cost": [
+    [
+     "Basic Materials",
+     150
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "Das Krokodil by VAC": {
+   "vehicle_hp": "1500",
+   "disable": "40",
+   "repair": "100",
+   "fuelcap": "200",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     100
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "BMS - Ironship": {
+   "vehicle_hp": "2600",
+   "disable": "50",
+   "repair": "100",
+   "fuelcap": "300",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Basic Materials",
+     500
+    ]
+   ],
+   "prod": [],
+   "arms": []
+  },
+  "Bellweather by VAC": {
+   "vehicle_hp": "950",
+   "disable": "50",
+   "repair": "150",
+   "fuelcap": "200",
+   "fuelrate": "3",
+   "fuelrate_water": "3",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     150
+    ]
+   ],
+   "prod": [],
+   "arms": [
+    {
+     "mount": "MineBoatMachineGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3.5",
+     "MagazineSize": "75",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    }
+   ]
+  },
+  "BMS - Bluefin": {
+   "vehicle_hp": "72190",
+   "disable": "50",
+   "repair": "500",
+   "armour_hp": "57750",
+   "min_pen_chance": "10",
+   "max_pen_chance": "50",
+   "fuelcap": "3500",
+   "fuelrate": "42",
+   "fuelrate_water": "42",
+   "fueltype": "Heavy Oil",
+   "seats": 5,
+   "field_cost": [
+    [
+     "Basic Materials",
+     150
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Dry Dock",
+     "InputPower": "10",
+     "ProductionTime": "28800",
+     "parts": [],
+     "cost": [
+      [
+       "Naval Hull Segments",
+       25
+      ],
+      [
+       "Naval Shell Plating",
+       25
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LargeShipStorageShipMGPortGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3",
+     "MagazineSize": "75",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    },
+    {
+     "mount": "LargeShipStorageShipMGStarGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3",
+     "MagazineSize": "75",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    }
+   ]
+  },
+  "BMS - Bowhead": {
+   "vehicle_hp": "55000",
+   "disable": "50",
+   "repair": "500",
+   "armour_hp": "55000",
+   "min_pen_chance": "10",
+   "max_pen_chance": "50",
+   "fuelcap": "1500",
+   "fuelrate": "15",
+   "fuelrate_water": "15",
+   "fueltype": "Heavy Oil",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     150
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Dry Dock",
+     "InputPower": "10",
+     "ProductionTime": "14400",
+     "parts": [],
+     "cost": [
+      [
+       "Naval Hull Segments",
+       8
+      ],
+      [
+       "Naval Shell Plating",
+       15
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  },
+  "BMS - Longhook": {
+   "vehicle_hp": "49500",
+   "disable": "50",
+   "repair": "500",
+   "armour_hp": "49500",
+   "min_pen_chance": "10",
+   "max_pen_chance": "50",
+   "fuelcap": "1500",
+   "fuelrate": "13.8",
+   "fuelrate_water": "13.8",
+   "fueltype": "Heavy Oil",
+   "seats": 3,
+   "field_cost": [
+    [
+     "Basic Materials",
+     150
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Dry Dock",
+     "InputPower": "10",
+     "ProductionTime": "14400",
+     "parts": [],
+     "cost": [
+      [
+       "Naval Hull Segments",
+       8
+      ],
+      [
+       "Naval Shell Plating",
+       15
+      ]
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "mount": "LargeShipBaseShipMachineGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3",
+     "MagazineSize": "75",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    },
+    {
+     "mount": "LargeShipBaseShipMachineGunner",
+     "ammo": [
+      "12.7mm"
+     ],
+     "ReloadTime": "3",
+     "MagazineSize": "75",
+     "RangeMax": "45",
+     "RangeEffective": "40"
+    }
+   ]
+  },
+  "Tümmler by VAC": {
+   "vehicle_hp": "55000",
+   "disable": "50",
+   "repair": "500",
+   "armour_hp": "55000",
+   "min_pen_chance": "10",
+   "max_pen_chance": "50",
+   "fuelcap": "1500",
+   "fuelrate": "15",
+   "fuelrate_water": "15",
+   "fueltype": "Heavy Oil",
+   "seats": 2,
+   "field_cost": [
+    [
+     "Basic Materials",
+     150
+    ]
+   ],
+   "prod": [
+    {
+     "Source": "Dry Dock",
+     "InputPower": "10",
+     "ProductionTime": "14400",
+     "parts": [],
+     "cost": [
+      [
+       "Naval Hull Segments",
+       8
+      ],
+      [
+       "Naval Shell Plating",
+       15
+      ]
+     ]
+    }
+   ],
+   "arms": []
+  }
+ }
+}

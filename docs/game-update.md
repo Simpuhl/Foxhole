@@ -24,10 +24,11 @@ The first run installs the Python packages and a small browser for printing the 
 
 ## What the script does
 1. `miner/mine.py render` compares the game's archive with `data/manifest.json`, adds new vehicles to `data/roster.json` and renders what is new or changed.
-2. `tools/fetch_wiki.py` refreshes `data/stats.json` and lists every changed value.
-3. `tools/build.py` rebuilds the boards, guides, galleries and README numbers that changed.
-4. `tools/check.py` looks for missing files, broken links and game files that should not be published.
-5. It writes `docs/updates/<date>-<pak>.md` with everything that changed.
+2. `miner/stats.py` reads the stats from the game and lists every changed value.
+3. `tools/fetch_wiki.py` refreshes `data/stats.json` and lists every changed value.
+4. `tools/build.py` rebuilds the boards, guides, galleries and README numbers that changed.
+5. `tools/check.py` looks for missing files, broken links and game files that should not be published.
+6. It writes `docs/updates/<date>-<pak>.md` with everything that changed.
 
 ## Finishing a new vehicle
 The script fills in the name, faction, type and picture from the game. A person or Claude finishes it in `data/roster.json`:
@@ -47,6 +48,7 @@ Things the game defines but players cannot use (test items, unreleased vehicles)
 Claude needs two folders connected from the desktop app: `C:\Github\Foxhole` (write) and the Foxhole game folder (read only).
 
 - **Mining and rendering** run in the sandbox on the PC, where the game folder is mounted: `python3 miner/mine.py render --minutes 2.5`. Repeat until it stops saying how many are left. Commands there are cut off after 3 minutes, background jobs too, and progress is saved after every picture. It has Python, numpy, Pillow and gcc.
+- **Stats** run there too: `python3 miner/stats.py`, in a second. Then `python tools/merge_stats.py` shows every difference from the wiki. Check new ones against the official release notes, then show them to the owner before publishing. `previews/stats-guides.jpg` (sample pages in the README) is not made by `build.py`: make it again when a value on it changed.
 - **Building** needs Playwright, which that sandbox lacks. Use Claude's cloud workspace on a clone of the repo, and copy over the changed files in `renders/` and `data/`. Or let the owner run `.\run.ps1`.
 - **The wiki** refuses Claude's servers and the sandbox has no internet. Open https://foxhole.wiki.gg in the desktop app's built-in browser and run what `python tools/fetch_wiki.py --print-js` prints. The owner gets a save dialog: ask him to save it in the Foxhole folder. Then run `python tools/fetch_wiki.py --from <file>` and delete the file.
 - **Git** cannot finish a commit in the sandbox until the owner allows deleting in that folder. Pushing from the cloud clone avoids that. The owner then runs `git pull`.

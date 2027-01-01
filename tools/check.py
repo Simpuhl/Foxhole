@@ -35,6 +35,10 @@ def check():
             if f.name not in names:
                 review.append(f"renders/{k}/{f.name} belongs to nothing in the roster (renamed or removed?)")
     bad += [f"{p} is missing, and public links point to it" for p in PUBLIC if not (ROOT / p).exists()]
+    game = load_json(DATA / "game-stats.json", {"pak": None, "items": {}})
+    if game["pak"] != load_json(DATA / "manifest.json")["pak"]:
+        bad.append("data/game-stats.json is from another build of the game than the pictures: run python miner/stats.py")
+    bad += [f"{i['name']} has no stats from the game: run python miner/stats.py" for i in roster if i.get("code") and not i.get("removed") and i["name"] not in game["items"]]
     for page in [ROOT / "README.md", *(RENDERS / k / "README.md" for k in KINDS), *(ROOT / "docs").glob("*.md")]:
         text = page.read_text(encoding="utf-8")
         for link in re.findall(r"\]\(([^)\s]+)\)|(?:href|src)=\"([^\"]+)\"", text):

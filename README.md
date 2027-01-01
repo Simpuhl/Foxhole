@@ -67,7 +67,7 @@ Printable PDFs with a picture, role, production cost, health, armour, crew, spee
 
 For tanks, there are also picture-only versions: [Warden](tank-guides/warden-tanks-visual-roster.pdf) and [Colonial](tank-guides/colonial-tanks-visual-roster.pdf).
 
-The stats come from the wiki. <!-- stats-date -->They were taken on 1 January 2027<!-- /stats-date -->, so they may have changed with later game updates. A dash means the wiki has no value listed.
+Most stats come straight from the installed game's files: health, armour, costs, speed, fuel, and most weapon reloads, ranges and magazines. Crew, inventory slots, large-ship speeds, machine-gun rates of fire and a few others come from the wiki. <!-- stats-date -->The game files were read on 1 January 2027. The wiki was read on 1 January 2027<!-- /stats-date -->, so they may have changed with later game updates. A dash means that no value is known.
 
 ## Individual renders
 
@@ -92,7 +92,7 @@ See [updating after a game patch](docs/game-update.md) and [how it works](docs/h
 ## Credits
 
 - Foxhole and its models, textures and names belong to [Siege Camp](https://www.siegecamp.com/). This is an unofficial fan project and is not affiliated with or endorsed by them.
-- Stats, wiki photos and most nicknames come from the [Official Foxhole Wiki](https://foxhole.wiki.gg/), licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- The stats that the game files do not give, wiki photos and most nicknames come from the [Official Foxhole Wiki](https://foxhole.wiki.gg/), licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 - The boards and renders were made with help from Claude (AI).
 
 Spotted a mistake or a missing nickname? [Open an issue](https://github.com/Simpuhl/Foxhole/issues).
