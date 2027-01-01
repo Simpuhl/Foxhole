@@ -1,0 +1,16 @@
+.cache/
+__pycache__/
+*.pyc
+*.log
+.claude/settings.local.json
+
+# Foxhole's own files never go in this public repository
+*.uasset
+*.uexp
+*.ubulk
+*.umap
+*.pak
+raw-models/
+*.zip
+*.tar
+*.tgz

@@ -1,0 +1,3418 @@
+[
+ {
+  "slug": "t12-actaeon-tankette",
+  "name": "T12 “Actaeon” Tankette",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Tankette",
+  "short": "Actaeon",
+  "aka": [
+   "MG Tankette"
+  ],
+  "role": "Open-topped machine-gun carrier for infantry support",
+  "code": "TanketteC",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "t13-deioneus-rocket-battery",
+  "name": "T13 “Deioneus” Rocket Battery",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Tankette",
+  "short": "Deioneus",
+  "aka": [
+   "Rockette",
+   "Rocket Tankette"
+  ],
+  "role": "Mobile rocket artillery that sets targets alight at long range",
+  "code": "TanketteMultiC",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "t14-vesta-tankette",
+  "name": "T14 “Vesta” Tankette",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Tankette",
+  "short": "Vesta",
+  "aka": [
+   "Flame Tankette"
+  ],
+  "role": "Short-range flamethrower support",
+  "code": "TanketteFlameC",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "t20-ixion-tankette",
+  "name": "T20 “Ixion” Tankette",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Tankette",
+  "short": "Ixion",
+  "aka": [
+   "30mm Tankette"
+  ],
+  "role": "Light 30mm gun support for infantry",
+  "code": "TanketteOffensiveC",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "king-spire-mk-i",
+  "name": "King Spire Mk. I",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Scout Tank",
+  "short": "Spire",
+  "aka": [
+   "MGST",
+   "ST"
+  ],
+  "role": "Recon tank with a built-in intel antenna",
+  "code": "ScoutTankW",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "king-gallant-mk-ii",
+  "name": "King Gallant Mk. II",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Scout Tank",
+  "short": "Gallant",
+  "aka": [
+   "30mm ST"
+  ],
+  "role": "Armoured scout with a 30mm gun",
+  "code": "ScoutTankOffensiveW",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "king-jester-mk-i-1",
+  "name": "King Jester Mk. I-1",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Scout Tank",
+  "short": "Jester",
+  "aka": [
+   "ST"
+  ],
+  "role": "Short-range breaching missiles against structures",
+  "code": "ScoutTankMultiW",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "h-5-hatchet",
+  "name": "H-5 “Hatchet”",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Light Tank",
+  "short": "Hatchet",
+  "aka": [
+   "LT"
+  ],
+  "role": "Standard light tank: fast general-purpose 40mm",
+  "code": "LightTankC",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "h-8-kranesca",
+  "name": "H-8 “Kranesca”",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Light Tank",
+  "short": "Kranesca",
+  "aka": [
+   "Kranny",
+   "Kran"
+  ],
+  "role": "Fast flanker with an engine boost",
+  "code": "LightTankMobilityC",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "h-10-pelekys",
+  "name": "H-10 “Pelekys”",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Light Tank",
+  "short": "Pelekys",
+  "aka": [
+   "LTD",
+   "Archer"
+  ],
+  "role": "Open-top light tank destroyer with 45 m reach",
+  "code": "LightTankOffensiveC",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "h-19-vulcan",
+  "name": "H-19 “Vulcan”",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Light Tank",
+  "short": "Vulcan",
+  "aka": [
+   "FLT"
+  ],
+  "role": "Flamethrower light tank for burning out positions",
+  "code": "LightTankFlameC",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "ha-1-sagaris",
+  "name": "HA-1 “Sagaris”",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Light Tank",
+  "short": "Sagaris",
+  "aka": [
+   "LTAA"
+  ],
+  "role": "Anti-air flak tank, also usable against infantry",
+  "code": "LightTank3C",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "devitt-mk-iii",
+  "name": "Devitt Mk. III",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Light Tank",
+  "short": "Devitt",
+  "aka": [
+   "LT"
+  ],
+  "role": "Standard light tank: fast general-purpose 40mm",
+  "code": "LightTankW",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "devitt-ironhide-mk-iv",
+  "name": "Devitt Ironhide Mk. IV",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Light Tank",
+  "short": "Ironhide",
+  "aka": [],
+  "role": "Up-armoured light tank for holding the line",
+  "code": "LightTankDefensiveW",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "devitt-caine-mk-iv-mmr",
+  "name": "Devitt-Caine Mk. IV MMR",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Light Tank",
+  "short": "Devitt-Caine",
+  "aka": [
+   "MLT"
+  ],
+  "role": "Mobile mortar for indirect fire support",
+  "code": "LightTankArtilleryW",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "sharkey-devitt-birdeater-mk-i",
+  "name": "Sharkey-Devitt Birdeater Mk. I",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Light Tank",
+  "short": "Birdeater",
+  "aka": [
+   "LTAA",
+   "Sharkey"
+  ],
+  "role": "Anti-air flak tank, also usable against infantry",
+  "code": "LightTank3W",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "hc-2-scorpion",
+  "name": "HC-2 “Scorpion”",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Light Infantry Tank",
+  "short": "Scorpion",
+  "aka": [
+   "IST"
+  ],
+  "role": "Infantry support with twin machine guns, radio intel and outside seats",
+  "code": "LightTank2InfantryC",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "hc-7-ballista",
+  "name": "HC-7 “Ballista”",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Siege Tank",
+  "short": "Ballista",
+  "aka": [
+   "Siege Tank"
+  ],
+  "role": "Fortification breaker with a 250mm mortar",
+  "code": "MortarTankC",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "85k-a-spatha",
+  "name": "85K-a “Spatha”",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Assault Tank",
+  "short": "Spatha",
+  "aka": [],
+  "role": "Faster-firing 40mm variant of the Falchion",
+  "code": "MediumTankOffensiveC",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "85k-b-falchion",
+  "name": "85K-b “Falchion”",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Assault Tank",
+  "short": "Falchion",
+  "aka": [
+   "MPT"
+  ],
+  "role": "Mass-produced workhorse line tank",
+  "code": "MediumTankC",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "85v-g-talos",
+  "name": "85V-g “Talos”",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Assault Tank",
+  "short": "Talos",
+  "aka": [],
+  "role": "Slow, heavy-hitting 75mm gun platform",
+  "code": "MediumTankLargeC",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "86k-a-bardiche",
+  "name": "86K-a “Bardiche”",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Assault Tank",
+  "short": "Bardiche",
+  "aka": [
+   "Bard"
+  ],
+  "role": "Close-range tank brawler with a coaxial machine gun",
+  "code": "MediumTank2C",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "86k-c-ranseur",
+  "name": "86K-c “Ranseur”",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Assault Tank",
+  "short": "Ranseur",
+  "aka": [
+   "Quadiche",
+   "Quad"
+  ],
+  "role": "Quad RPG burst damage backed by a machine gun",
+  "code": "MediumTank2TwinC",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "90t-v-nemesis",
+  "name": "90T-v “Nemesis”",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Assault Tank",
+  "short": "Nemesis",
+  "aka": [
+   "Nem",
+   "Nemi"
+  ],
+  "role": "Mobile mid-range anti-armour with a grenade launcher",
+  "code": "MediumTank3C",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "silverhand-mk-iv",
+  "name": "Silverhand - Mk. IV",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Assault Tank",
+  "short": "Silverhand",
+  "aka": [
+   "SvH",
+   "SH"
+  ],
+  "role": "Frontal assault with a 40mm turret and a 68mm hull gun",
+  "code": "MediumTankW",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "silverhand-chieftain-mk-vi",
+  "name": "Silverhand Chieftain - Mk. VI",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Assault Tank",
+  "short": "Chieftain",
+  "aka": [
+   "Warden Siege Tank"
+  ],
+  "role": "Fortification breaker with a 250mm mortar and machine guns",
+  "code": "MediumTankSiegeW",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "silverhand-lordscar-mk-x",
+  "name": "Silverhand Lordscar - Mk. X",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Assault Tank",
+  "short": "Lordscar",
+  "aka": [
+   "STD",
+   "Bathtub"
+  ],
+  "role": "Open-top tank destroyer with a 94.5mm gun",
+  "code": "MediumTankATW",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "gallagher-brigand-mk-i",
+  "name": "Gallagher Brigand Mk. I",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Cruiser Tank",
+  "short": "Brigand",
+  "aka": [],
+  "role": "Mobile 30mm burst fire with an engine boost",
+  "code": "MediumTank2W",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "gallagher-outlaw-mk-ii",
+  "name": "Gallagher Outlaw Mk. II",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Cruiser Tank",
+  "short": "Outlaw",
+  "aka": [
+   "OL"
+  ],
+  "role": "Long-range 40mm flanker with an engine boost",
+  "code": "MediumTank2RangeW",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "gallagher-highwayman-mk-iii",
+  "name": "Gallagher Highwayman Mk. III",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Cruiser Tank",
+  "short": "Highwayman",
+  "aka": [
+   "HwM"
+  ],
+  "role": "Twin 14.5mm guns and an independent machine-gun turret",
+  "code": "MediumTank2MultiW",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "gallagher-thornfall-mk-vi",
+  "name": "Gallagher Thornfall Mk. VI",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Cruiser Tank",
+  "short": "Thornfall",
+  "aka": [
+   "Bonelaw",
+   "BL"
+  ],
+  "role": "Indirect anti-armour with eight Bonesaw launchers",
+  "code": "MediumTank2IndirectW",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "noble-widow-mk-xiv",
+  "name": "Noble Widow MK. XIV",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Destroyer Tank",
+  "short": "Widow",
+  "aka": [
+   "HTD",
+   "WTD"
+  ],
+  "role": "Ambush tank destroyer with a high-velocity 68mm",
+  "code": "DestroyerTankW",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "noble-firebrand-mk-xvii",
+  "name": "Noble Firebrand Mk. XVII",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Destroyer Tank",
+  "short": "Firebrand",
+  "aka": [
+   "Flame Widow"
+  ],
+  "role": "Heavy flamethrower for clearing garrisons",
+  "code": "DestroyerTankFlameW",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "lance-36",
+  "name": "Lance-36",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Battle Tank",
+  "short": "Lance-36",
+  "aka": [
+   "BT",
+   "Lance"
+  ],
+  "role": "Main Colonial battle tank for frontline assault",
+  "code": "BattleTankC",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "lance-25-hasta",
+  "name": "Lance-25 “Hasta”",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Battle Tank",
+  "short": "Hasta",
+  "aka": [
+   "BTD"
+  ],
+  "role": "Turretless heavy tank destroyer",
+  "code": "BattleTankATC",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "lance-40-halberd",
+  "name": "Lance-40 “Halberd”",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Battle Tank",
+  "short": "Halberd",
+  "aka": [],
+  "role": "Up-armoured Lance variant",
+  "removed": true,
+  "photo": "photos/lance-40-halberd.png"
+ },
+ {
+  "slug": "lance-46-sarissa",
+  "name": "Lance-46 “Sarissa”",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Battle Tank",
+  "short": "Sarissa",
+  "aka": [
+   "SPG"
+  ],
+  "role": "Self-propelled 150mm artillery",
+  "code": "BattleTankHeavyArtilleryC",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "lance-50-lampades",
+  "name": "Lance-50 “Lampades”",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Battle Tank",
+  "short": "Lampades",
+  "aka": [
+   "Calliope"
+  ],
+  "role": "Anti-air rocket battle tank that can also fight on the ground",
+  "code": "BattleTankAAC",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "flood-mk-i",
+  "name": "Flood Mk. I",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Battle Tank",
+  "short": "Flood",
+  "aka": [
+   "BT"
+  ],
+  "role": "Main Warden battle tank for frontline assault",
+  "code": "BattleTankW",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "flood-ascension-mk-v",
+  "name": "Flood Ascension Mk. V",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Battle Tank",
+  "short": "Flood Ascension Mk. V",
+  "aka": [],
+  "role": "Long-barrelled 75mm for long-range engagements",
+  "removed": true,
+  "photo": "photos/flood-ascension-mk-v.png"
+ },
+ {
+  "slug": "flood-juggernaut-mk-vii",
+  "name": "Flood Juggernaut Mk. VII",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Battle Tank",
+  "short": "Juggernaut",
+  "aka": [
+   "Jugg"
+  ],
+  "role": "Heavy assault with a 75mm gun and flamethrower; good in snow",
+  "code": "BattleTankDefensiveW",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "flood-mk-ix-stain",
+  "name": "Flood Mk. IX Stain",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Battle Tank",
+  "short": "Stain",
+  "aka": [
+   "SPG"
+  ],
+  "role": "Self-propelled 150mm artillery",
+  "code": "BattleTankHeavyArtilleryW",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "flood-veilcleave-mk-x",
+  "name": "Flood Veilcleave Mk. X",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Battle Tank",
+  "short": "Veilcleave",
+  "aka": [],
+  "role": "Anti-air rocket battle tank that can also fight on the ground",
+  "code": "BattleTankAAW",
+  "parts": [
+   {
+    "mesh": "/Game/Meshes/Vehicles/SK_BattleTankAAW_tracks"
+   },
+   {
+    "mesh": "/Game/Meshes/Vehicles/SK_BattleTankAAW_chassis"
+   }
+  ],
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 40
+ },
+ {
+  "slug": "o-75b-ares",
+  "name": "O-75b “Ares”",
+  "kind": "tanks",
+  "faction": "Col",
+  "type": "Super Tank",
+  "short": "Ares",
+  "aka": [
+   "SHT"
+  ],
+  "role": "Super-heavy breakthrough tank with twin 75mm guns",
+  "code": "SuperTankC",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "cullen-predator-mk-iii",
+  "name": "Cullen Predator Mk. III",
+  "kind": "tanks",
+  "faction": "War",
+  "type": "Super Tank",
+  "short": "Predator",
+  "aka": [
+   "SHT"
+  ],
+  "role": "Super-heavy breakthrough tank with a 94.5mm gun",
+  "code": "SuperTankW",
+  "yaw": 140,
+  "width": 1080,
+  "height": 800,
+  "spp": 36,
+  "wide": {
+   "yaw": 118,
+   "width": 1480,
+   "height": 538
+  }
+ },
+ {
+  "slug": "drummond-100a",
+  "name": "Drummond 100a",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Light Utility Vehicle",
+  "short": "Drummond 100a",
+  "label": "LUV",
+  "aka": [],
+  "role": "Standard scout car that gathers map intelligence",
+  "code": "ScoutVehicleW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "drummond-spitfire-100d",
+  "name": "Drummond Spitfire 100d",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Light Utility Vehicle",
+  "short": "Spitfire",
+  "label": "LUV",
+  "aka": [],
+  "role": "Open scout car with a machine gun; gathers map intelligence",
+  "code": "ScoutVehicleOffensiveW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "drummond-loscann-55c",
+  "name": "Drummond Loscann 55c",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Light Utility Vehicle",
+  "short": "Loscann",
+  "label": "LUV",
+  "aka": [
+   "ALUV",
+   "Duck Car"
+  ],
+  "role": "Amphibious car that drives on land and water",
+  "code": "ScoutVehicleUtilityW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "o-brien-v-110",
+  "name": "O'Brien V.110",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Armoured Car",
+  "short": "O'Brien V.110",
+  "label": "Armoured Car",
+  "aka": [],
+  "role": "Standard armoured car with a twin machine gun",
+  "code": "ArmoredCarW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "o-brien-v-121-highlander",
+  "name": "O'Brien V.121 Highlander",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Armoured Car",
+  "short": "Highlander",
+  "label": "Armoured Car",
+  "aka": [
+   "TAC"
+  ],
+  "role": "Tracked version with a twin machine gun, better off-road",
+  "code": "ArmoredCarMobilityW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "o-brien-v-130-wild-jack",
+  "name": "O'Brien V.130 Wild Jack",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Armoured Car",
+  "short": "Wild Jack",
+  "label": "Armoured Car",
+  "aka": [
+   "Flame AC"
+  ],
+  "role": "Tracked armoured car with a flamethrower",
+  "code": "ArmoredCarFlameW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "o-brien-v-113-gravekeeper",
+  "name": "O'Brien V.113 Gravekeeper",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Armoured Car",
+  "short": "Gravekeeper",
+  "label": "Armoured Car",
+  "aka": [
+   "Bonecar"
+  ],
+  "role": "Anti-armour car with a Bonesaw launcher",
+  "code": "ArmoredCarATW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "o-brien-v-101-freeman",
+  "name": "O'Brien V.101 Freeman",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Armoured Car",
+  "short": "Freeman",
+  "label": "Armoured Car",
+  "aka": [
+   "HAC"
+  ],
+  "role": "Armoured car with a 40mm cannon",
+  "code": "ArmoredCar2LargeW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "o-brien-v-190-knave",
+  "name": "O'Brien V.190 Knave",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Armoured Car",
+  "short": "Knave",
+  "label": "Armoured Car",
+  "aka": [
+   "GAC"
+  ],
+  "role": "Armoured car with a twin grenade launcher",
+  "code": "ArmoredCar2TwinW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "o-brien-v-200-squire",
+  "name": "O'Brien V.200 Squire",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Armoured Car",
+  "short": "Squire",
+  "label": "Armoured Car",
+  "aka": [
+   "RAC"
+  ],
+  "role": "Long-range rocket battery on an armoured car",
+  "code": "ArmoredCar2MultiW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "niska-mk-i-gun-motor-carriage",
+  "name": "Niska Mk. I Gun Motor Carriage",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Half-Track",
+  "short": "Niska Mk. I",
+  "label": "Half-Track",
+  "aka": [],
+  "role": "Standard half-track with a mount for a tripod weapon",
+  "code": "HalfTrackW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "niska-mk-ii-blinder",
+  "name": "Niska Mk. II Blinder",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Half-Track",
+  "short": "Blinder",
+  "label": "Half-Track",
+  "aka": [
+   "ATHT"
+  ],
+  "role": "Anti-armour half-track with a 68mm cannon",
+  "code": "HalfTrackOffensiveW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "niska-mk-iii-scar-twin",
+  "name": "Niska Mk. III Scar Twin",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Half-Track",
+  "short": "Scar Twin",
+  "label": "Half-Track",
+  "aka": [],
+  "role": "Half-track with two machine guns that can also tow",
+  "code": "HalftrackTwinW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "niska-rycker-mk-ix-skycaller",
+  "name": "Niska-Rycker Mk. IX Skycaller",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Half-Track",
+  "short": "Skycaller",
+  "label": "Half-Track",
+  "aka": [
+   "Rocket HT"
+  ],
+  "role": "Half-track that fires up to 17 fire rockets",
+  "code": "HalftrackMultiW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "dunne-transport",
+  "name": "Dunne Transport",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Truck",
+  "short": "Dunne Transport",
+  "label": "Truck",
+  "aka": [],
+  "role": "Standard truck for cargo, equipment and people",
+  "code": "TruckW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "dunne-loadlugger-3c",
+  "name": "Dunne Loadlugger 3c",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Truck",
+  "short": "Loadlugger",
+  "label": "Truck",
+  "aka": [],
+  "role": "Dump truck for raw resources",
+  "code": "TruckResourceW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "dunne-landrunner-12c",
+  "name": "Dunne Landrunner 12c",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Truck",
+  "short": "Landrunner",
+  "label": "Truck",
+  "aka": [],
+  "role": "All-terrain truck with rear tracks",
+  "code": "TruckMobilityW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "dunne-leatherback-2a",
+  "name": "Dunne Leatherback 2a",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Truck",
+  "short": "Leatherback",
+  "label": "Truck",
+  "aka": [],
+  "role": "Reinforced truck for cargo and people",
+  "code": "TruckDefensiveW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "cnute-cliffwrest",
+  "name": "Cnute Cliffwrest",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Heavy-Duty Truck",
+  "short": "Cliffwrest",
+  "label": "Heavy Truck",
+  "aka": [],
+  "role": "Heavy truck that tows the heaviest loads",
+  "code": "HeavyTruckW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "dunne-fuelrunner-2d",
+  "name": "Dunne Fuelrunner 2d",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Fuel Tanker",
+  "short": "Fuelrunner",
+  "label": "Fuel Tanker",
+  "aka": [],
+  "role": "Hauls liquids and refuels vehicles and structures",
+  "code": "TruckLiquidW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "dunne-caravaner-2f",
+  "name": "Dunne Caravaner 2f",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Transport Bus",
+  "short": "Caravaner",
+  "label": "Transport Bus",
+  "aka": [],
+  "role": "Bus for moving large groups of soldiers",
+  "code": "BusW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "dunne-responder-3e",
+  "name": "Dunne Responder 3e",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Ambulance",
+  "short": "Responder",
+  "label": "Ambulance",
+  "aka": [],
+  "role": "Ambulance for medical supplies and the critically wounded",
+  "code": "AmbulanceW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "dunne-dousing-engine-3r",
+  "name": "Dunne Dousing Engine 3r",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Fire Engine",
+  "short": "Dousing Engine",
+  "label": "Fire Engine",
+  "aka": [],
+  "role": "Fire engine with a rear water cannon",
+  "code": "AmbulanceFlameW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "kivela-power-wheel-80-1",
+  "name": "Kivela Power Wheel 80-1",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Motorcycle",
+  "short": "Power Wheel",
+  "label": "Motorcycle",
+  "aka": [],
+  "role": "Motorcycle with a sidecar and a speed boost",
+  "code": "MotorcycleW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "faden-co-augur-relay-bike",
+  "name": "Faden & Co. Augur Relay Bike",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Half-Track Motorcycle",
+  "short": "Augur",
+  "label": "Half-Track Bike",
+  "aka": [],
+  "role": "Disrupts enemy intelligence within 150 m when activated",
+  "code": "Motorcycle2IntelW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "o-brien-warsmith-v-215",
+  "name": "O'Brien Warsmith v.215",
+  "kind": "vehicles",
+  "faction": "War",
+  "type": "Combat Car",
+  "short": "Warsmith",
+  "label": "Armed Train Car",
+  "aka": [],
+  "role": "Armoured train car with two 40mm cannons; must be pulled by a train",
+  "code": "TrainCombatCarW",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "uv-05a-argonaut",
+  "name": "UV-05a “Argonaut”",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Light Utility Vehicle",
+  "short": "Argonaut",
+  "label": "LUV",
+  "aka": [
+   "Argo"
+  ],
+  "role": "Open-top scout car that gathers map intelligence",
+  "code": "ScoutVehicleMobilityC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "uv-24-icarus",
+  "name": "UV-24 “Icarus”",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Light Utility Vehicle",
+  "short": "Icarus",
+  "label": "LUV",
+  "aka": [
+   "RPG Jeep"
+  ],
+  "role": "Open-top scout car with an RPG launcher",
+  "code": "ScoutVehicleOffensiveC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "uv-5c-odyssey",
+  "name": "UV-5c “Odyssey”",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Light Utility Vehicle",
+  "short": "Odyssey",
+  "label": "LUV",
+  "aka": [
+   "Oddy"
+  ],
+  "role": "Enclosed scout car that gathers map intelligence",
+  "code": "ScoutVehicleUtilityC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "t3-xiphos",
+  "name": "T3 “Xiphos”",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Armoured Car",
+  "short": "Xiphos",
+  "label": "Armoured Car",
+  "aka": [],
+  "role": "Standard armoured car with a twin machine gun",
+  "code": "ArmoredCarC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "t5-percutio",
+  "name": "T5 “Percutio”",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Armoured Car",
+  "short": "Percutio",
+  "label": "Armoured Car",
+  "aka": [
+   "ATAC"
+  ],
+  "role": "Anti-armour car with a 14.5mm rifle",
+  "code": "ArmoredCarOffensiveC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "t8-gemini",
+  "name": "T8 “Gemini”",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Armoured Car",
+  "short": "Gemini",
+  "label": "Armoured Car",
+  "aka": [
+   "RPGAC"
+  ],
+  "role": "Twin RPG launchers for hitting armour and structures",
+  "code": "ArmoredCarTwinC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "hh-a-javelin",
+  "name": "HH-a “Javelin”",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Half-Track",
+  "short": "Javelin",
+  "label": "Half-Track",
+  "aka": [],
+  "role": "Standard half-track with a mount for a tripod weapon",
+  "code": "HalfTrackC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "hh-b-hoplite",
+  "name": "HH-b “Hoplite”",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Half-Track",
+  "short": "Hoplite",
+  "label": "Half-Track",
+  "aka": [],
+  "role": "Reinforced half-track with a tripod mount that can also tow",
+  "code": "HalfTrackDefensiveC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "hh-d-peltast",
+  "name": "HH-d “Peltast”",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Half-Track",
+  "short": "Peltast",
+  "label": "Half-Track",
+  "aka": [
+   "MHT"
+  ],
+  "role": "Half-track with a mortar in the back",
+  "code": "HalfTrackArtilleryC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "r-1-hauler",
+  "name": "R-1 Hauler",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Truck",
+  "short": "R-1 Hauler",
+  "label": "Truck",
+  "aka": [],
+  "role": "Standard truck for cargo, equipment and people",
+  "code": "TruckC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "r-5-atlas-hauler",
+  "name": "R-5 “Atlas” Hauler",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Truck",
+  "short": "Atlas",
+  "label": "Truck",
+  "aka": [],
+  "role": "Dump truck for raw resources",
+  "code": "TruckResourceC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "r-5b-sisyphus-hauler",
+  "name": "R-5b “Sisyphus” Hauler",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Truck",
+  "short": "Sisyphus",
+  "label": "Truck",
+  "aka": [],
+  "role": "Truck with a speed boost, marked by its white wheels and roof",
+  "code": "TruckMobilityC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "r-9-speartip-escort",
+  "name": "R-9 “Speartip” Escort",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Truck",
+  "short": "Speartip",
+  "label": "Truck",
+  "aka": [],
+  "role": "Truck that defends itself with a machine gun",
+  "code": "TruckOffensiveC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "r-17-retiarius-skirmisher",
+  "name": "R-17 “Retiarius” Skirmisher",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Truck",
+  "short": "Retiarius",
+  "label": "Truck",
+  "aka": [
+   "Katyusha"
+  ],
+  "role": "Long-range rocket battery on a truck",
+  "code": "TruckMultiC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "au-a150-taurine-rigger",
+  "name": "AU-A150 Taurine Rigger",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Heavy-Duty Truck",
+  "short": "Taurine Rigger",
+  "label": "Heavy Truck",
+  "aka": [],
+  "role": "Tracked heavy truck that tows the heaviest loads",
+  "code": "HeavyTruckC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "rr-3-stolon-tanker",
+  "name": "RR-3 “Stolon” Tanker",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Fuel Tanker",
+  "short": "Stolon",
+  "label": "Fuel Tanker",
+  "aka": [],
+  "role": "Hauls liquids and refuels vehicles and structures",
+  "code": "TruckLiquidC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "r-15-chariot",
+  "name": "R-15 - “Chariot”",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Transport Bus",
+  "short": "Chariot",
+  "label": "Transport Bus",
+  "aka": [
+   "Battle Bus"
+  ],
+  "role": "Bus for moving large groups of soldiers",
+  "code": "BusC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "r-12-salus-ambulance",
+  "name": "R-12 - “Salus” Ambulance",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Ambulance",
+  "short": "Salus",
+  "label": "Ambulance",
+  "aka": [],
+  "role": "Ambulance for medical supplies and the critically wounded",
+  "code": "AmbulanceC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "r-12b-salva-flame-truck",
+  "name": "R-12b - “Salva” Flame Truck",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Fire Engine",
+  "short": "Salva",
+  "label": "Fire Engine",
+  "aka": [],
+  "role": "Fire engine with a rear water cannon",
+  "code": "AmbulanceFlameC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "03mm-caster",
+  "name": "03MM “Caster”",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Motorcycle",
+  "short": "Caster",
+  "label": "Motorcycle",
+  "aka": [],
+  "role": "Motorcycle with a sidecar and a speed boost",
+  "code": "MotorcycleC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "00ms-stinger",
+  "name": "00MS “Stinger”",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Motorcycle",
+  "short": "Stinger",
+  "label": "Motorcycle",
+  "aka": [
+   "MG Bike"
+  ],
+  "role": "Motorcycle with a machine gun in the sidecar and a speed boost",
+  "code": "MotorcycleOffensiveC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "kb-12-oracle",
+  "name": "Kb-12 “Oracle”",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Half-Track Motorcycle",
+  "short": "Oracle",
+  "label": "Half-Track Bike",
+  "aka": [],
+  "role": "Disrupts enemy intelligence within 150 m when activated",
+  "code": "Motorcycle2IntelC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "aegis-steelbreaker-k5a",
+  "name": "Aegis Steelbreaker K5a",
+  "kind": "vehicles",
+  "faction": "Col",
+  "type": "Combat Car",
+  "short": "Steelbreaker",
+  "label": "Armed Train Car",
+  "aka": [],
+  "role": "Heavily armoured train car that guards the train; must be pulled",
+  "code": "TrainCombatCarC",
+  "yaw": 140,
+  "width": 1136,
+  "height": 800,
+  "spp": 36
+ },
+ {
+  "slug": "bms-universal-assembly-rig",
+  "name": "BMS - Universal Assembly Rig",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Construction Vehicle",
+  "short": "Assembly Rig",
+  "label": "Construction",
+  "aka": [
+   "CV"
+  ],
+  "role": "Builds, rebuilds and upgrades large structures",
+  "code": "Construction",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "bms-fabricator",
+  "name": "BMS - Fabricator",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Advanced Construction Vehicle",
+  "short": "Fabricator",
+  "label": "Adv. Construction",
+  "aka": [
+   "ACV"
+  ],
+  "role": "Slow, advanced builder for large and player-built structures",
+  "code": "ConstructionUtility",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "bms-class-2-mobile-auto-crane",
+  "name": "BMS - Class 2 Mobile Auto-Crane",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Crane",
+  "short": "Auto-Crane",
+  "label": "Mobile Crane",
+  "aka": [],
+  "role": "Picks up and moves shippables",
+  "code": "Crane",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "bms-packmule-flatbed",
+  "name": "BMS - Packmule Flatbed",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Flatbed Truck",
+  "short": "Packmule",
+  "label": "Flatbed Truck",
+  "aka": [
+   "Flatbed"
+  ],
+  "role": "Hauls shippables, including some vehicles, over long distances",
+  "code": "FlatbedTruck",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "bms-stone-camel",
+  "name": "BMS - Stone Camel",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Flatbed Concrete Truck",
+  "short": "Stone Camel",
+  "label": "Concrete Truck",
+  "aka": [],
+  "role": "Transports and delivers concrete",
+  "code": "FlatbedTruckConcrete",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "bms-scrap-hauler",
+  "name": "BMS - Scrap Hauler",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Harvester",
+  "short": "Scrap Hauler",
+  "label": "Harvester",
+  "aka": [
+   "Harvey"
+  ],
+  "role": "Harvests resource nodes at Resource Fields",
+  "code": "Harvester",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "blumfield-lk205",
+  "name": "Blumfield LK205",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Bicycle",
+  "short": "Blumfield",
+  "label": "Bicycle",
+  "aka": [
+   "Bike"
+  ],
+  "role": "Small bike found around the world",
+  "code": "Bicycle",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "staff-car",
+  "name": "Staff Car",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Relic Vehicle",
+  "short": "Staff Car",
+  "label": "Relic Vehicle",
+  "aka": [],
+  "role": "Small relic car with a speed boost",
+  "code": "RelicScoutVehicle",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "repurposed-truck",
+  "name": "Repurposed Truck",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Relic Truck",
+  "short": "Repurposed Truck",
+  "label": "Relic Truck",
+  "aka": [],
+  "role": "Relic truck for cargo, equipment and people",
+  "code": "RelicTruck",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "armoured-fighting-tractor",
+  "name": "Armoured Fighting Tractor",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Relic Armoured Car",
+  "short": "Fighting Tractor",
+  "label": "Relic Armoured Car",
+  "aka": [],
+  "role": "Early-game frontline relic with a twin machine gun",
+  "code": "RelicArmouredCar",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "storm-tank",
+  "name": "Storm Tank",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Relic Light Tank",
+  "short": "Storm Tank",
+  "label": "Relic Light Tank",
+  "aka": [],
+  "role": "Early light tank with a 40mm turret",
+  "code": "RelicLightTank",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "pl-1-phalanx",
+  "name": "PL-1 “Phalanx”",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Relic Vehicle",
+  "short": "Phalanx",
+  "label": "Relic Assault Tank",
+  "aka": [],
+  "role": "Slow assault tank with two side-mounted 40mm cannons",
+  "code": "RelicMediumTank",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "rooster-junkwagon",
+  "name": "Rooster - Junkwagon",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Trailer",
+  "short": "Junkwagon",
+  "label": "Trailer",
+  "aka": [],
+  "role": "Towed trailer for raw resources",
+  "code": "TrailerResource",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "rooster-lamploader",
+  "name": "Rooster - Lamploader",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Trailer",
+  "short": "Lamploader",
+  "label": "Trailer",
+  "aka": [],
+  "role": "Towed trailer for liquids",
+  "code": "TrailerLiquid",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "rooster-tumblebox",
+  "name": "Rooster - Tumblebox",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Trailer",
+  "short": "Tumblebox",
+  "label": "Trailer",
+  "aka": [],
+  "role": "Towed trailer for large items and construction materials",
+  "code": "TrailerMaterial",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "bms-black-bolt",
+  "name": "BMS Black Bolt",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Locomotive",
+  "short": "Black Bolt",
+  "label": "Locomotive",
+  "aka": [],
+  "role": "Locomotive that pulls large trains",
+  "code": "TrainEngine",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "bms-rockhold",
+  "name": "BMS Rockhold",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Container Car",
+  "short": "Rockhold",
+  "label": "Coal Car",
+  "aka": [],
+  "role": "Carries extra fuel for the Black Bolt",
+  "code": "TrainCoal",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "bms-longrider",
+  "name": "BMS Longrider",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Flatbed Car",
+  "short": "Longrider",
+  "label": "Flatbed Car",
+  "aka": [],
+  "role": "Carries shippable structures and vehicles",
+  "code": "TrainFlatbed",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "bms-holdout",
+  "name": "BMS Holdout",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Infantry Car",
+  "short": "Holdout",
+  "label": "Infantry Car",
+  "aka": [],
+  "role": "Carries infantry, with two mounts for tripod weapons",
+  "code": "TrainInfantry",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "bms-bloodtender",
+  "name": "BMS Bloodtender",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "First Aid Car",
+  "short": "Bloodtender",
+  "label": "First Aid Car",
+  "aka": [],
+  "role": "Hospital car where players can respawn when it is deployed",
+  "code": "TrainHospital",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "bms-roadhouse",
+  "name": "BMS Roadhouse",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Caboose",
+  "short": "Roadhouse",
+  "label": "Caboose",
+  "aka": [],
+  "role": "Repairs railway tracks and resets their decay",
+  "code": "TrainCaboose",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "tempest-cannon-ra-2",
+  "name": "Tempest Cannon RA-2",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Long-Range Artillery Car",
+  "short": "Tempest Cannon",
+  "label": "Train Artillery",
+  "aka": [
+   "RSC"
+  ],
+  "role": "300mm Storm Cannon on rails that can fire across regions",
+  "code": "TrainLRArtillery",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "bms-overseer-sky-hauler",
+  "name": "BMS - Overseer Sky-Hauler",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Large Crane",
+  "short": "Sky-Hauler",
+  "label": "Railway Crane",
+  "aka": [],
+  "role": "Large crane that moves shippables along its own rails",
+  "code": "LargeCrane",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "bms-mineseeker",
+  "name": "BMS Mineseeker",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Small Train Locomotive",
+  "short": "Mineseeker",
+  "label": "Small Train Engine",
+  "aka": [],
+  "role": "Small locomotive that pulls small trains",
+  "code": "SmallTrainEngine",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "bms-railtruck",
+  "name": "BMS Railtruck",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Small Container Car",
+  "short": "Railtruck",
+  "label": "Small Container Car",
+  "aka": [],
+  "role": "Carries raw resources on small gauge track",
+  "code": "SmallTrainResource",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "bms-linerunner",
+  "name": "BMS Linerunner",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Small Flatbed Car",
+  "short": "Linerunner",
+  "label": "Small Flatbed Car",
+  "aka": [],
+  "role": "Carries large items and construction materials on small gauge track",
+  "code": "SmallTrainMaterial",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "bms-tinderbox",
+  "name": "BMS Tinderbox",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Small Liquid Container Car",
+  "short": "Tinderbox",
+  "label": "Small Liquid Car",
+  "aka": [],
+  "role": "Carries liquids on small gauge track",
+  "code": "SmallTrainLiquid",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "bms-stowheel",
+  "name": "BMS Stowheel",
+  "kind": "vehicles",
+  "faction": "Both",
+  "type": "Small Box Car",
+  "short": "Stowheel",
+  "label": "Small Box Car",
+  "aka": [],
+  "role": "Carries assorted items on small gauge track",
+  "code": "SmallTrainShipping",
+  "yaw": 140,
+  "width": 1000,
+  "height": 848,
+  "spp": 36
+ },
+ {
+  "slug": "swallowtail-988-127-2",
+  "name": "Swallowtail 988/127-2",
+  "kind": "guns",
+  "faction": "War",
+  "type": "Field Machine Gun",
+  "short": "Swallowtail",
+  "label": "12.7mm machine gun",
+  "aka": [
+   "FMG"
+  ],
+  "role": "Twin-barrel 12.7mm machine gun on wheels",
+  "code": "FieldMGW",
+  "parts": [
+   {
+    "mesh": "/Game/Meshes/Vehicles/SK_FieldMachineGunWar"
+   }
+  ],
+  "yaw": 140,
+  "width": 1240,
+  "height": 626,
+  "spp": 40
+ },
+ {
+  "slug": "duncan-s-coin-14-5mm",
+  "name": "Duncan's Coin 14.5mm",
+  "kind": "guns",
+  "faction": "War",
+  "type": "Field AT Rifle",
+  "short": "Duncan's Coin",
+  "label": "14.5mm anti-tank rifle",
+  "aka": [],
+  "role": "Light anti-tank rifle on wheels",
+  "code": "FieldAT2W",
+  "parts": [
+   {
+    "mesh": "/Game/Meshes/Vehicles/SK_FieldAT2W"
+   }
+  ],
+  "yaw": 140,
+  "width": 1240,
+  "height": 626,
+  "spp": 40
+ },
+ {
+  "slug": "balfour-wolfhound-40mm",
+  "name": "Balfour Wolfhound 40mm",
+  "kind": "guns",
+  "faction": "War",
+  "type": "Field Cannon",
+  "short": "Wolfhound",
+  "label": "40mm cannon",
+  "aka": [
+   "FC"
+  ],
+  "role": "Short-barrelled 40mm gun",
+  "code": "FieldCannonW",
+  "parts": [
+   {
+    "mesh": "/Game/Meshes/Vehicles/SK_FieldCannonW"
+   }
+  ],
+  "yaw": 140,
+  "width": 1240,
+  "height": 626,
+  "spp": 40
+ },
+ {
+  "slug": "collins-cannon-68mm",
+  "name": "Collins Cannon 68mm",
+  "kind": "guns",
+  "faction": "War",
+  "type": "Field AT Gun",
+  "short": "Collins",
+  "label": "68mm anti-tank",
+  "aka": [
+   "FAT"
+  ],
+  "role": "Standard 68mm anti-tank gun",
+  "code": "FieldATW",
+  "parts": [
+   {
+    "mesh": "/Game/Meshes/Vehicles/SK_FieldATGunWar"
+   }
+  ],
+  "yaw": 140,
+  "width": 1240,
+  "height": 626,
+  "spp": 40
+ },
+ {
+  "slug": "balfour-rampart-68mm",
+  "name": "Balfour Rampart 68mm",
+  "kind": "guns",
+  "faction": "War",
+  "type": "Heavy Field Cannon",
+  "short": "Rampart",
+  "label": "68mm high-velocity anti-tank",
+  "aka": [
+   "HV68"
+  ],
+  "role": "High-velocity 68mm gun with a little more reach",
+  "code": "FieldATDamageW",
+  "parts": [
+   {
+    "mesh": "/Game/Meshes/Vehicles/SK_FieldCannonOffensiveW"
+   }
+  ],
+  "yaw": 140,
+  "width": 1240,
+  "height": 626,
+  "spp": 40
+ },
+ {
+  "slug": "balfour-stockade-75mm",
+  "name": "Balfour Stockade 75mm",
+  "kind": "guns",
+  "faction": "War",
+  "type": "Large Field Gun",
+  "short": "Stockade",
+  "label": "75mm high-velocity, must deploy",
+  "aka": [],
+  "role": "Late-game high-velocity 75mm gun; must be deployed to fire",
+  "code": "LargeFieldCannonW",
+  "parts": [
+   {
+    "mesh": "/Game/Meshes/Vehicles/SK_LargeFieldGunChassisW"
+   },
+   {
+    "mesh": "/Game/Meshes/Vehicles/SK_FieldCannonHeavyW"
+   }
+  ],
+  "yaw": 140,
+  "width": 1240,
+  "height": 626,
+  "spp": 40
+ },
+ {
+  "slug": "balfour-falconer-250mm",
+  "name": "Balfour Falconer 250mm",
+  "kind": "guns",
+  "faction": "War",
+  "type": "Field Mortar",
+  "short": "Falconer",
+  "label": "250mm mortar",
+  "aka": [
+   "Baby Ballista"
+  ],
+  "role": "Breaks fortified structures with 250mm mortar shells",
+  "code": "FieldMortarW",
+  "parts": [
+   {
+    "mesh": "/Game/Meshes/Vehicles/FieldMortarW"
+   }
+  ],
+  "yaw": 140,
+  "width": 1240,
+  "height": 626,
+  "spp": 40
+ },
+ {
+  "slug": "rycker-4-3-f-wasp-nest",
+  "name": "Rycker 4/3-F Wasp Nest",
+  "kind": "guns",
+  "faction": "War",
+  "type": "Field Launcher",
+  "short": "Wasp Nest",
+  "label": "Fire rockets, must deploy",
+  "aka": [
+   "Wasp"
+  ],
+  "role": "Long-range fire rockets that burn structures; must be deployed to fire",
+  "code": "LargeFieldMultiW",
+  "parts": [
+   {
+    "mesh": "/Game/Meshes/Vehicles/SK_LargeFieldChassisMRLW"
+   },
+   {
+    "mesh": "/Game/Meshes/Vehicles/SK_FieldMultiW"
+   }
+  ],
+  "yaw": 140,
+  "width": 1240,
+  "height": 626,
+  "spp": 40
+ },
+ {
+  "slug": "huber-lariat-120mm",
+  "name": "Huber Lariat 120mm",
+  "kind": "guns",
+  "faction": "War",
+  "type": "Player Manned Defense",
+  "short": "Lariat",
+  "label": "120mm artillery, fixed",
+  "aka": [],
+  "role": "Fixed 120mm light artillery",
+  "code": "EmplacedLightArtilleryW",
+  "parts": [
+   {
+    "mesh": "/Game/Meshes/Structures/FortTrenches/SK_EmplacedHowitzer01"
+   },
+   {
+    "mesh": "/Game/Meshes/Structures/FortTrenches/SK_EmplacedFoundation",
+    "at": [
+     0,
+     0,
+     -60
+    ],
+    "yaw": 90
+   }
+  ],
+  "yaw": 140,
+  "width": 1400,
+  "height": 498,
+  "spp": 40,
+  "artillery": true
+ },
+ {
+  "slug": "huber-exalt-150mm",
+  "name": "Huber Exalt 150mm",
+  "kind": "guns",
+  "faction": "War",
+  "type": "Player Manned Defense",
+  "short": "Exalt",
+  "label": "150mm artillery, fixed",
+  "aka": [],
+  "role": "Fixed 150mm heavy artillery",
+  "code": "EmplacedHeavyArtilleryW",
+  "parts": [
+   {
+    "mesh": "/Game/Meshes/Structures/FortTrenches/SK_HeavyArtilleryW"
+   },
+   {
+    "mesh": "/Game/Meshes/Structures/FortTrenches/SK_EmplacedFoundation",
+    "at": [
+     0,
+     0,
+     -38
+    ],
+    "yaw": 90
+   }
+  ],
+  "yaw": 140,
+  "width": 1400,
+  "height": 498,
+  "spp": 40,
+  "artillery": true
+ },
+ {
+  "slug": "g40-sagittarii",
+  "name": "G40 “Sagittarii”",
+  "kind": "guns",
+  "faction": "Col",
+  "type": "Field Machine Gun",
+  "short": "Sagittarii",
+  "label": "12.7mm machine gun",
+  "aka": [
+   "FMG"
+  ],
+  "role": "Twin-barrel 12.7mm machine gun on wheels",
+  "code": "FieldMGC",
+  "parts": [
+   {
+    "mesh": "/Game/Meshes/Vehicles/SK_FieldMachineGunCol"
+   }
+  ],
+  "yaw": 140,
+  "width": 1240,
+  "height": 626,
+  "spp": 40
+ },
+ {
+  "slug": "ga6-cestus",
+  "name": "GA6 “Cestus”",
+  "kind": "guns",
+  "faction": "Col",
+  "type": "Field AT Rifle",
+  "short": "Cestus",
+  "label": "14.5mm anti-tank rifle",
+  "aka": [],
+  "role": "Twin-barrel anti-tank rifle on wheels",
+  "code": "FieldAT2C",
+  "parts": [
+   {
+    "mesh": "/Game/Meshes/Vehicles/SK_FieldAT2C"
+   }
+  ],
+  "yaw": 140,
+  "width": 1240,
+  "height": 626,
+  "spp": 40
+ },
+ {
+  "slug": "40-45-smelter",
+  "name": "40-45 “Smelter”",
+  "kind": "guns",
+  "faction": "Col",
+  "type": "Heavy Field Gun",
+  "short": "Smelter",
+  "label": "40mm high-velocity cannon",
+  "aka": [
+   "HV40"
+  ],
+  "role": "High-velocity 40mm gun",
+  "code": "FieldCannonDamageC",
+  "parts": [
+   {
+    "mesh": "/Game/Meshes/Vehicles/SK_FieldATOffensiveC"
+   }
+  ],
+  "yaw": 140,
+  "width": 1240,
+  "height": 626,
+  "spp": 40
+ },
+ {
+  "slug": "aa-2-battering-ram",
+  "name": "AA-2 “Battering Ram”",
+  "kind": "guns",
+  "faction": "Col",
+  "type": "Field AT Gun",
+  "short": "Battering Ram",
+  "label": "68mm anti-tank",
+  "aka": [
+   "FAT"
+  ],
+  "role": "Standard 68mm anti-tank gun with a low front plate",
+  "code": "FieldATC",
+  "parts": [
+   {
+    "mesh": "/Game/Meshes/Vehicles/SK_FieldATGunCol"
+   }
+  ],
+  "yaw": 140,
+  "width": 1240,
+  "height": 626,
+  "spp": 40
+ },
+ {
+  "slug": "945g-stygian-bolt",
+  "name": "945g “Stygian Bolt”",
+  "kind": "guns",
+  "faction": "Col",
+  "type": "Large Field Gun",
+  "short": "Stygian Bolt",
+  "label": "94.5mm high-velocity, must deploy",
+  "aka": [
+   "Styg"
+  ],
+  "role": "Late-game high-velocity 94.5mm gun; must be deployed to fire",
+  "code": "LargeFieldATC",
+  "parts": [
+   {
+    "mesh": "/Game/Meshes/Vehicles/PrototypeVehicles/FieldVehicles/SK_LargeFieldGunChassisC"
+   },
+   {
+    "mesh": "/Game/Meshes/Vehicles/SK_FieldATHeavyCol"
+   }
+  ],
+  "yaw": 140,
+  "width": 1240,
+  "height": 626,
+  "spp": 40
+ },
+ {
+  "slug": "30-250-tisiphone-field-cannon",
+  "name": "30-250 “Tisiphone” Field Cannon",
+  "kind": "guns",
+  "faction": "Col",
+  "type": "Field Mortar",
+  "short": "Tisiphone",
+  "label": "250mm mortar",
+  "aka": [],
+  "role": "Breaks fortified structures with 250mm mortar shells",
+  "code": "FieldMortarC",
+  "parts": [
+   {
+    "mesh": "/Game/Meshes/Vehicles/SK_FieldMortarC"
+   }
+  ],
+  "yaw": 140,
+  "width": 1240,
+  "height": 626,
+  "spp": 40
+ },
+ {
+  "slug": "40-250-alekto-heavy-cannon",
+  "name": "40-250 “Alekto” Heavy Cannon",
+  "kind": "guns",
+  "faction": "Col",
+  "type": "Large Field Mortar",
+  "short": "Alekto",
+  "label": "250mm heavy mortar",
+  "aka": [],
+  "role": "Heavy 250mm mortar for breaking fortified structures",
+  "code": "LargeFieldMortarC",
+  "parts": [
+   {
+    "mesh": "/Game/Meshes/Vehicles/PrototypeVehicles/FieldVehicles/SK_LargeFieldGunChassisC"
+   },
+   {
+    "mesh": "/Game/Meshes/Vehicles/SK_LargeFieldMortarC"
+   }
+  ],
+  "yaw": 140,
+  "width": 1240,
+  "height": 626,
+  "spp": 40
+ },
+ {
+  "slug": "120-68-koronides-field-gun",
+  "name": "120-68 “Koronides” Field Gun",
+  "kind": "guns",
+  "faction": "Col",
+  "type": "Field Artillery",
+  "short": "Koronides",
+  "label": "120mm artillery, pushed, must deploy",
+  "aka": [
+   "FA",
+   "120mm push gun"
+  ],
+  "role": "120mm artillery you can push; must be deployed to fire",
+  "code": "LargeFieldLightArtilleryC",
+  "parts": [
+   {
+    "mesh": "/Game/Meshes/Vehicles/PrototypeVehicles/FieldVehicles/SK_LargeFieldGunChassisC"
+   },
+   {
+    "mesh": "/Game/Meshes/Vehicles/SK_LargeFieldArtilleryCol"
+   }
+  ],
+  "yaw": 140,
+  "width": 1400,
+  "height": 498,
+  "spp": 40,
+  "artillery": true
+ },
+ {
+  "slug": "50-500-thunderbolt-cannon",
+  "name": "50-500 “Thunderbolt” Cannon",
+  "kind": "guns",
+  "faction": "Col",
+  "type": "Player Manned Defense",
+  "short": "Thunderbolt",
+  "label": "150mm artillery, fixed",
+  "aka": [
+   "Tbolt"
+  ],
+  "role": "Fixed 150mm heavy artillery",
+  "code": "EmplacedHeavyArtilleryC",
+  "parts": [
+   {
+    "mesh": "/Game/Meshes/Structures/FortTrenches/SK_HeavyArtilleryC"
+   },
+   {
+    "mesh": "/Game/Meshes/Structures/FortTrenches/SK_HeavyArtilleryFoundationC",
+    "yaw": 90
+   }
+  ],
+  "yaw": 140,
+  "width": 1400,
+  "height": 498,
+  "spp": 40,
+  "artillery": true
+ },
+ {
+  "slug": "luminary-mk-vi-emissary",
+  "name": "Luminary Mk. VI Emissary",
+  "kind": "planes",
+  "faction": "War",
+  "type": "Scout Aircraft",
+  "short": "Emissary",
+  "aka": [],
+  "role": "Two-seat scout that can drop sea mines",
+  "code": "AircraftScout2W",
+  "parts": [
+   {
+    "mesh": "/Game/Blueprints/Vehicles/Aircraft/AircraftScout2W/SK_AircraftScout2W"
+   }
+  ],
+  "yaw": 140,
+  "width": 1160,
+  "height": 1000,
+  "spp": 40
+ },
+ {
+  "slug": "luminary-mk-iv-herald",
+  "name": "Luminary Mk. IV Herald",
+  "kind": "planes",
+  "faction": "War",
+  "type": "Amphibious Scout Aircraft",
+  "short": "Herald",
+  "aka": [
+   "SP"
+  ],
+  "role": "Seaplane scout with light torpedoes; lands and takes off on water",
+  "code": "AircraftScoutW",
+  "yaw": 140,
+  "width": 1160,
+  "height": 1000,
+  "spp": 36,
+  "known_missing": [
+   "Albedo of /Game/Materials/Environment/Props/Sandbags.Sandbags"
+  ]
+ },
+ {
+  "slug": "luminary-mk-ii-harbinger",
+  "name": "Luminary Mk. II Harbinger",
+  "kind": "planes",
+  "faction": "War",
+  "type": "Fighter Aircraft",
+  "short": "Harbinger",
+  "aka": [],
+  "role": "Single-seat fighter with 20mm guns and a 14.5mm cannon",
+  "code": "AircraftFighterW",
+  "yaw": 140,
+  "width": 1160,
+  "height": 1000,
+  "spp": 36
+ },
+ {
+  "slug": "tulka-i1-9-white-raven",
+  "name": "Tulka I1.9 White Raven",
+  "kind": "planes",
+  "faction": "War",
+  "type": "Amphibious Fighter Aircraft",
+  "short": "White Raven",
+  "aka": [
+   "AFA",
+   "Seafighter"
+  ],
+  "role": "Single-seat fighter that can operate from water",
+  "code": "AircraftWaterW",
+  "parts": [
+   {
+    "mesh": "/Game/Blueprints/Vehicles/AircraftWaterW/SK_AircraftWaterW"
+   }
+  ],
+  "yaw": 140,
+  "width": 1160,
+  "height": 1000,
+  "spp": 40
+ },
+ {
+  "slug": "tulka-s2-wyvern",
+  "name": "Tulka S2 Wyvern",
+  "kind": "planes",
+  "faction": "War",
+  "type": "Rocket-Armed Aircraft",
+  "short": "Wyvern",
+  "aka": [
+   "Rocket Plane"
+  ],
+  "role": "Dives on armour with a 12-rocket battery",
+  "code": "AircraftRocketW",
+  "yaw": 140,
+  "width": 1160,
+  "height": 1000,
+  "spp": 36
+ },
+ {
+  "slug": "m925-austringer-man-o-war",
+  "name": "M925 Austringer Man-O-War",
+  "kind": "planes",
+  "faction": "War",
+  "type": "Torpedo Bomber Aircraft",
+  "short": "Man-O-War",
+  "aka": [
+   "TB",
+   "Sky Nakki"
+  ],
+  "role": "Torpedo bomber for sinking ships",
+  "code": "AircraftTorpedoW",
+  "yaw": 140,
+  "width": 1160,
+  "height": 1000,
+  "spp": 36
+ },
+ {
+  "slug": "rinnspeir-mk-i-zealot",
+  "name": "Rinnspeir Mk. I Zealot",
+  "kind": "planes",
+  "faction": "War",
+  "type": "Transport Aircraft",
+  "short": "Zealot",
+  "aka": [],
+  "role": "Transport plane that carries passengers",
+  "code": "AircraftParatrooperW",
+  "yaw": 140,
+  "width": 1160,
+  "height": 1000,
+  "spp": 36
+ },
+ {
+  "slug": "tulka-p4-welkinrive",
+  "name": "Tulka P4 Welkinrive",
+  "kind": "planes",
+  "faction": "War",
+  "type": "Heavy Bomber Aircraft",
+  "short": "Welkinrive",
+  "aka": [
+   "HB"
+  ],
+  "role": "Heavy bomber for flattening ground fortifications",
+  "code": "AircraftBomberW",
+  "yaw": 140,
+  "width": 1160,
+  "height": 1000,
+  "spp": 36
+ },
+ {
+  "slug": "a59-venti-perdix",
+  "name": "A59 Venti “Perdix”",
+  "kind": "planes",
+  "faction": "Col",
+  "type": "Scout Aircraft",
+  "short": "Perdix",
+  "aka": [],
+  "role": "Two-seat scout armed with light torpedoes",
+  "code": "AircraftScout2C",
+  "yaw": 140,
+  "width": 1160,
+  "height": 1000,
+  "spp": 36
+ },
+ {
+  "slug": "a51-venti-daedalus",
+  "name": "A51 Venti “Daedalus”",
+  "kind": "planes",
+  "faction": "Col",
+  "type": "Amphibious Scout Aircraft",
+  "short": "Daedalus",
+  "aka": [
+   "SP"
+  ],
+  "role": "Seaplane scout with sea mines; lands and takes off on water",
+  "code": "AircraftScoutC",
+  "yaw": 140,
+  "width": 1160,
+  "height": 1000,
+  "spp": 36
+ },
+ {
+  "slug": "toxot-902-blind-silver",
+  "name": "Toxot-902 “Blind Silver”",
+  "kind": "planes",
+  "faction": "Col",
+  "type": "Fighter Aircraft",
+  "short": "Blind Silver",
+  "aka": [
+   "Toxot"
+  ],
+  "role": "Fast single-seat fighter with twin 20mm guns",
+  "code": "AircraftFighterC",
+  "yaw": 140,
+  "width": 1160,
+  "height": 1000,
+  "spp": 36
+ },
+ {
+  "slug": "daimon-ak-5-harpy",
+  "name": "Daimon aK-5 “Harpy”",
+  "kind": "planes",
+  "faction": "Col",
+  "type": "Fighter Aircraft",
+  "short": "Harpy",
+  "aka": [
+   "Heavy Fighter"
+  ],
+  "role": "Two-seat heavy fighter with four 14.5mm rifles",
+  "code": "AircraftFighter2C",
+  "yaw": 140,
+  "width": 1160,
+  "height": 1000,
+  "spp": 36
+ },
+ {
+  "slug": "mergo-4-myrmidon",
+  "name": "Mergo-4 “Myrmidon”",
+  "kind": "planes",
+  "faction": "Col",
+  "type": "Dive Bomber Aircraft",
+  "short": "Myrmidon",
+  "aka": [
+   "DB"
+  ],
+  "role": "Two-seat dive bomber",
+  "code": "AircraftDiveC",
+  "yaw": 140,
+  "width": 1160,
+  "height": 1000,
+  "spp": 36
+ },
+ {
+  "slug": "daimon-eo-1-siren",
+  "name": "Daimon eO-1 “Siren”",
+  "kind": "planes",
+  "faction": "Col",
+  "type": "Torpedo Bomber Aircraft",
+  "short": "Siren",
+  "aka": [],
+  "role": "Torpedo bomber for sinking ships",
+  "code": "AircraftTorpedoC",
+  "yaw": 140,
+  "width": 1160,
+  "height": 1000,
+  "spp": 36
+ },
+ {
+  "slug": "v-5b-pegasus",
+  "name": "V-5b Pegasus",
+  "kind": "planes",
+  "faction": "Col",
+  "type": "Transport Aircraft",
+  "short": "Pegasus",
+  "aka": [],
+  "role": "Transport plane that carries passengers",
+  "code": "AircraftParatrooperC",
+  "yaw": 140,
+  "width": 1160,
+  "height": 1000,
+  "spp": 36
+ },
+ {
+  "slug": "v-1-tzykalia",
+  "name": "V-1 Tzykalia",
+  "kind": "planes",
+  "faction": "Col",
+  "type": "Heavy Bomber Aircraft",
+  "short": "Tzykalia",
+  "aka": [
+   "HB"
+  ],
+  "role": "Heavy bomber for destroying fortifications",
+  "code": "AircraftBomberC",
+  "yaw": 140,
+  "width": 1160,
+  "height": 1000,
+  "spp": 36
+ },
+ {
+  "slug": "mulloy-lpc",
+  "name": "Mulloy LPC",
+  "kind": "ships",
+  "faction": "War",
+  "type": "Landing APC",
+  "short": "Mulloy LPC",
+  "aka": [
+   "APC"
+  ],
+  "role": "Amphibious armoured carrier with a ramp; also works as mobile cover on land",
+  "code": "LandingCraftW",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36
+ },
+ {
+  "slug": "macconmara-shorerunner",
+  "name": "MacConmara Shorerunner",
+  "kind": "ships",
+  "faction": "War",
+  "type": "Landing Ship",
+  "short": "Shorerunner",
+  "aka": [
+   "LCI"
+  ],
+  "role": "Ferries infantry and equipment ashore, with a ramp for landing",
+  "code": "LandingShipW",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36,
+  "water": true,
+  "waterline": 43
+ },
+ {
+  "slug": "68a-4-ronan-fathomer",
+  "name": "68A-4 Ronan Fathomer",
+  "kind": "ships",
+  "faction": "War",
+  "type": "Light Boat",
+  "short": "Fathomer",
+  "aka": [
+   "AA Boat",
+   "Fat Homer"
+  ],
+  "role": "Anti-air boat with 20mm guns that also fire directly",
+  "code": "LightBoatInfantryW",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36,
+  "water": true,
+  "waterline": 34
+ },
+ {
+  "slug": "rinnspeir-reefward-patrol-boat",
+  "name": "Rinnspeir Reefward Patrol Boat",
+  "kind": "ships",
+  "faction": "War",
+  "type": "Light Boat",
+  "short": "Reefward",
+  "aka": [],
+  "role": "Submarine hunter with sonar and small depth charges",
+  "code": "LightBoatSonarW",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36,
+  "water": true,
+  "waterline": -20
+ },
+ {
+  "slug": "74b-1-ronan-gunship",
+  "name": "74b-1 Ronan Gunship",
+  "kind": "ships",
+  "faction": "War",
+  "type": "Gunboat",
+  "short": "Ronan",
+  "aka": [
+   "GB"
+  ],
+  "role": "Gunboat with a mortar turret and two mounts for tripod weapons",
+  "code": "GunboatW",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36,
+  "water": true,
+  "waterline": -57
+ },
+ {
+  "slug": "81f-f-ronan-blackguard",
+  "name": "81f-f Ronan Blackguard",
+  "kind": "ships",
+  "faction": "War",
+  "type": "Siege Boat",
+  "short": "Blackguard",
+  "aka": [],
+  "role": "Open-topped siege boat that shells shore defences with a 250mm mortar",
+  "code": "Gunboat2W",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36,
+  "water": true,
+  "waterline": -46
+ },
+ {
+  "slug": "rinnspeir-ornitier-class-gunship",
+  "name": "Rinnspeir Ornitier-Class Gunship",
+  "kind": "ships",
+  "faction": "War",
+  "type": "Gunship",
+  "short": "Ornitier",
+  "aka": [
+   "GS"
+  ],
+  "role": "Close-range ship fighter with twin RPGs and 30mm side guns",
+  "code": "MediumBoatW",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36,
+  "water": true,
+  "waterline": -225
+ },
+ {
+  "slug": "hodari",
+  "name": "Hodari",
+  "kind": "ships",
+  "faction": "War",
+  "type": "Light Submarine",
+  "short": "Hodari",
+  "aka": [],
+  "role": "Small submarine with sonar and light torpedoes",
+  "code": "SubmarineLightW",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36,
+  "water": true,
+  "waterline": -50
+ },
+ {
+  "slug": "nakki",
+  "name": "Nakki",
+  "kind": "ships",
+  "faction": "War",
+  "type": "Submarine",
+  "short": "Nakki",
+  "aka": [],
+  "role": "Submarine with sonar, two torpedo tubes and a twin 68mm deck gun",
+  "code": "LargeShipSubmarineW",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36,
+  "water": true,
+  "waterline": -1
+ },
+ {
+  "slug": "blacksteele",
+  "name": "Blacksteele",
+  "kind": "ships",
+  "faction": "War",
+  "type": "Light Frigate",
+  "short": "Blacksteele",
+  "aka": [
+   "Frigate",
+   "Frig"
+  ],
+  "role": "Frigate with 120mm and 68mm guns, depth charges and sonar",
+  "code": "LargeShipDestroyerW",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36,
+  "water": true,
+  "waterline": -238
+ },
+ {
+  "slug": "mercy",
+  "name": "Mercy",
+  "kind": "ships",
+  "faction": "War",
+  "type": "Aircraft Carrier",
+  "short": "Mercy",
+  "aka": [
+   "Seaplane Tender"
+  ],
+  "role": "Carrier that launches up to three small planes by catapult",
+  "code": "LargeShipBattleshipAircraftW",
+  "yaw": 118,
+  "width": 1480,
+  "height": 688,
+  "spp": 36,
+  "water": true,
+  "waterline": -355,
+  "big_tile": true
+ },
+ {
+  "slug": "callahan",
+  "name": "Callahan",
+  "kind": "ships",
+  "faction": "War",
+  "type": "Battleship",
+  "short": "Callahan",
+  "aka": [
+   "BS"
+  ],
+  "role": "Battleship built around three twin 150mm turrets",
+  "code": "LargeShipBattleshipW",
+  "yaw": 118,
+  "width": 1480,
+  "height": 688,
+  "spp": 36,
+  "water": true,
+  "waterline": -355,
+  "big_tile": true
+ },
+ {
+  "slug": "ab-8-acheron",
+  "name": "AB-8 “Acheron”",
+  "kind": "ships",
+  "faction": "Col",
+  "type": "Landing APC",
+  "short": "Acheron",
+  "aka": [
+   "APC"
+  ],
+  "role": "Amphibious armoured carrier; passengers can fire out of the sides",
+  "code": "LandingCraftC",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36
+ },
+ {
+  "slug": "ab-11-doru",
+  "name": "AB-11 “Doru”",
+  "kind": "ships",
+  "faction": "Col",
+  "type": "Landing APC",
+  "short": "Doru",
+  "aka": [
+   "APC"
+  ],
+  "role": "Amphibious carrier with a 12.7mm machine gun for fighting ashore and afloat",
+  "code": "LandingCraftOffensiveC",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36
+ },
+ {
+  "slug": "interceptor-pa-12",
+  "name": "Interceptor PA-12",
+  "kind": "ships",
+  "faction": "Col",
+  "type": "Landing Ship",
+  "short": "Interceptor",
+  "aka": [
+   "LCI"
+  ],
+  "role": "Ferries infantry and equipment ashore, with a ramp for landing",
+  "code": "LandingShipC",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36,
+  "water": true,
+  "waterline": 43
+ },
+ {
+  "slug": "k-81e-sombre",
+  "name": "K-81e “Sombre”",
+  "kind": "ships",
+  "faction": "Col",
+  "type": "Light Boat",
+  "short": "Sombre",
+  "aka": [
+   "AA Boat"
+  ],
+  "role": "Fast anti-air boat with 20mm guns that also fire directly",
+  "code": "LightBoatInfantryC",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36,
+  "water": true,
+  "waterline": -60
+ },
+ {
+  "slug": "type-f-abyss-trawler",
+  "name": "Type F - “Abyss Trawler”",
+  "kind": "ships",
+  "faction": "Col",
+  "type": "Light Boat",
+  "short": "Abyss Trawler",
+  "aka": [
+   "Trawler"
+  ],
+  "role": "Submarine hunter with sonar and small depth charges",
+  "code": "LightBoatSonarC",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36,
+  "water": true,
+  "waterline": -17
+ },
+ {
+  "slug": "type-c-charon",
+  "name": "Type C - “Charon”",
+  "kind": "ships",
+  "faction": "Col",
+  "type": "Gunboat",
+  "short": "Charon",
+  "aka": [
+   "GB"
+  ],
+  "role": "Gunboat with a mortar turret and two mounts for tripod weapons",
+  "code": "GunboatC",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36,
+  "water": true,
+  "waterline": -100
+ },
+ {
+  "slug": "type-b-lucian",
+  "name": "Type B - “Lucian”",
+  "kind": "ships",
+  "faction": "Col",
+  "type": "Siege Boat",
+  "short": "Lucian",
+  "aka": [],
+  "role": "Siege boat that hits shore defences with shatter missiles",
+  "code": "Gunboat2C",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36,
+  "water": true,
+  "waterline": -100
+ },
+ {
+  "slug": "strider",
+  "name": "Strider",
+  "kind": "ships",
+  "faction": "Col",
+  "type": "Gunship",
+  "short": "Strider",
+  "aka": [
+   "GS"
+  ],
+  "role": "Close-range ship fighter with guns facing every side",
+  "code": "MediumBoatC",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36,
+  "water": true,
+  "waterline": -30
+ },
+ {
+  "slug": "af-e-palaemon",
+  "name": "AF-e “Palaemon”",
+  "kind": "ships",
+  "faction": "Col",
+  "type": "Light Submarine",
+  "short": "Palaemon",
+  "aka": [],
+  "role": "Small submarine with sonar and light torpedoes",
+  "code": "SubmarineLightC",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36,
+  "water": true,
+  "waterline": -37
+ },
+ {
+  "slug": "ac-b-trident",
+  "name": "AC-b “Trident”",
+  "kind": "ships",
+  "faction": "Col",
+  "type": "Submarine",
+  "short": "Trident",
+  "aka": [],
+  "role": "Submarine with sonar, two torpedo tubes and a 120mm deck gun",
+  "code": "LargeShipSubmarineC",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36,
+  "water": true,
+  "waterline": -86
+ },
+ {
+  "slug": "conqueror",
+  "name": "Conqueror",
+  "kind": "ships",
+  "faction": "Col",
+  "type": "Destroyer",
+  "short": "Conqueror",
+  "aka": [
+   "DD"
+  ],
+  "role": "Destroyer with twin 120mm turrets, depth charges and sonar",
+  "code": "LargeShipDestroyerC",
+  "yaw": 140,
+  "width": 1000,
+  "height": 952,
+  "spp": 36,
+  "water": true,
+  "waterline": -370
+ },
+ {
+  "slug": "poseidon",
+  "name": "Poseidon",
+  "kind": "ships",
+  "faction": "Col",
+  "type": "Aircraft Carrier",
+  "short": "Poseidon",
+  "aka": [],
+  "role": "Carrier that flies planes from its deck and carries 20mm anti-air guns",
+  "code": "LargeShipAircraftC",
+  "yaw": 118,
+  "width": 1480,
+  "height": 688,
+  "spp": 36,
+  "water": true,
+  "waterline": -294,
+  "big_tile": true
+ },
+ {
+  "slug": "titan",
+  "name": "Titan",
+  "kind": "ships",
+  "faction": "Col",
+  "type": "Battleship",
+  "short": "Titan",
+  "aka": [
+   "BS"
+  ],
+  "role": "Battleship with two triple 150mm turrets",
+  "code": "LargeShipBattleshipC",
+  "yaw": 118,
+  "width": 1480,
+  "height": 688,
+  "spp": 36,
+  "water": true,
+  "waterline": -357,
+  "big_tile": true
+ },
+ {
+  "slug": "bms-grouper",
+  "name": "BMS - Grouper",
+  "kind": "ships",
+  "faction": "Both",
+  "type": "Motorboat",
+  "short": "Grouper",
+  "aka": [],
+  "role": "Small, fast boat for moving soldiers across water",
+  "code": "Motorboat",
+  "yaw": 132,
+  "width": 1180,
+  "height": 800,
+  "spp": 36,
+  "water": true,
+  "waterline": 0
+ },
+ {
+  "slug": "bms-aquatipper",
+  "name": "BMS - Aquatipper",
+  "kind": "ships",
+  "faction": "Both",
+  "type": "Barge",
+  "short": "Aquatipper",
+  "aka": [],
+  "role": "Barge with a ramp for cargo, equipment and people",
+  "code": "Barge",
+  "yaw": 132,
+  "width": 1180,
+  "height": 800,
+  "spp": 36,
+  "water": true,
+  "waterline": 0
+ },
+ {
+  "slug": "das-krokodil-by-vac",
+  "name": "Das Krokodil by VAC",
+  "kind": "ships",
+  "faction": "Both",
+  "type": "Light Freighter",
+  "short": "Das Krokodil",
+  "aka": [
+   "Crocodile"
+  ],
+  "role": "Moves crates from one Seaport to another",
+  "code": "FreighterLight",
+  "yaw": 132,
+  "width": 1180,
+  "height": 800,
+  "spp": 36,
+  "water": true,
+  "waterline": 25
+ },
+ {
+  "slug": "bms-ironship",
+  "name": "BMS - Ironship",
+  "kind": "ships",
+  "faction": "Both",
+  "type": "Freighter",
+  "short": "Ironship",
+  "aka": [
+   "Cargo Ship"
+  ],
+  "role": "Freighter that carries up to five shippables",
+  "code": "Freighter",
+  "yaw": 132,
+  "width": 1180,
+  "height": 800,
+  "spp": 36,
+  "water": true,
+  "waterline": 140
+ },
+ {
+  "slug": "bellweather-by-vac",
+  "name": "Bellweather by VAC",
+  "kind": "ships",
+  "faction": "Both",
+  "type": "Mine Boat",
+  "short": "Bellweather",
+  "aka": [
+   "Minelayer"
+  ],
+  "role": "Lays and maintains minefields and netting",
+  "code": "MineBoat",
+  "yaw": 132,
+  "width": 1180,
+  "height": 800,
+  "spp": 36,
+  "water": true,
+  "waterline": -24
+ },
+ {
+  "slug": "bms-bluefin",
+  "name": "BMS - Bluefin",
+  "kind": "ships",
+  "faction": "Both",
+  "type": "Storage Ship",
+  "short": "Bluefin",
+  "aka": [],
+  "role": "Mobile storage depot for vehicles and crates; deploys in water or on a beach",
+  "code": "LargeShipStorageShip",
+  "yaw": 132,
+  "width": 1180,
+  "height": 800,
+  "spp": 36,
+  "water": true,
+  "waterline": -343
+ },
+ {
+  "slug": "bms-bowhead",
+  "name": "BMS - Bowhead",
+  "kind": "ships",
+  "faction": "Both",
+  "type": "Resource Ship",
+  "short": "Bowhead",
+  "aka": [
+   "BH"
+  ],
+  "role": "Harvests and hauls large amounts of raw resources",
+  "code": "LargeShipResourceShip",
+  "yaw": 132,
+  "width": 1180,
+  "height": 800,
+  "spp": 36,
+  "water": true,
+  "waterline": -196
+ },
+ {
+  "slug": "bms-longhook",
+  "name": "BMS - Longhook",
+  "kind": "ships",
+  "faction": "Both",
+  "type": "Base Ship",
+  "short": "Longhook",
+  "aka": [
+   "LH"
+  ],
+  "role": "Mobile base where players spawn; can build landing ships",
+  "code": "LargeShipBaseShip",
+  "yaw": 132,
+  "width": 1180,
+  "height": 800,
+  "spp": 36,
+  "water": true,
+  "waterline": -315
+ },
+ {
+  "slug": "tummler-by-vac",
+  "name": "Tümmler by VAC",
+  "kind": "ships",
+  "faction": "Both",
+  "type": "Liquid Transport Ship",
+  "short": "Tümmler",
+  "aka": [
+   "FH",
+   "Fuelhead"
+  ],
+  "role": "Hauls liquids and refuels other ships",
+  "code": "LargeShipLiquidShip",
+  "yaw": 132,
+  "width": 1180,
+  "height": 800,
+  "spp": 36,
+  "water": true,
+  "waterline": -196
+ }
+]

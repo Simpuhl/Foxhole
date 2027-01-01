@@ -1,0 +1,23 @@
+{
+ "boards/tank": "f940ceccdc655f6a",
+ "boards/vehicle": "15680e7a2e311566",
+ "boards/gun": "92d1183e86235f23",
+ "boards/plane": "273602cda42fd72f",
+ "boards/ship": "bd042b7c051bd1f2",
+ "tank-guides/warden-tanks-visual-roster": "793b00e8ceb8a778",
+ "tank-guides/warden-tanks-full-stats": "cb52f641b84119c2",
+ "tank-guides/colonial-tanks-visual-roster": "5f9098230a769541",
+ "tank-guides/colonial-tanks-full-stats": "a5c33e3483211e14",
+ "stats-guides/warden-vehicles-full-stats": "cd5ae682d533d9b3",
+ "stats-guides/colonial-vehicles-full-stats": "28089bbc51803eff",
+ "stats-guides/neutral-vehicles-full-stats": "b33a91f85058d552",
+ "stats-guides/warden-guns-full-stats": "ec1d58cf8f9a341a",
+ "stats-guides/colonial-guns-full-stats": "549a47344738529f",
+ "stats-guides/warden-planes-full-stats": "0c79cd18680ada30",
+ "stats-guides/colonial-planes-full-stats": "4b1a441f532c101f",
+ "stats-guides/warden-ships-full-stats": "0f2366894d727a9b",
+ "stats-guides/colonial-ships-full-stats": "d3371a7d9a422377",
+ "stats-guides/neutral-ships-full-stats": "44c1d0eb0b4d59d7",
+ "stats-guides/all-full-stats-guides": "91d3e823cc16c9c9",
+ "boards/all-spotting-boards": "6c89e60e83772bd1"
+}

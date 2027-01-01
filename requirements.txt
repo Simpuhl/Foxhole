@@ -1,0 +1,7 @@
+numpy
+Pillow
+pypdf
+playwright
+requests
+# A C compiler in a Python package, so the renderer builds on Windows without Visual Studio
+ziglang; sys_platform == "win32"

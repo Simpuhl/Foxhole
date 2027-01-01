@@ -1,0 +1,15 @@
+{
+ "Mech": "Mech, not available in the game (wiki)",
+ "MechW": "Mech, not available in the game (wiki)",
+ "RelicAPC": "Heavy Infantry Carrier, not available in the game (wiki)",
+ "PlayerImposter": "Not a vehicle",
+ "EmplacedAAC": "Emplacement: the gun board only has fixed artillery (120mm and 150mm)",
+ "EmplacedAAW": "Emplacement: the gun board only has fixed artillery (120mm and 150mm)",
+ "EmplacedATLargeW": "Emplacement: the gun board only has fixed artillery (120mm and 150mm)",
+ "EmplacedATW": "Emplacement: the gun board only has fixed artillery (120mm and 150mm)",
+ "EmplacedCannonLargeC": "Emplacement: the gun board only has fixed artillery (120mm and 150mm)",
+ "EmplacedIndirectC": "Emplacement: the gun board only has fixed artillery (120mm and 150mm)",
+ "EmplacedInfantryC": "Emplacement: the gun board only has fixed artillery (120mm and 150mm)",
+ "EmplacedInfantryW": "Emplacement: the gun board only has fixed artillery (120mm and 150mm)",
+ "EmplacedMultiC": "Emplacement: the gun board only has fixed artillery (120mm and 150mm)"
+}

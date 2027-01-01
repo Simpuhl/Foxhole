@@ -2,15 +2,19 @@
 
 One-page picture boards for telling apart the tanks, vehicles, guns, planes and ships in [Foxhole](https://www.foxholegame.com/). They're sized for a 16:9 screen, so you can keep one open on a second monitor while you play. There are also [full stats guides](#full-stats-guides) for everything on them.
 
-**[Download all five boards in one PDF](boards/all-spotting-boards.pdf)** (37 MB)
+**[Download all five boards in one PDF](boards/all-spotting-boards.pdf)** (<!-- boards-size -->34 MB<!-- /boards-size -->)
+
+<!-- boards -->
 
 | Board | Items | PDF | Image | Individual renders |
 |---|---|---|---|---|
 | Tanks | 43 | [PDF](boards/tank-spotting-board.pdf) (9 MB) | [PNG](boards/tank-spotting-board.png) | [Gallery](renders/tanks/README.md) |
-| Vehicles | 75 | [PDF](boards/vehicle-spotting-board.pdf) (15 MB) | [PNG](boards/vehicle-spotting-board.png) | [Gallery](renders/vehicles/README.md) |
+| Vehicles | 77 | [PDF](boards/vehicle-spotting-board.pdf) (12 MB) | [PNG](boards/vehicle-spotting-board.png) | [Gallery](renders/vehicles/README.md) |
 | Guns and artillery | 19 | [PDF](boards/gun-spotting-board.pdf) (3 MB) | [PNG](boards/gun-spotting-board.png) | [Gallery](renders/guns/README.md) |
 | Planes | 16 | [PDF](boards/plane-spotting-board.pdf) (4 MB) | [PNG](boards/plane-spotting-board.png) | [Gallery](renders/planes/README.md) |
 | Ships | 34 | [PDF](boards/ship-spotting-board.pdf) (6 MB) | [PNG](boards/ship-spotting-board.png) | [Gallery](renders/ships/README.md) |
+
+<!-- /boards -->
 
 To save a PDF, open its link and use GitHub's download button.
 
@@ -49,7 +53,7 @@ Click a board to open its PDF.
 
 Printable PDFs with a picture, role, production cost, health, armour, crew, speed, fuel and weapon stats for everything on the boards. Each one ends with a table comparing everything in it.
 
-**[Download every stats guide in one PDF](stats-guides/all-full-stats-guides.pdf)** (24 MB, with bookmarks)
+**[Download every stats guide in one PDF](stats-guides/all-full-stats-guides.pdf)** (<!-- guides-size -->22 MB<!-- /guides-size -->, with bookmarks)
 
 | Guide | Warden | Colonial | Neutral |
 |---|---|---|---|
@@ -63,17 +67,27 @@ Printable PDFs with a picture, role, production cost, health, armour, crew, spee
 
 For tanks, there are also picture-only versions: [Warden](tank-guides/warden-tanks-visual-roster.pdf) and [Colonial](tank-guides/colonial-tanks-visual-roster.pdf).
 
-The stats come from the wiki. Tanks were taken on 26 December 2026 and everything else on 31 December 2026, so they may change with game updates. A dash means the wiki has no value listed.
+The stats come from the wiki. <!-- stats-date -->They were taken on 1 January 2027<!-- /stats-date -->, so they may have changed with later game updates. A dash means the wiki has no value listed.
 
 ## Individual renders
 
-The [`renders`](renders) folder has 187 PNGs with transparent backgrounds, named after each item's wiki page. Quotes and apostrophes are left out of the names, and slashes are replaced with dashes.
+The [`renders`](renders) folder has <!-- count -->189<!-- /count --> PNGs with transparent backgrounds, named after each item's wiki page. Quotes and apostrophes are left out of the names, and slashes are replaced with dashes.
 
 ## About the pictures
 
 The renders use the game's own models and textures. The lighting is not the game's: it was set up separately and then darkened to match in-game photos. Some rocket launchers are shown unloaded.
 
 Flood Ascension Mk. V and Lance-40 "Halberd" are no longer in the game files. They appear only in the tank guides, with wiki photos.
+
+## For developers
+
+Everything here is generated from the installed game and the wiki by the scripts in this repository. After a game update, one command finds the new and changed vehicles, renders them and rebuilds the files:
+
+```powershell
+.\run.ps1
+```
+
+See [updating after a game patch](docs/game-update.md) and [how it works](docs/how-it-works.md). The game's own files are only read, and none of them are included here.
 
 ## Credits
 
