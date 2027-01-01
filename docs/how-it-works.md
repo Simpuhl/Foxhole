@@ -18,6 +18,7 @@ Foxhole runs on Unreal Engine 4. Its content is in `War/Content/Paks/War-Windows
 | `miner/raytracer.c`, `raytracer.py` | The renderer, compiled on first use into `.cache/` |
 | `miner/render.py` | Scene, camera, light, waterline, and the grading that matches in-game photos |
 | `miner/mine.py` | Compares game and repository, and renders what is needed |
+| `miner/probe_stats.py` | Compares stats in the game files with the wiki. The start of [the next job](stats-from-game.md) |
 
 A real vehicle is a blueprint that sets its own `CodeName` and has a `DisplayName`. Base classes set no code name. Structures other than emplaced guns are not looked at.
 

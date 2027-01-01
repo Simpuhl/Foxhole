@@ -39,6 +39,15 @@ class Assets:
             return (skelmesh if any(k.cls(e) == "SkeletalMesh" for e in k.exports) else statmesh)(k)
         return self.once("mesh", ref, make)
 
+    def table(self, name):
+        """Rows of one of the game's data tables: {code name: values}."""
+        k = self.pkg("/Game/Blueprints/Data/" + name)
+        e = next(x for x in k.exports if "DataTable" in k.cls(x))
+        _, r = k.export(e)
+        if r.i():
+            r.p += 16
+        return {k.nm(r): k.props(r) for _ in range(r.i())}
+
     def texture(self, ref):
         return self.once("texture", ref, lambda: self._texture(self.pkg(ref)))
 

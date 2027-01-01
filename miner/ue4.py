@@ -13,6 +13,7 @@ class R:
         return r
     def bulk(s):
         e,n=s.u('ii');d=s.b[s.p:s.p+e*n];s.p+=e*n;return e,n,d
+INTS={'Int8Property':'b','Int16Property':'h','UInt16Property':'H','UInt32Property':'I','Int64Property':'q','UInt64Property':'Q','DoubleProperty':'d'}
 class Pkg:
     def __init__(s,b,ref=''):
         s.ref_name=ref;s.b=b;r=R(b)
@@ -52,6 +53,7 @@ class Pkg:
     def val(s,r,t,x,sz):
         if t=='BoolProperty':return bool(x)
         if t=='IntProperty':return r.i()
+        if t in INTS:return r.u(INTS[t])
         if t=='FloatProperty':return r.u('f')
         if t in('ObjectProperty','ClassProperty'):return s.ref(r.i())
         if t=='NameProperty':return s.nm(r)

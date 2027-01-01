@@ -22,7 +22,7 @@ New here? Read `docs/HANDOFF.md` once. Then read another doc only when the task 
 
 ## Facts come from two places
 - **The game:** which vehicles exist, their names, factions, types and models (`miner/`).
-- **The wiki** (foxhole.wiki.gg, CC BY-NC-SA 4.0): stats, costs, weapons, most nicknames (`tools/fetch_wiki.py`). Keep the credit in the README and PDFs.
+- **The wiki** (foxhole.wiki.gg, CC BY-NC-SA 4.0): stats, costs, weapons, most nicknames (`tools/fetch_wiki.py`). Keep the credit in the README and PDFs. Most of these stats are in the game files too: `docs/stats-from-game.md` is the plan for switching.
 - Never invent a stat, nickname or role. A role is one plain line based on the wiki page or the in-game description. A missing stat is shown as a dash.
 
 ## One file to edit

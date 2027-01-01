@@ -28,6 +28,9 @@ It differs from the three wiki repos in two ways. The published folders are at t
 - **Checked against the live wiki on 1 January 2027:** every stat of every item that is still in the game. The queries were run from a browser tab on the wiki.
 - **Not yet run: `run.ps1` on Windows itself.** The Python is the same, but the first Windows run is the first time the renderer is compiled there (with the `ziglang` package) and the first time `fetch_wiki.py` talks to the wiki without a browser. Start with `.\run.ps1 -Status`, then `.\run.ps1 -Only nakki`. If something fails, give Claude the message.
 
+## Next job
+Take the stats from the game files instead of the wiki. It was probed and most of it works: [stats-from-game.md](stats-from-game.md).
+
 ## Ideas from readers, not started
 Ask the owner before doing these.
 - **Sizes:** a reader asked for tankettes to look smaller than mediums and superheavies to be full size, or for a reference object in the pictures. One option is a separate to-scale board with a soldier next to each vehicle. The meshes share one scale (1 unit = 1 cm), so the data for it is there.
