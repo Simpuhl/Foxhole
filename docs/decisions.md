@@ -16,4 +16,5 @@ Do not reopen these unless the game or the owner changes something. Add new ones
 | Herald's sandbags | Plain grey | Their material is a shared prop without its own texture setting |
 | Renderer | Own ray tracer, not Blender | It needs no installs in Claude's sandbox and gives the same result everywhere |
 | Stats | The game's value where its source is proven, otherwise the wiki's | The owner approved the first 70 changed values on 1 January 2027, after a check against the official release notes |
+| Tank board | All tanks to one scale, super tanks in a double tile | Readers asked for it, and the owner agreed on 1 January 2027. The vehicle board is not to scale: a motorcycle next to a train would be too small to see |
 | "Decrypting" the game | Do not say this | The files are not encrypted. They are read as they are |

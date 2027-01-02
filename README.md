@@ -2,13 +2,13 @@
 
 One-page picture boards for telling apart the tanks, vehicles, guns, planes and ships in [Foxhole](https://www.foxholegame.com/). They're sized for a 16:9 screen, so you can keep one open on a second monitor while you play. There are also [full stats guides](#full-stats-guides) for everything on them.
 
-**[Download all five boards in one PDF](boards/all-spotting-boards.pdf)** (<!-- boards-size -->34 MB<!-- /boards-size -->)
+**[Download all five boards in one PDF](boards/all-spotting-boards.pdf)** (<!-- boards-size -->29 MB<!-- /boards-size -->)
 
 <!-- boards -->
 
 | Board | Items | PDF | Image | Individual renders |
 |---|---|---|---|---|
-| Tanks | 43 | [PDF](boards/tank-spotting-board.pdf) (9 MB) | [PNG](boards/tank-spotting-board.png) | [Gallery](renders/tanks/README.md) |
+| Tanks | 43 | [PDF](boards/tank-spotting-board.pdf) (4 MB) | [PNG](boards/tank-spotting-board.png) | [Gallery](renders/tanks/README.md) |
 | Vehicles | 77 | [PDF](boards/vehicle-spotting-board.pdf) (12 MB) | [PNG](boards/vehicle-spotting-board.png) | [Gallery](renders/vehicles/README.md) |
 | Guns and artillery | 19 | [PDF](boards/gun-spotting-board.pdf) (3 MB) | [PNG](boards/gun-spotting-board.png) | [Gallery](renders/guns/README.md) |
 | Planes | 16 | [PDF](boards/plane-spotting-board.pdf) (4 MB) | [PNG](boards/plane-spotting-board.png) | [Gallery](renders/planes/README.md) |

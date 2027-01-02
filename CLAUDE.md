@@ -28,7 +28,7 @@ New here? Read `docs/HANDOFF.md` once. Then read another doc only when the task 
 
 ## One file to edit
 `data/roster.json` has one entry per item, and its order is the order on the boards. Edit that, not the scripts. Fields: `docs/how-it-works.md#the-roster`.
-`data/stats.json`, `data/game-stats.json`, `data/stat-sources.json`, `data/manifest.json` and `data/build.json` are written by the scripts. Do not edit them by hand.
+`data/stats.json`, `data/game-stats.json`, `data/stat-sources.json`, `data/sizes.json`, `data/manifest.json` and `data/build.json` are written by the scripts. Do not edit them by hand.
 Vehicles that are left out on purpose, and why: `data/ignored.json`.
 
 ## Working style

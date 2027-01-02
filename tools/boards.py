@@ -23,6 +23,9 @@ h1{font-size:26px;line-height:34px;text-align:center;margin-bottom:4px}
 .t em{font-style:normal;font-weight:700;font-size:16px;line-height:18px;height:18px;text-align:center;white-space:nowrap;color:#ffc53d}
 .t i{font-style:normal;font-size:12px;line-height:14px;padding-bottom:4px;height:18px;text-align:center;white-space:nowrap;color:#c9d2dc}
 """
+TANK_CSS = """
+h1{position:relative}h1 small{position:absolute;right:2px;top:2px;font-size:14px;font-weight:400;color:#c9d2dc}
+"""
 CRAFT_CSS = """
 .wrap{width:1920px;height:1080px;display:flex;flex-direction:column}
 .sides{flex:1;min-height:0;display:flex}
@@ -75,12 +78,12 @@ def tank_board(items):
             aka = " / ".join(t["aka"])
             if len(aka) > 20:                               # too long for a tile: first nickname only
                 aka = t["aka"][0]
-            src = board_picture(t, wide=bool(t.get("wide")))[0]
+            src = board_picture(t, wide=bool(t.get("wide")), to_scale=True)[0]
             tiles += (f'<div class="t{" big" if t.get("wide") else ""}"><div class="p photo"><img src="{src}" alt=""></div><b>{esc(t["short"])}</b><em>{esc(aka)}</em>'
                       f'<i>{esc(t["name"]) if t["name"] != t["short"] else ""}</i></div>')
         cells = len(mine) + sum(bool(t.get("wide")) for t in mine)
-        sides += f'<div class="side {fac}"><h1>{FACTIONS[fac][1]}</h1><div class="g" style="--r:{rows(cells, 5)}">{tiles}</div></div>'
-    return page("tank", BOARD_CSS, sides)
+        sides += f'<div class="side {fac}"><h1>{FACTIONS[fac][1]}<small>All tanks are shown at the same scale</small></h1><div class="g" style="--r:{rows(cells, 5)}">{tiles}</div></div>'
+    return page("tank", BOARD_CSS + TANK_CSS, sides)
 
 
 def craft_board(kind, items):

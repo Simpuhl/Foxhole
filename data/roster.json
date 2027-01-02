@@ -745,7 +745,12 @@
   "yaw": 140,
   "width": 1080,
   "height": 800,
-  "spp": 36
+  "spp": 36,
+  "wide": {
+   "yaw": 118,
+   "width": 1480,
+   "height": 538
+  }
  },
  {
   "slug": "cullen-predator-mk-iii",
@@ -1256,7 +1261,13 @@
   "yaw": 140,
   "width": 1136,
   "height": 800,
-  "spp": 36
+  "spp": 36,
+  "crop": [
+   0.14,
+   0.265,
+   0.86,
+   0.985
+  ]
  },
  {
   "slug": "t3-xiphos",

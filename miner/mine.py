@@ -21,7 +21,7 @@ from PIL import Image
 from assets import Assets
 from common import CACHE, DATA, load_json, load_roster, picture_path, save_json, save_roster, slugify, wide_path
 from pak import Pak, find_game
-from render import build_scene, grade, same_picture, shoot
+from render import build_scene, fit, grade, outline, same_picture, shoot
 from vehicles import Blueprints
 
 MANIFEST, IGNORED, REPORT = DATA / "manifest.json", DATA / "ignored.json", CACHE / "mine-report.json"
@@ -44,6 +44,21 @@ def guess_kind(v):
         return "ships"
     # The tank board has no neutral strip, so neutral relic tanks go with the vehicles.
     return "tanks" if "Tank" in v["type"] and "Tanker" not in v["type"] and v["faction"] != "Both" else "vehicles"
+
+
+def measure(assets, roster):
+    """data/sizes.json: how many metres fit across each tank's picture. The tank board uses it to draw them all to one scale."""
+    out = {}
+    for item in roster:
+        if item["kind"] == "tanks" and not item.get("removed"):
+            assets.start()
+            points = outline(assets, Blueprints(assets).parts(item))
+            out[item["slug"]] = {}
+            for name, v in (("picture", item), ("wide", item.get("wide"))):
+                if v:
+                    _, _, _, half, aspect, _, dist = fit(points, v["yaw"], v["width"], v["height"])
+                    out[item["slug"]][name] = round(float(2 * half * aspect * dist) / 100, 2)
+    save_json(DATA / "sizes.json", out)
 
 
 def new_item(code, v):
@@ -146,6 +161,7 @@ def main():
         note("gone", i["name"])
     for i, n in renamed:
         note("renamed", f"{i['name']} -> {n}")
+    measure(assets, roster)
     left = 0
     for n, slug in enumerate(todo, 1):
         item, t = by_slug[slug], time.time()

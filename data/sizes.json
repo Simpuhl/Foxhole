@@ -1,0 +1,133 @@
+{
+ "t12-actaeon-tankette": {
+  "picture": 5.67
+ },
+ "t13-deioneus-rocket-battery": {
+  "picture": 7.07
+ },
+ "t14-vesta-tankette": {
+  "picture": 5.7
+ },
+ "t20-ixion-tankette": {
+  "picture": 5.65
+ },
+ "king-spire-mk-i": {
+  "picture": 7.13
+ },
+ "king-gallant-mk-ii": {
+  "picture": 6.31
+ },
+ "king-jester-mk-i-1": {
+  "picture": 6.52
+ },
+ "h-5-hatchet": {
+  "picture": 6.82
+ },
+ "h-8-kranesca": {
+  "picture": 6.82
+ },
+ "h-10-pelekys": {
+  "picture": 6.69
+ },
+ "h-19-vulcan": {
+  "picture": 6.84
+ },
+ "ha-1-sagaris": {
+  "picture": 6.77
+ },
+ "devitt-mk-iii": {
+  "picture": 6.62
+ },
+ "devitt-ironhide-mk-iv": {
+  "picture": 6.85
+ },
+ "devitt-caine-mk-iv-mmr": {
+  "picture": 6.61
+ },
+ "sharkey-devitt-birdeater-mk-i": {
+  "picture": 6.66
+ },
+ "hc-2-scorpion": {
+  "picture": 7.49
+ },
+ "hc-7-ballista": {
+  "picture": 7.52
+ },
+ "85k-a-spatha": {
+  "picture": 8.24
+ },
+ "85k-b-falchion": {
+  "picture": 8.32
+ },
+ "85v-g-talos": {
+  "picture": 8.8
+ },
+ "86k-a-bardiche": {
+  "picture": 8.91
+ },
+ "86k-c-ranseur": {
+  "picture": 8.91
+ },
+ "90t-v-nemesis": {
+  "picture": 8.27
+ },
+ "silverhand-mk-iv": {
+  "picture": 8.71
+ },
+ "silverhand-chieftain-mk-vi": {
+  "picture": 8.77
+ },
+ "silverhand-lordscar-mk-x": {
+  "picture": 9.15
+ },
+ "gallagher-brigand-mk-i": {
+  "picture": 8.36
+ },
+ "gallagher-outlaw-mk-ii": {
+  "picture": 8.33
+ },
+ "gallagher-highwayman-mk-iii": {
+  "picture": 8.36
+ },
+ "gallagher-thornfall-mk-vi": {
+  "picture": 8.36
+ },
+ "noble-widow-mk-xiv": {
+  "picture": 8.05
+ },
+ "noble-firebrand-mk-xvii": {
+  "picture": 7.75
+ },
+ "lance-36": {
+  "picture": 9.26
+ },
+ "lance-25-hasta": {
+  "picture": 9.18
+ },
+ "lance-46-sarissa": {
+  "picture": 9.37
+ },
+ "lance-50-lampades": {
+  "picture": 10.87
+ },
+ "flood-mk-i": {
+  "picture": 9.37
+ },
+ "flood-juggernaut-mk-vii": {
+  "picture": 9.5
+ },
+ "flood-mk-ix-stain": {
+  "picture": 10.78
+ },
+ "flood-veilcleave-mk-x": {
+  "picture": 9.33
+ },
+ "o-75b-ares": {
+  "picture": 11.43,
+  "wide": 19.39
+ },
+ "cullen-predator-mk-iii": {
+  "picture": 14.02,
+  "wide": 21.36
+ }
+}

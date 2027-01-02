@@ -43,6 +43,7 @@ If Unreal is upgraded in a big patch, `ue4.py` is what breaks. The sign is many 
 | `role` | One line for the guides |
 | `code` | The game's code name, `MediumTankC` for `BPMediumTankC` |
 | `parts` | Meshes listed by hand, for guns on a separate carriage. Replaces the blueprint |
+| `crop` | Show only this part of the picture on the board and in the guide: left, top, right, bottom as shares. For a tall antenna that makes the rest small. The PNG stays whole |
 | `yaw`, `width`, `height`, `spp` | Camera angle, picture size (the shape of its tile on the board) and samples per pixel |
 | `water`, `waterline` | Cut off at the water, and the height of the water in the hull mesh's own space |
 | `wide` | A second camera for a double-width tile. Saved in `data/wide/` |
@@ -51,6 +52,8 @@ If Unreal is upgraded in a big patch, `ue4.py` is what breaks. The sign is many 
 | `game_name` | The in-game name, when it differs from the wiki's on purpose |
 | `known_missing` | Textures known to be missing, so they are not reported each time |
 | `check` | New and not finished. Publishing waits until it is gone |
+
+The tank board draws every tank to one scale: `miner/mine.py render` measures the models and writes `data/sizes.json`, and `TANK_TILE` in `tools/pictures.py` is how many metres fit across a tile. The PNGs and the guides still fill the frame.
 
 Picture sizes: tanks 1080x800, vehicles 1136x800 (neutral 1000x848), planes 1160x1000, ships 1000x952 (neutral 1180x800, capital ships 1480x688), guns 1240x626 (artillery 1400x498).
 

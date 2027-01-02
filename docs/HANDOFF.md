@@ -33,8 +33,7 @@ Most stats come from the game files since 1 January 2027. What is proven, what i
 
 ## Ideas from readers, not started
 Ask the owner before doing these.
-- **Sizes:** a reader asked for tankettes to look smaller than mediums and superheavies to be full size, or for a reference object in the pictures. One option is a separate to-scale board with a soldier next to each vehicle. The meshes share one scale (1 unit = 1 cm), so the data for it is there.
-- **Odyssey:** it looks small next to the Argonaut and Icarus on the vehicle board, because its tall antenna sets the zoom. Framing it on the body would fix that.
+- **A soldier for scale:** the tank board is to scale since 2 January 2027. A reader also suggested a reference object in the pictures. That part is not done.
 - **Emplacements:** the game has nine smaller emplaced guns that are not on the gun board. They are in `data/ignored.json`.
 
 ## Where the old files are

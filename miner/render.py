@@ -122,14 +122,21 @@ def waterline(used, level, slices=400):
     return y0, dy, out
 
 
-def shoot(scene, yaw, width, height, spp, water=None, pitch=28, lift=2.3, fov=14, pad=1.06):
-    """Camera that fits the model to the frame, a sun, a rim light and a soft sky."""
-    used, wet = scene["p"][scene["i"]].reshape(-1, 3, 3), None
-    if water is not None:
-        wet = waterline(used, water)
-        used = used.reshape(-1, 3)
-        used = used[used[:, 2] >= water - 1]
-    used = used.reshape(-1, 3)
+def outline(assets, parts):
+    """Only the points of a model, without materials: enough to measure it."""
+    out = []
+    for ref, at, yaw, _, pose in parts:
+        k = assets.mesh(ref)
+        if pose:
+            k = posed(k, pose)
+        a = np.radians(yaw)
+        rot = np.array([[np.cos(a), np.sin(a), 0], [-np.sin(a), np.cos(a), 0], [0, 0, 1]])
+        out.append((k["pos"][np.unique(k["idx"])] @ rot + np.array(at)) * np.array([1, -1, 1.0]))
+    return np.concatenate(out)
+
+
+def fit(used, yaw, width, height, pitch=28, fov=14, pad=1.06):
+    """The camera that fits these points to the frame. 2 * half * aspect * dist is the width of the frame in centimetres."""
     y, q = np.radians([yaw, pitch])
     f = -np.array([np.cos(q) * np.sin(y), np.cos(q) * np.cos(y), np.sin(q)])
     r = np.cross(f, [0, 0, 1])
@@ -142,6 +149,18 @@ def shoot(scene, yaw, width, height, spp, water=None, pitch=28, lift=2.3, fov=14
         x, v = d @ r / z / half / aspect, d @ u / z / half
         centre = centre + r * (x.min() + x.max()) / 2 * half * aspect * dist + u * (v.min() + v.max()) / 2 * half * dist
         dist *= max((x.max() - x.min()) / 2, (v.max() - v.min()) / 2) * pad
+    return f, r, u, half, aspect, centre, dist
+
+
+def shoot(scene, yaw, width, height, spp, water=None, lift=2.3):
+    """Camera that fits the model to the frame, a sun, a rim light and a soft sky."""
+    used, wet = scene["p"][scene["i"]].reshape(-1, 3, 3), None
+    if water is not None:
+        wet = waterline(used, water)
+        used = used.reshape(-1, 3)
+        used = used[used[:, 2] >= water - 1]
+    used = used.reshape(-1, 3)
+    f, r, u, half, aspect, centre, dist = fit(used, yaw, width, height)
     ground = used[:, 2].min() if water is None else water
     camera = np.r_[centre - f * dist, f, r, u, half, ground]
     level = np.array([f[0], f[1], 0])
